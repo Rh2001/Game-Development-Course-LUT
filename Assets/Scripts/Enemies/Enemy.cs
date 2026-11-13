@@ -1,0 +1,231 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+[RequireComponent(typeof(Rigidbody2D), typeof(BoxCollider2D), typeof(Health))]
+public abstract class Enemy : MonoBehaviour
+{
+    [Header("Combat")]
+    [SerializeField] private int contactDamage = 6;
+    [SerializeField] private int experienceReward = 25;
+    [SerializeField] private Vector2 hurtKnockback = new Vector2(3f, 3f);
+    [SerializeField] protected float hurtStunTime = 0.25f;
+    [SerializeField] private Color hurtFlashColor = new Color(1f, 0.4f, 0.4f);
+    [SerializeField] private float hurtFlashTime = 0.1f;
+
+    [Header("Visuals")]
+    [SerializeField] private bool spriteFacesRight;
+    [SerializeField] private GameObject deathEffect;
+    [SerializeField] private float deathEffectLifetime = 0.5f;
+
+    protected Rigidbody2D rb;
+    protected BoxCollider2D body;
+    protected SpriteRenderer sprite;
+    protected Animator animator;
+    protected Health health;
+    protected HeroController hero;
+    protected Health heroHealth;
+
+    protected int facing = -1;
+    protected bool grounded;
+    protected bool IsDead { get; private set; }
+
+    protected virtual bool DealsContactDamage => true;
+
+    private static readonly List<Enemy> active = new List<Enemy>();
+
+    private Collider2D[] colliders;
+    private int currentAnimation;
+    private ContactFilter2D solidFilter;
+    private readonly List<RaycastHit2D> hits = new List<RaycastHit2D>();
+
+    protected virtual void Awake()
+    {
+        rb = GetComponent<Rigidbody2D>();
+        sprite = GetComponentInChildren<SpriteRenderer>();
+        animator = GetComponentInChildren<Animator>();
+        health = GetComponent<Health>();
+        rb.freezeRotation = true;
+
+        foreach (BoxCollider2D box in GetComponents<BoxCollider2D>())
+        {
+            if (!box.isTrigger) body = box;
+        }
+
+        colliders = GetComponents<Collider2D>();
+        solidFilter = new ContactFilter2D { useTriggers = false };
+    }
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetRegistry()
+    {
+        active.Clear();
+    }
+
+    protected virtual void OnDestroy()
+    {
+        active.Remove(this);
+    }
+
+    private void IgnoreOtherEnemies()
+    {
+        active.RemoveAll(enemy => enemy == null);
+
+        foreach (Enemy other in active)
+        {
+            foreach (Collider2D mine in colliders)
+            {
+                foreach (Collider2D theirs in other.colliders)
+                    Physics2D.IgnoreCollision(mine, theirs);
+            }
+        }
+
+        active.Add(this);
+    }
+
+    protected virtual void OnEnable()
+    {
+        health.Damaged += HandleDamaged;
+        health.Died += HandleDied;
+    }
+
+    protected virtual void OnDisable()
+    {
+        health.Damaged -= HandleDamaged;
+        health.Died -= HandleDied;
+    }
+
+    protected virtual void Start()
+    {
+        IgnoreOtherEnemies();
+
+        hero = FindFirstObjectByType<HeroController>();
+        if (hero == null) return;
+
+        heroHealth = hero.Stats.Health;
+        foreach (Collider2D heroCollider in hero.GetComponents<Collider2D>())
+            Physics2D.IgnoreCollision(body, heroCollider);
+    }
+
+    protected virtual void FixedUpdate()
+    {
+        grounded = CheckGround();
+    }
+
+    private void LateUpdate()
+    {
+        sprite.flipX = (facing > 0) != spriteFacesRight;
+    }
+
+    protected virtual void OnHurt()
+    {
+    }
+
+    protected bool HeroAlive()
+    {
+        return hero != null && heroHealth != null && !heroHealth.IsDead;
+    }
+
+    protected float DistanceToHero()
+    {
+        return Vector2.Distance(hero.transform.position, transform.position);
+    }
+
+    protected void FaceHero()
+    {
+        if (!HeroAlive()) return;
+
+        float dx = hero.transform.position.x - transform.position.x;
+        if (Mathf.Abs(dx) > 0.1f) facing = dx > 0f ? 1 : -1;
+    }
+
+    protected void SetHorizontalSpeed(float speed)
+    {
+        rb.linearVelocity = new Vector2(speed, rb.linearVelocity.y);
+    }
+
+    protected bool BlockedAhead()
+    {
+        if (!grounded) return false;
+
+        var direction = new Vector2(facing, 0f);
+        int count = body.Cast(direction, solidFilter, hits, 0.1f);
+        for (int i = 0; i < count; i++)
+        {
+            if (!IsDynamic(hits[i]) && Mathf.Abs(hits[i].normal.x) > 0.7f) return true;
+        }
+
+        Bounds bounds = body.bounds;
+        var frontFoot = new Vector2(facing > 0 ? bounds.max.x + 0.1f : bounds.min.x - 0.1f, bounds.min.y + 0.05f);
+        count = Physics2D.Raycast(frontFoot, Vector2.down, solidFilter, hits, 1f);
+        for (int i = 0; i < count; i++)
+        {
+            if (!IsDynamic(hits[i])) return false;
+        }
+        return true;
+    }
+
+    protected void PlayAnimation(int animation, bool restart = false)
+    {
+        if (animation == currentAnimation && !restart) return;
+
+        currentAnimation = animation;
+        animator.Play(animation, 0, 0f);
+    }
+
+    private bool CheckGround()
+    {
+        int count = body.Cast(Vector2.down, solidFilter, hits, 0.05f);
+        for (int i = 0; i < count; i++)
+        {
+            if (!IsDynamic(hits[i]) && hits[i].normal.y > 0.6f) return true;
+        }
+        return false;
+    }
+
+    private static bool IsDynamic(RaycastHit2D hit)
+    {
+        return hit.rigidbody != null && hit.rigidbody.bodyType == RigidbodyType2D.Dynamic;
+    }
+
+    private void OnTriggerStay2D(Collider2D other)
+    {
+        if (IsDead || !DealsContactDamage || !HeroAlive()) return;
+        if (other.attachedRigidbody == null || other.attachedRigidbody.gameObject != hero.gameObject) return;
+
+        heroHealth.TakeDamage(contactDamage, transform.position);
+    }
+
+    private void HandleDamaged(Vector2 source)
+    {
+        if (health.IsDead) return;
+
+        int away = source.x > transform.position.x ? -1 : 1;
+        facing = -away;
+        rb.linearVelocity = new Vector2(hurtKnockback.x * away, hurtKnockback.y);
+        StartCoroutine(Flash());
+        OnHurt();
+    }
+
+    private IEnumerator Flash()
+    {
+        sprite.color = hurtFlashColor;
+        yield return new WaitForSeconds(hurtFlashTime);
+        sprite.color = Color.white;
+    }
+
+    private void HandleDied()
+    {
+        IsDead = true;
+
+        if (hero != null) hero.Stats.AddExperience(experienceReward);
+
+        if (deathEffect != null)
+        {
+            GameObject effect = Instantiate(deathEffect, sprite.bounds.center, Quaternion.identity);
+            Destroy(effect, deathEffectLifetime);
+        }
+
+        Destroy(gameObject);
+    }
+}
