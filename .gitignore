@@ -109,3 +109,4 @@ InitTestScene*.unity*
 # Folders
 /[Aa]ssets/Art/Paid/
 /[Aa]ssets/Art/Paid.meta
+.DS_Store
