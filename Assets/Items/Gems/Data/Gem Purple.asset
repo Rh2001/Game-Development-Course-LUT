@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00b1972d4fcfc434b9313d7e91796e9f, type: 3}
+  m_Name: Gem Purple
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  id: gem_purple
+  displayName: Purple Gem
+  icon: {fileID: 1276603161064705402, guid: c189c4682a568fb44a6e8826fbd7bac4, type: 3}
+  value: 75

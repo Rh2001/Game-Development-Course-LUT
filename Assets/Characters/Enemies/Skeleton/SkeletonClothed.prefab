@@ -266,7 +266,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Skeleton
   contactDamage: 6
-  experienceReward: 25
+  experienceReward: 15
   hurtKnockback: {x: 3, y: 3}
   hurtStunTime: 0.25
   hurtFlashColor: {r: 1, g: 0.4, b: 0.4, a: 1}
@@ -274,6 +274,7 @@ MonoBehaviour:
   spriteFacesRight: 0
   deathEffect: {fileID: 8853001598726574154, guid: 853420d7b5c36714cb2a86996287cad0, type: 3}
   deathEffectLifetime: 0.5
+  dropChance: 30
   riseRadius: 4
   riseDuration: 0.75
   walkSpeed: 2.5

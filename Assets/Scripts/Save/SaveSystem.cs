@@ -48,6 +48,7 @@ public static class SaveSystem
             position = hero.transform.position,
             facing = hero.Facing,
             hero = hero.Stats.CaptureState(),
+            inventory = hero.Inventory.CaptureState(),
         };
 
         try
@@ -91,6 +92,7 @@ public static class SaveSystem
         }
 
         hero.Stats.RestoreState(data.hero);
+        hero.Inventory.RestoreState(data.inventory);
         hero.PlaceAt(data.position, data.facing);
     }
 }

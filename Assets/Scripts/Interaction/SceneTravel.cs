@@ -4,6 +4,7 @@ using UnityEngine.SceneManagement;
 public static class SceneTravel
 {
     private static HeroSaveData pendingHero;
+    private static InventorySaveData pendingInventory;
     private static string pendingSpawn;
     private static bool travelling;
 
@@ -11,6 +12,7 @@ public static class SceneTravel
     private static void Initialize()
     {
         pendingHero = null;
+        pendingInventory = null;
         pendingSpawn = null;
         travelling = false;
         SceneManager.sceneLoaded -= OnSceneLoaded;
@@ -28,6 +30,7 @@ public static class SceneTravel
         }
 
         pendingHero = hero.Stats.CaptureState();
+        pendingInventory = hero.Inventory.CaptureState();
         pendingSpawn = spawnId;
         travelling = true;
 
@@ -49,6 +52,7 @@ public static class SceneTravel
         }
 
         hero.Stats.RestoreState(pendingHero);
+        hero.Inventory.RestoreState(pendingInventory);
 
         SpawnPoint spawn = SpawnPoint.Find(pendingSpawn);
         if (spawn != null)

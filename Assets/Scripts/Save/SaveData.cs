@@ -11,6 +11,20 @@ public class GameSaveData
     public Vector2 position;
     public int facing = 1;
     public HeroSaveData hero = new HeroSaveData();
+    public InventorySaveData inventory = new InventorySaveData();
+}
+
+[Serializable]
+public class InventorySaveData
+{
+    public List<ItemStack> items = new List<ItemStack>();
+}
+
+[Serializable]
+public class ItemStack
+{
+    public string id;
+    public int count;
 }
 
 [Serializable]

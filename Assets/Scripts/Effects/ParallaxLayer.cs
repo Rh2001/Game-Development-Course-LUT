@@ -10,7 +10,10 @@ public class ParallaxLayer : MonoBehaviour
     [Tooltip("Repeat this sprite endlessly to the left and right so the layer never runs out while scrolling. The sprite should be at least as wide as the screen.")]
     [SerializeField] private bool repeatHorizontally = true;
 
-    [Tooltip("Snap the layer to whole screen pixels relative to the camera, keeping the pixel art crisp while it scrolls.")]
+    [Tooltip("Scale this layer at runtime so it always covers the camera view, whatever the screen size. It is centred on the camera when the camera is at the room's centre. With parallax below 1, it is made just big enough that its edges never show anywhere inside the room's camera bounds. The layer's own X/Y position and scale are ignored while this is on (Z is kept for draw order).")]
+    [SerializeField] private bool fitToCamera;
+
+    [Tooltip("Snap the layer to whole screen pixels relative to the camera, keeping the pixel art crisp while it scrolls. With Fit To Camera on, also rounds the scale up so every art pixel covers a whole number of screen pixels.")]
     [SerializeField] private bool snapToPixels = true;
 
     private SpriteRenderer source;
@@ -62,9 +65,9 @@ public class ParallaxLayer : MonoBehaviour
         if (brain.OutputCamera != null) Apply(brain.OutputCamera);
     }
 
-    // The layer sits at its authored position when the camera is at the anchor (the room's centre,
-    // or wherever the camera started if the layer isn't inside a room) and drifts by the camera's
-    // movement times the parallax factor from there.
+    // The layer sits at its authored position (or centred on the anchor, when fitting the camera) when
+    // the camera is at the anchor: the room's centre, or wherever the camera started if the layer isn't
+    // inside a room. It drifts by the camera's movement times the parallax factor from there.
     private void Apply(Camera viewCamera)
     {
         if (room != null) SetVisible(Room.Current == room);
@@ -77,7 +80,11 @@ public class ParallaxLayer : MonoBehaviour
             hasAnchor = true;
         }
 
-        Vector2 position = (Vector2)authoredPosition + Vector2.Scale(cameraPosition - anchor, parallax);
+        Vector2 basePosition = authoredPosition;
+        if (fitToCamera && viewCamera.orthographic && source.sprite != null)
+            basePosition = anchor - FitToView(viewCamera);
+
+        Vector2 position = basePosition + Vector2.Scale(cameraPosition - anchor, parallax);
 
         if (repeatHorizontally && tileWidth > 0f)
             position.x += Mathf.Round((cameraPosition.x - position.x) / tileWidth) * tileWidth;
@@ -92,6 +99,41 @@ public class ParallaxLayer : MonoBehaviour
         }
 
         transform.position = new Vector3(position.x, position.y, authoredPosition.z);
+    }
+
+    // Below parallax 1 the layer drifts against the camera as it crosses the room, so on top of the view
+    // it needs room for the furthest it can drift: |1 - parallax| times how far the camera can travel
+    // inside the room's bounds. A repeating layer only needs half the view's width, since its side tiles
+    // cover the rest. Returns the sprite's centre relative to its pivot, so the caller can centre it.
+    private Vector2 FitToView(Camera viewCamera)
+    {
+        float viewHeight = 2f * viewCamera.orthographicSize;
+        Vector2 view = new Vector2(viewHeight * viewCamera.aspect, viewHeight);
+        Vector2 needed = view;
+
+        if (room != null && room.CameraBounds != null)
+        {
+            Vector2 travel = Vector2.Max(Vector2.zero, (Vector2)room.CameraBounds.bounds.size - view);
+            needed += new Vector2(Mathf.Abs(1f - parallax.x) * travel.x, Mathf.Abs(1f - parallax.y) * travel.y);
+        }
+
+        if (repeatHorizontally) needed.x = view.x * 0.5f;
+
+        bool pixelArt = snapToPixels && viewCamera.pixelHeight > 0;
+        if (pixelArt) needed += Vector2.one * (2f * viewHeight / viewCamera.pixelHeight);
+
+        Bounds spriteBounds = source.sprite.bounds;
+        float scale = Mathf.Max(needed.x / spriteBounds.size.x, needed.y / spriteBounds.size.y);
+
+        if (pixelArt)
+        {
+            float screenPixelsPerTexel = scale * viewCamera.pixelHeight / viewHeight / source.sprite.pixelsPerUnit;
+            scale *= Mathf.Ceil(screenPixelsPerTexel - 0.001f) / screenPixelsPerTexel;
+        }
+
+        transform.localScale = new Vector3(scale, scale, 1f);
+        tileWidth = spriteBounds.size.x * scale;
+        return spriteBounds.center * scale;
     }
 
     private SpriteRenderer[] CreateTiles()

@@ -18,6 +18,13 @@ public abstract class Enemy : MonoBehaviour
     [SerializeField] private GameObject deathEffect;
     [SerializeField] private float deathEffectLifetime = 0.5f;
 
+    [Header("Drops")]
+    [Tooltip("Chance this kind of enemy drops anything when killed, in percent. If it does, the loot table picks what drops.")]
+    [SerializeField, Range(0f, 100f)] private float dropChance = 30f;
+
+    [Tooltip("What this enemy can drop, and how likely each item is once a drop happens. Leave empty to use the shared EnemyLoot table in Assets/Resources.")]
+    [SerializeField] private LootTable lootTable;
+
     protected Rigidbody2D rb;
     protected BoxCollider2D body;
     protected SpriteRenderer sprite;
@@ -152,7 +159,7 @@ public abstract class Enemy : MonoBehaviour
         int count = body.Cast(direction, solidFilter, hits, 0.1f);
         for (int i = 0; i < count; i++)
         {
-            if (!IsDynamic(hits[i]) && Mathf.Abs(hits[i].normal.x) > 0.7f) return true;
+            if (!IsDynamic(hits[i]) && !OneWayPlatform.IsOneWay(hits[i].collider) && Mathf.Abs(hits[i].normal.x) > 0.7f) return true;
         }
 
         Bounds bounds = body.bounds;
@@ -178,7 +185,7 @@ public abstract class Enemy : MonoBehaviour
         int count = body.Cast(Vector2.down, solidFilter, hits, 0.05f);
         for (int i = 0; i < count; i++)
         {
-            if (!IsDynamic(hits[i]) && hits[i].normal.y > 0.6f) return true;
+            if (!IsDynamic(hits[i]) && hits[i].normal.y > 0.6f && OneWayPlatform.CanStandOn(hits[i], body)) return true;
         }
         return false;
     }
@@ -219,6 +226,10 @@ public abstract class Enemy : MonoBehaviour
         IsDead = true;
 
         if (hero != null) hero.Stats.AddExperience(experienceReward);
+
+        LootTable loot = lootTable != null ? lootTable : LootTable.Default;
+        if (loot != null && dropChance > 0f && Random.value * 100f <= dropChance)
+            loot.Roll(body != null ? (Vector2)body.bounds.center : (Vector2)transform.position);
 
         if (deathEffect != null)
         {

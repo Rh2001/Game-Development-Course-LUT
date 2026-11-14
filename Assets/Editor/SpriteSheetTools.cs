@@ -10,7 +10,9 @@ public static class SpriteSheetTools
 {
     public const int PixelsPerUnit = 16;
 
-    public static void SliceGrid(string path, int cellWidth, int cellHeight, Vector2 pivot)
+    // cropBottom skips that many pixel rows at the bottom of every cell, e.g. to cut off a baked-in shadow.
+    // The pivot is relative to the cropped rectangle.
+    public static void SliceGrid(string path, int cellWidth, int cellHeight, Vector2 pivot, int cropBottom = 0)
     {
         var importer = (TextureImporter)AssetImporter.GetAtPath(path);
         importer.textureType = TextureImporterType.Sprite;
@@ -37,7 +39,7 @@ public static class SpriteSheetTools
         {
             SpriteRect rect = i < existing.Length ? existing[i] : new SpriteRect { spriteID = GUID.Generate() };
             rect.name = $"{sheetName}_{i}";
-            rect.rect = new Rect(i * cellWidth, 0, cellWidth, cellHeight);
+            rect.rect = new Rect(i * cellWidth, cropBottom, cellWidth, cellHeight - cropBottom);
             rect.alignment = SpriteAlignment.Custom;
             rect.pivot = pivot;
             rects[i] = rect;

@@ -311,10 +311,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0
-    y: 0.03012048
-    width: 1
-    height: 0.9386295
+    x: 0.40658864
+    y: 0
+    width: 0.39917162
+    height: 0.44790316
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -663,9 +663,9 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 24300002, guid: 877c995ed100ad84396ca0b0d10626bc, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 8d5cc3827b1e9984a9e3d5c4fb3b84c4, type: 3}
+  m_Resource: {fileID: 8300000, guid: 9ef446dbd3c4b4e45a83c8c0dae08cba, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.77
   m_Pitch: 1
   Loop: 0
   Mute: 0

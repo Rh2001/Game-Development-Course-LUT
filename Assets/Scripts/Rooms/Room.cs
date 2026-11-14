@@ -11,6 +11,7 @@ public class Room : MonoBehaviour
     [SerializeField] private bool respawnEnemies = true;
 
     public static Room Current { get; private set; }
+    public static event System.Action<Room> Left;
     public Collider2D CameraBounds => cameraBounds;
 
     private struct EnemySpawn
@@ -28,6 +29,7 @@ public class Room : MonoBehaviour
     private static void ResetStatics()
     {
         Current = null;
+        Left = null;
     }
 
     private void Awake()
@@ -57,6 +59,7 @@ public class Room : MonoBehaviour
     {
         if (Current == this) Current = null;
         if (respawnEnemies) RespawnEnemies();
+        Left?.Invoke(this);
     }
 
     // Copies of the enemies are kept under a disabled object, so they exist as untouched
