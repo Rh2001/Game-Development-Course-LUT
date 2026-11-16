@@ -8,6 +8,7 @@ public class GameSaveData
     public int version;
     public string savedAt;
     public string scene;
+    public string room;
     public Vector2 position;
     public int facing = 1;
     public HeroSaveData hero = new HeroSaveData();

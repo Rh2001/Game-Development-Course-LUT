@@ -230,7 +230,7 @@ MonoBehaviour:
   jumpHeight: 4.5
   jumpCutMultiplier: 0.5
   gravityScale: 3
-  fallGravityMultiplier: 1.6
+  fallGravityMultiplier: 1.2
   maxFallSpeed: 20
   coyoteTime: 0.1
   jumpBufferTime: 0.12

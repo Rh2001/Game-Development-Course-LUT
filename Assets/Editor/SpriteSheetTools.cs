@@ -14,13 +14,7 @@ public static class SpriteSheetTools
     // The pivot is relative to the cropped rectangle.
     public static void SliceGrid(string path, int cellWidth, int cellHeight, Vector2 pivot, int cropBottom = 0)
     {
-        var importer = (TextureImporter)AssetImporter.GetAtPath(path);
-        importer.textureType = TextureImporterType.Sprite;
-        importer.spriteImportMode = SpriteImportMode.Multiple;
-        importer.spritePixelsPerUnit = PixelsPerUnit;
-        importer.filterMode = FilterMode.Point;
-        importer.textureCompression = TextureImporterCompression.Uncompressed;
-        importer.mipmapEnabled = false;
+        TextureImporter importer = PixelArtImporter(path, SpriteImportMode.Multiple);
         importer.GetSourceTextureWidthAndHeight(out int width, out _);
 
         var factory = new SpriteDataProviderFactories();
@@ -54,15 +48,43 @@ public static class SpriteSheetTools
         importer.SaveAndReimport();
     }
 
+    // Replaces the sheet's sprites with exactly these. A sprite that keeps its name keeps its ID, so references to it survive.
+    public static void SliceRects(string path, IList<(string name, Rect rect, Vector2 pivot)> sprites)
+    {
+        TextureImporter importer = PixelArtImporter(path, SpriteImportMode.Multiple);
+
+        var factory = new SpriteDataProviderFactories();
+        factory.Init();
+        ISpriteEditorDataProvider provider = factory.GetSpriteEditorDataProviderFromObject(importer);
+        provider.InitSpriteEditorDataProvider();
+
+        Dictionary<string, SpriteRect> existing = provider.GetSpriteRects()
+            .GroupBy(r => r.name)
+            .ToDictionary(g => g.Key, g => g.First());
+
+        var rects = new SpriteRect[sprites.Count];
+        var namePairs = new List<SpriteNameFileIdPair>();
+        for (int i = 0; i < sprites.Count; i++)
+        {
+            (string name, Rect area, Vector2 pivot) = sprites[i];
+            SpriteRect rect = existing.TryGetValue(name, out SpriteRect found) ? found : new SpriteRect { spriteID = GUID.Generate() };
+            rect.name = name;
+            rect.rect = area;
+            rect.alignment = SpriteAlignment.Custom;
+            rect.pivot = pivot;
+            rects[i] = rect;
+            namePairs.Add(new SpriteNameFileIdPair(name, rect.spriteID));
+        }
+
+        provider.SetSpriteRects(rects);
+        provider.GetDataProvider<ISpriteNameFileIdDataProvider>().SetNameFileIdPairs(namePairs);
+        provider.Apply();
+        importer.SaveAndReimport();
+    }
+
     public static Sprite ImportSingleFrame(string path, Vector2 pivot)
     {
-        var importer = (TextureImporter)AssetImporter.GetAtPath(path);
-        importer.textureType = TextureImporterType.Sprite;
-        importer.spriteImportMode = SpriteImportMode.Single;
-        importer.spritePixelsPerUnit = PixelsPerUnit;
-        importer.filterMode = FilterMode.Point;
-        importer.textureCompression = TextureImporterCompression.Uncompressed;
-        importer.mipmapEnabled = false;
+        TextureImporter importer = PixelArtImporter(path, SpriteImportMode.Single);
 
         var settings = new TextureImporterSettings();
         importer.ReadTextureSettings(settings);
@@ -72,6 +94,21 @@ public static class SpriteSheetTools
         importer.SaveAndReimport();
 
         return AssetDatabase.LoadAssetAtPath<Sprite>(path);
+    }
+
+    private static TextureImporter PixelArtImporter(string path, SpriteImportMode mode)
+    {
+        var importer = (TextureImporter)AssetImporter.GetAtPath(path);
+        importer.textureType = TextureImporterType.Sprite;
+        importer.spriteImportMode = mode;
+        importer.spritePixelsPerUnit = PixelsPerUnit;
+        importer.filterMode = FilterMode.Point;
+        importer.textureCompression = TextureImporterCompression.Uncompressed;
+        importer.mipmapEnabled = false;
+
+        importer.GetSourceTextureWidthAndHeight(out int width, out int height);
+        importer.maxTextureSize = Mathf.Max(importer.maxTextureSize, Mathf.NextPowerOfTwo(Mathf.Max(width, height)));
+        return importer;
     }
 
     public static Sprite[] LoadSprites(string path)

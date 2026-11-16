@@ -8,7 +8,8 @@ public class SpeechBubble : MonoBehaviour
     [SerializeField] private float maxWidth = 9f;
     [SerializeField] private float fontSize = 5f;
     [SerializeField] private TMP_FontAsset font;
-    [SerializeField] private Vector2 padding = new Vector2(0.4f, 0.25f);
+    [SerializeField] private Vector2 padding = new Vector2(0.75f, 0.25f);
+    [SerializeField] private float minWidth = 2f;
     [SerializeField] private Color textColor = Color.white;
     [SerializeField] private Color backgroundColor = new Color(0f, 0f, 0f, 0.75f);
     [SerializeField] private float fadeDuration = 0.15f;
@@ -20,6 +21,7 @@ public class SpeechBubble : MonoBehaviour
     private GameObject root;
     private TextMeshPro text;
     private SpriteRenderer background;
+    private Sprite frame;
     private Coroutine fade;
 
     public void Configure(Vector2 newOffset, float newFontSize)
@@ -67,8 +69,12 @@ public class SpeechBubble : MonoBehaviour
         background.enabled = measured;
         if (measured)
         {
+            Vector2 size = (Vector2)bounds.size + padding * 2f;
             background.transform.localPosition = text.transform.localPosition + bounds.center;
-            background.transform.localScale = (Vector2)bounds.size + padding * 2f;
+            if (frame != null)
+                background.size = FrameSize(size);
+            else
+                background.transform.localScale = size;
         }
 
         FadeTo(1f);
@@ -91,8 +97,17 @@ public class SpeechBubble : MonoBehaviour
         var backgroundObject = new GameObject("Background");
         backgroundObject.transform.SetParent(root.transform, false);
         background = backgroundObject.AddComponent<SpriteRenderer>();
-        Texture2D white = Texture2D.whiteTexture;
-        background.sprite = Sprite.Create(white, new Rect(0, 0, white.width, white.height), new Vector2(0.5f, 0.5f), white.width);
+        frame = UiTheme.Current.Frame;
+        if (frame != null)
+        {
+            background.sprite = frame;
+            background.drawMode = SpriteDrawMode.Sliced;
+        }
+        else
+        {
+            Texture2D white = Texture2D.whiteTexture;
+            background.sprite = Sprite.Create(white, new Rect(0, 0, white.width, white.height), new Vector2(0.5f, 0.5f), white.width);
+        }
         background.sortingOrder = sortingOrder;
 
         var textObject = new GameObject("Text");
@@ -133,9 +148,19 @@ public class SpeechBubble : MonoBehaviour
         fade = null;
     }
 
+    // Never shorter than the frame art, so its ornamented ends aren't squashed; snapped to whole art pixels.
+    private Vector2 FrameSize(Vector2 size)
+    {
+        float ppu = frame.pixelsPerUnit;
+        float width = Mathf.Max(size.x, minWidth);
+        float height = Mathf.Max(size.y, frame.rect.height / ppu);
+        return new Vector2(Mathf.Ceil(width * ppu) / ppu, Mathf.Ceil(height * ppu) / ppu);
+    }
+
     private void SetAlpha(float alpha)
     {
         text.color = new Color(textColor.r, textColor.g, textColor.b, textColor.a * alpha);
-        background.color = new Color(backgroundColor.r, backgroundColor.g, backgroundColor.b, backgroundColor.a * alpha);
+        Color tint = frame != null ? Color.white : backgroundColor;
+        background.color = new Color(tint.r, tint.g, tint.b, tint.a * alpha);
     }
 }

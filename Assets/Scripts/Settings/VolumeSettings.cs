@@ -11,19 +11,20 @@ public class VolumeSettings : MonoBehaviour
     private const string MasterParameter = "MasterVolume";
     private const string SfxParameter = "SFXVolume";
     private const string SfxGroupPath = "Master/SFX";
+    private const string MasterGroupPath = "Master";
 
     private static AudioMixer mixer;
 
     public static float MasterVolume => GameSettings.Data.masterVolume;
     public static float SfxVolume => GameSettings.Data.sfxVolume;
 
-    public static AudioMixerGroup SfxGroup
+    public static AudioMixerGroup SfxGroup => FindGroup(SfxGroupPath);
+    public static AudioMixerGroup MasterGroup => FindGroup(MasterGroupPath);
+
+    private static AudioMixerGroup FindGroup(string path)
     {
-        get
-        {
-            AudioMixerGroup[] groups = Mixer != null ? Mixer.FindMatchingGroups(SfxGroupPath) : null;
-            return groups != null && groups.Length > 0 ? groups[0] : null;
-        }
+        AudioMixerGroup[] groups = Mixer != null ? Mixer.FindMatchingGroups(path) : null;
+        return groups != null && groups.Length > 0 ? groups[0] : null;
     }
 
     private static AudioMixer Mixer

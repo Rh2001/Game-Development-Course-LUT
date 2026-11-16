@@ -18,6 +18,19 @@ public abstract class Enemy : MonoBehaviour
     [SerializeField] private GameObject deathEffect;
     [SerializeField] private float deathEffectLifetime = 0.5f;
 
+    [Tooltip("Seconds the body stays after dying, so a death animation can play, before it vanishes in the death effect. 0 removes it at once.")]
+    [SerializeField] private float corpseTime;
+
+    [Header("Sounds")]
+    [Tooltip("Played once when the enemy first notices the hero. One is picked at random if there are several. Leave empty for silence.")]
+    [SerializeField] private AudioClip[] wakeUpSounds;
+
+    [Tooltip("Played when the enemy dies. One is picked at random if there are several. Leave empty for silence.")]
+    [SerializeField] private AudioClip[] deathSounds;
+
+    [Tooltip("Volume of the wake-up and death sounds.")]
+    [SerializeField, Range(0f, 1f)] private float soundVolume = 1f;
+
     [Header("Drops")]
     [Tooltip("Chance this kind of enemy drops anything when killed, in percent. If it does, the loot table picks what drops.")]
     [SerializeField, Range(0f, 100f)] private float dropChance = 30f;
@@ -37,7 +50,15 @@ public abstract class Enemy : MonoBehaviour
     protected bool grounded;
     protected bool IsDead { get; private set; }
 
+    private bool hasWokenUp;
+
     protected virtual bool DealsContactDamage => true;
+
+    // False while an enemy shouldn't be knocked back or interrupted by hits, e.g. mid-attack. It still takes damage.
+    protected virtual bool Staggers => true;
+
+    // How long the body stays after dying. Enemies with their own death sequence can ask for longer.
+    protected virtual float CorpseTime => corpseTime;
 
     private static readonly List<Enemy> active = new List<Enemy>();
 
@@ -72,6 +93,29 @@ public abstract class Enemy : MonoBehaviour
     protected virtual void OnDestroy()
     {
         active.Remove(this);
+    }
+
+    // Call when the enemy first notices the hero. Plays a wake-up sound the first time only.
+    protected void WakeUp()
+    {
+        if (hasWokenUp) return;
+        hasWokenUp = true;
+        PlaySound(wakeUpSounds);
+    }
+
+    // Plays from a short-lived object of its own, so the sound isn't cut off when the enemy is destroyed.
+    private void PlaySound(AudioClip[] clips)
+    {
+        if (clips == null || clips.Length == 0) return;
+
+        AudioClip clip = clips[Random.Range(0, clips.Length)];
+        if (clip == null) return;
+
+        var player = new GameObject($"{name} Sound").AddComponent<AudioSource>();
+        player.transform.position = transform.position;
+        player.outputAudioMixerGroup = VolumeSettings.SfxGroup;
+        player.PlayOneShot(clip, soundVolume);
+        Destroy(player.gameObject, clip.length);
     }
 
     private void IgnoreOtherEnemies()
@@ -128,6 +172,10 @@ public abstract class Enemy : MonoBehaviour
     {
     }
 
+    protected virtual void OnDied()
+    {
+    }
+
     protected bool HeroAlive()
     {
         return hero != null && heroHealth != null && !heroHealth.IsDead;
@@ -149,6 +197,21 @@ public abstract class Enemy : MonoBehaviour
     protected void SetHorizontalSpeed(float speed)
     {
         rb.linearVelocity = new Vector2(speed, rb.linearVelocity.y);
+    }
+
+    // Solves the jump so the arc peaks height above the higher of the two points and comes down on target.
+    protected void LaunchToward(Vector2 target, float height, float maxHorizontalSpeed)
+    {
+        float gravity = Mathf.Abs(Physics2D.gravity.y) * rb.gravityScale;
+        float dx = target.x - transform.position.x;
+        float dy = target.y - transform.position.y;
+        float apex = height + Mathf.Max(0f, dy);
+
+        float riseSpeed = Mathf.Sqrt(2f * gravity * apex);
+        float airTime = riseSpeed / gravity + Mathf.Sqrt(2f * Mathf.Max(apex - dy, 0.01f) / gravity);
+        float horizontalSpeed = Mathf.Clamp(dx / airTime, -maxHorizontalSpeed, maxHorizontalSpeed);
+
+        rb.linearVelocity = new Vector2(horizontalSpeed, riseSpeed);
     }
 
     protected bool BlockedAhead()
@@ -207,10 +270,12 @@ public abstract class Enemy : MonoBehaviour
     {
         if (health.IsDead) return;
 
+        StartCoroutine(Flash());
+        if (!Staggers) return;
+
         int away = source.x > transform.position.x ? -1 : 1;
         facing = -away;
         rb.linearVelocity = new Vector2(hurtKnockback.x * away, hurtKnockback.y);
-        StartCoroutine(Flash());
         OnHurt();
     }
 
@@ -231,6 +296,27 @@ public abstract class Enemy : MonoBehaviour
         if (loot != null && dropChance > 0f && Random.value * 100f <= dropChance)
             loot.Roll(body != null ? (Vector2)body.bounds.center : (Vector2)transform.position);
 
+        PlaySound(deathSounds);
+
+        if (CorpseTime <= 0f)
+        {
+            Vanish();
+            return;
+        }
+
+        rb.linearVelocity = new Vector2(0f, Mathf.Min(rb.linearVelocity.y, 0f));
+        OnDied();
+        StartCoroutine(VanishAfterCorpseTime());
+    }
+
+    private IEnumerator VanishAfterCorpseTime()
+    {
+        yield return new WaitForSeconds(CorpseTime);
+        Vanish();
+    }
+
+    private void Vanish()
+    {
         if (deathEffect != null)
         {
             GameObject effect = Instantiate(deathEffect, sprite.bounds.center, Quaternion.identity);

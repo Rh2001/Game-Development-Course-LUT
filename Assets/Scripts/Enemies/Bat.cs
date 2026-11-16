@@ -98,6 +98,7 @@ public class Bat : Enemy
         flightLineY = swoopToHero && HeroAlive() ? hero.transform.position.y + targetHeight : start.y;
 
         PlayAnimation(FlyAnim);
+        WakeUp();
     }
 
     private void OnDrawGizmosSelected()

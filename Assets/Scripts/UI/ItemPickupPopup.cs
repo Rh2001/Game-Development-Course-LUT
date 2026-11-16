@@ -1,8 +1,7 @@
 using System.Collections.Generic;
-using TMPro;
 using UnityEngine;
-using UnityEngine.UI;
 
+// The frame, font and text colour come from the UI Theme asset in Resources.
 public class ItemPickupPopup : MonoBehaviour
 {
     public enum Corner
@@ -10,25 +9,6 @@ public class ItemPickupPopup : MonoBehaviour
         BottomRight,
         TopRight,
     }
-
-    [Header("Look")]
-    [Tooltip("Frame drawn behind each item name. Its border is set in the Sprite Editor so the ornamented ends keep their shape when it stretches to fit the name.")]
-    [SerializeField] private Sprite frame;
-
-    [Tooltip("TextMeshPro font for the item names. Leave empty for the default TMP font.")]
-    [SerializeField] private TMP_FontAsset font;
-
-    [Tooltip("Size of the item names, in pixels of the 384x216 screen the HUD is drawn at.")]
-    [SerializeField] private float fontSize = 11f;
-
-    [Tooltip("Colour of the item names.")]
-    [SerializeField] private Color textColor = new Color(0.86f, 0.77f, 0.49f);
-
-    [Tooltip("Space between the name and the frame's left and right ends, in HUD pixels.")]
-    [SerializeField] private float padding = 12f;
-
-    [Tooltip("Narrowest the frame gets, in HUD pixels, so short names still show the whole frame.")]
-    [SerializeField] private float minWidth = 64f;
 
     [Header("Placement")]
     [Tooltip("Corner of the screen the names appear in.")]
@@ -58,11 +38,6 @@ public class ItemPickupPopup : MonoBehaviour
 
     [Tooltip("How quickly older names slide out of the way when a new one arrives. Higher is snappier.")]
     [SerializeField] private float slideSpeed = 14f;
-
-    // Matches the HUD canvas, so one canvas unit is one art pixel.
-    private static readonly Vector2 ReferenceResolution = new Vector2(384f, 216f);
-    private const float ReferencePixelsPerUnit = 16f;
-    private const float FallbackHeight = 19f;
 
     private class Entry
     {
@@ -105,62 +80,18 @@ public class ItemPickupPopup : MonoBehaviour
 
     public void Show(string label)
     {
-        if (root == null) CreateCanvas();
+        if (root == null) root = UiTheme.CreateHudCanvas("Item Pickup Names", sortingOrder);
 
-        var entryObject = new GameObject(label, typeof(RectTransform), typeof(CanvasGroup));
-        var rect = (RectTransform)entryObject.transform;
-        rect.SetParent(root, false);
+        RectTransform rect = UiTheme.Current.CreateFramedLabel(root, label);
         rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(1f, corner == Corner.TopRight ? 1f : 0f);
 
-        var background = entryObject.AddComponent<Image>();
-        background.sprite = frame;
-        background.type = Image.Type.Sliced;
-        background.raycastTarget = false;
-
-        var text = new GameObject("Name", typeof(RectTransform)).AddComponent<TextMeshProUGUI>();
-        text.rectTransform.SetParent(rect, false);
-        text.rectTransform.anchorMin = Vector2.zero;
-        text.rectTransform.anchorMax = Vector2.one;
-        text.rectTransform.offsetMin = Vector2.zero;
-        text.rectTransform.offsetMax = Vector2.zero;
-        if (font != null) text.font = font;
-        text.fontSize = fontSize;
-        text.color = textColor;
-        text.alignment = TextAlignmentOptions.Center;
-        text.textWrappingMode = TextWrappingModes.NoWrap;
-        text.raycastTarget = false;
-        text.text = label;
-
-        float height = frame != null ? frame.rect.height * ReferencePixelsPerUnit / frame.pixelsPerUnit : FallbackHeight;
-        float width = Mathf.Max(minWidth, Mathf.Ceil(text.GetPreferredValues(label).x) + padding * 2f);
-        rect.sizeDelta = new Vector2(Mathf.Round(width), height);
-
-        var entry = new Entry { rect = rect, group = entryObject.GetComponent<CanvasGroup>() };
+        var entry = new Entry { rect = rect, group = rect.gameObject.AddComponent<CanvasGroup>() };
         entry.group.alpha = 0f;
         entries.Insert(0, entry);
 
         float fadeStart = fadeInTime + showTime;
         for (int i = maxShown; i < entries.Count; i++)
             entries[i].age = Mathf.Max(entries[i].age, fadeStart);
-    }
-
-    private void CreateCanvas()
-    {
-        var canvasObject = new GameObject("Item Pickup Names", typeof(RectTransform), typeof(Canvas), typeof(CanvasScaler));
-
-        var canvas = canvasObject.GetComponent<Canvas>();
-        canvas.renderMode = RenderMode.ScreenSpaceOverlay;
-        canvas.pixelPerfect = true;
-        canvas.sortingOrder = sortingOrder;
-
-        var scaler = canvasObject.GetComponent<CanvasScaler>();
-        scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
-        scaler.referenceResolution = ReferenceResolution;
-        scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.MatchWidthOrHeight;
-        scaler.matchWidthOrHeight = 1f;
-        scaler.referencePixelsPerUnit = ReferencePixelsPerUnit;
-
-        root = (RectTransform)canvasObject.transform;
     }
 
     // Unscaled time, so names keep fading while the game is paused (for example during the level up freeze).

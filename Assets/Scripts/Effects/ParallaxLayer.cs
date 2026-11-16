@@ -1,3 +1,4 @@
+using System.Linq;
 using Unity.Cinemachine;
 using UnityEngine;
 
@@ -18,6 +19,8 @@ public class ParallaxLayer : MonoBehaviour
 
     private SpriteRenderer source;
     private SpriteRenderer[] tiles;
+    private Renderer[] renderers;
+    private bool[] shownByDefault;
     private Room room;
     private Vector3 authoredPosition;
     private Vector2 anchor;
@@ -32,6 +35,10 @@ public class ParallaxLayer : MonoBehaviour
         room = GetComponentInParent<Room>();
         authoredPosition = transform.position;
         tiles = repeatHorizontally ? CreateTiles() : new[] { source };
+
+        // Includes child sprites, e.g. a layer that is just a parent for separate trees.
+        renderers = GetComponentsInChildren<Renderer>(true);
+        shownByDefault = renderers.Select(r => r.enabled).ToArray();
     }
 
     private void OnEnable()
@@ -172,6 +179,9 @@ public class ParallaxLayer : MonoBehaviour
         if (visible == show) return;
 
         visible = show;
-        foreach (SpriteRenderer tile in tiles) tile.enabled = show;
+        for (int i = 0; i < renderers.Length; i++)
+        {
+            if (renderers[i] != null) renderers[i].enabled = show && shownByDefault[i];
+        }
     }
 }
