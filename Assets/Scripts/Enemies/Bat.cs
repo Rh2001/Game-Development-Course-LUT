@@ -44,6 +44,7 @@ public class Bat : Enemy
     protected override void Awake()
     {
         base.Awake();
+        if (Removed) return;
         rb.bodyType = RigidbodyType2D.Kinematic;
         rb.gravityScale = 0f;
     }

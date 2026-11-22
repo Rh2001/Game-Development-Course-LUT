@@ -15,6 +15,7 @@ public class MainMenu : MonoBehaviour
 
     public void NewGame()
     {
+        WorldState.Clear();
         ScreenFader.LoadScene(firstScene);
     }
 

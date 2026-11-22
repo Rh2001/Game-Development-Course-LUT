@@ -115,12 +115,12 @@ TextureImporter:
       name: spritesheet_0
       rect:
         serializedVersion: 2
-        x: 21
+        x: 0
         y: 0
-        width: 35
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -137,12 +137,12 @@ TextureImporter:
       name: spritesheet_1
       rect:
         serializedVersion: 2
-        x: 101
+        x: 81
         y: 0
-        width: 36
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -159,12 +159,12 @@ TextureImporter:
       name: spritesheet_2
       rect:
         serializedVersion: 2
-        x: 182
+        x: 162
         y: 0
-        width: 36
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -181,12 +181,12 @@ TextureImporter:
       name: spritesheet_3
       rect:
         serializedVersion: 2
-        x: 264
+        x: 243
         y: 0
-        width: 36
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -203,12 +203,12 @@ TextureImporter:
       name: spritesheet_4
       rect:
         serializedVersion: 2
-        x: 346
+        x: 324
         y: 0
-        width: 35
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -225,7 +225,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: ce2497407d8412e4b81aeabe01551764
     internalID: 0
     vertices: []
     indices: 

@@ -22,7 +22,9 @@ public class SpeechBubble : MonoBehaviour
     private TextMeshPro text;
     private SpriteRenderer background;
     private Sprite frame;
-    private Coroutine fade;
+    private float alpha;
+    private float targetAlpha;
+    private bool fading;
 
     public void Configure(Vector2 newOffset, float newFontSize)
     {
@@ -39,7 +41,7 @@ public class SpeechBubble : MonoBehaviour
     public void Prewarm(string sample)
     {
         if (root == null) Build();
-        if (Owner == null) StartCoroutine(PrewarmRoutine(sample));
+        if (Owner == null && isActiveAndEnabled) StartCoroutine(PrewarmRoutine(sample));
     }
 
     // Draws the text once while invisible so the font, material and shader
@@ -52,7 +54,7 @@ public class SpeechBubble : MonoBehaviour
 
         yield return null;
 
-        if (Owner == null && fade == null) root.SetActive(false);
+        if (Owner == null && !fading) root.SetActive(false);
     }
 
     public void Show(string message, Object owner)
@@ -113,7 +115,8 @@ public class SpeechBubble : MonoBehaviour
         var textObject = new GameObject("Text");
         textObject.transform.SetParent(root.transform, false);
         text = textObject.AddComponent<TextMeshPro>();
-        if (font != null) text.font = font;
+        TMP_FontAsset textFont = font != null ? font : UiTheme.Current.Font;
+        if (textFont != null) text.font = textFont;
         text.fontSize = fontSize;
         text.alignment = TextAlignmentOptions.Bottom;
         text.textWrappingMode = TextWrappingModes.Normal;
@@ -125,27 +128,38 @@ public class SpeechBubble : MonoBehaviour
         root.SetActive(false);
     }
 
+    // The fade runs in Update rather than a coroutine, because Hide can be called while the object is being
+    // switched off (a prompt whose trigger is disabled as its scene unloads), when coroutines can't start.
     private void FadeTo(float target)
     {
-        if (fade != null) StopCoroutine(fade);
-        fade = StartCoroutine(Fade(target));
+        targetAlpha = target;
+        fading = true;
+        if (fadeDuration <= 0f) FinishFade();
     }
 
-    private IEnumerator Fade(float target)
+    private void Update()
     {
-        float start = text.alpha;
-        float elapsed = 0f;
+        if (!fading) return;
 
-        while (elapsed < fadeDuration)
-        {
-            elapsed += Time.deltaTime;
-            SetAlpha(Mathf.Lerp(start, target, elapsed / fadeDuration));
-            yield return null;
-        }
+        alpha = Mathf.MoveTowards(alpha, targetAlpha, Time.deltaTime / fadeDuration);
+        SetAlpha(alpha);
+        if (alpha == targetAlpha) FinishFade();
+    }
 
-        SetAlpha(target);
-        if (target <= 0f) root.SetActive(false);
-        fade = null;
+    // A bubble switched off part way through a fade is left where the fade was heading.
+    private void OnDisable()
+    {
+        if (fading) FinishFade();
+    }
+
+    private void FinishFade()
+    {
+        fading = false;
+        alpha = targetAlpha;
+        if (root == null) return;
+
+        SetAlpha(alpha);
+        if (alpha <= 0f) root.SetActive(false);
     }
 
     // Never shorter than the frame art, so its ornamented ends aren't squashed; snapped to whole art pixels.
@@ -159,6 +173,7 @@ public class SpeechBubble : MonoBehaviour
 
     private void SetAlpha(float alpha)
     {
+        if (text == null || background == null) return;
         text.color = new Color(textColor.r, textColor.g, textColor.b, textColor.a * alpha);
         Color tint = frame != null ? Color.white : backgroundColor;
         background.color = new Color(tint.r, tint.g, tint.b, tint.a * alpha);

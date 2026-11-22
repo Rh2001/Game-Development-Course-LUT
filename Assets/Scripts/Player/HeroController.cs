@@ -49,6 +49,25 @@ public class HeroController : MonoBehaviour
     }
 
     [Serializable]
+    private class ComboStep
+    {
+        [Tooltip("Name of the Animator state played for this hit.")]
+        public string animation = "Attack2";
+
+        [Tooltip("Timing, hitbox and damage of this hit. Shown as a dark red box when the hero is selected.")]
+        public AttackSettings attack = new AttackSettings();
+
+        [Tooltip("Seconds into this hit when the next one can start, if Attack was pressed again before then (or during the recovery after). Usually the end of the strike, before the recovery frames. Unused on the last hit.")]
+        public float chainTime = 0.3f;
+
+        [Tooltip("Played when this hit starts, or Sound Delay later. Leave empty to use Attack Sounds.")]
+        public AudioClip sound = null;
+
+        [Tooltip("Seconds into this hit before its sound plays, so it lines up with the actual strike rather than the wind-up. 0 plays it straight away.")]
+        public float soundDelay = 0f;
+    }
+
+    [Serializable]
     private class ArcHitbox
     {
         [Tooltip("Centre of the swing relative to the hero's feet, in units. X is forward, Y is up. Usually around the hero's shoulders.")]
@@ -69,6 +88,10 @@ public class HeroController : MonoBehaviour
         [Tooltip("Grow the arc from Start Angle to End Angle during the attack's hit window, following the spear. Off makes the whole arc active for the entire hit window.")]
         public bool sweep = true;
     }
+
+    [Header("Character")]
+    [Tooltip("Name save files use to remember which character the player is. Each playable character needs its own, matching its entry in Resources/Characters.")]
+    [SerializeField] private string characterId = "hero";
 
     [Header("Running")]
     [Tooltip("Top running speed, in units per second.")]
@@ -144,6 +167,16 @@ public class HeroController : MonoBehaviour
     [Tooltip("Which physics layers the attack can hit.")]
     [SerializeField] private LayerMask hittableLayers = ~0;
 
+    [Header("Ground Combo")]
+    [Tooltip("Seconds into the ground attack above when the first combo hit can start, if Attack was pressed again before then (or during the recovery after). Only used when Combo Follow Ups has entries.")]
+    [SerializeField] private float attackChainTime = 0.25f;
+
+    [Tooltip("Extra hits that follow the ground attack when Attack is pressed again during it, in order. Leave empty for a single attack.")]
+    [SerializeField] private ComboStep[] comboFollowUps = Array.Empty<ComboStep>();
+
+    [Tooltip("Played when the first ground hit starts. With the follow-ups' own sounds, each hit of the combo has its own sound in order. Leave empty to use Attack Sounds.")]
+    [SerializeField] private AudioClip firstHitSound;
+
     [Header("Air Attack")]
     [Tooltip("The downward stab used when attacking in the air. Ends early if the hero lands. Its timing and damage are used with the arc below; the box offset and size only apply if Air Attack Uses Arc is off.")]
     [SerializeField] private AttackSettings airAttack = new AttackSettings(0.43f, 0.2f, 0.43f, new Vector2(1f, 0.5f), new Vector2(2.4f, 1.8f), 1f);
@@ -157,6 +190,9 @@ public class HeroController : MonoBehaviour
     [Header("Crouch Attack")]
     [Tooltip("The low thrust used when attacking while crouched. The hero stays crouched. Shown as a yellow box when the hero is selected.")]
     [SerializeField] private AttackSettings crouchAttack = new AttackSettings(0.33f, 0.08f, 0.33f, new Vector2(2f, 0.8f), new Vector2(3f, 0.8f), 1f);
+
+    [Tooltip("The crouch attack also blocks: from the moment it starts until it ends, hits from the front do nothing while it still deals its damage. Hits from behind still land.")]
+    [SerializeField] private bool crouchAttackBlocks;
 
     [Header("Charge Attack (ability)")]
     [Tooltip("Seconds Attack must be held before releasing it does a charge attack. Needs the Charge Attack ability.")]
@@ -172,7 +208,10 @@ public class HeroController : MonoBehaviour
     [SerializeField] private AttackSettings chargeAttack = new AttackSettings(0.35f, 0f, 0.35f, new Vector2(1.6f, 1.3f), new Vector2(2.6f, 1.2f), 2f);
 
     [Header("Special Attack (ability)")]
-    [Tooltip("Mana spent on each special attack. Needs the Special Attack ability.")]
+    [Tooltip("The ability that has to be unlocked before this character can use their special attack. Characters with different specials should use different abilities.")]
+    [SerializeField] private HeroAbility specialAbility = HeroAbility.SpecialAttack;
+
+    [Tooltip("Mana spent on each special attack. Needs the Special Ability above.")]
     [SerializeField] private int specialManaCost = 10;
 
     [Tooltip("The spirit storm. The hero can't be hurt while it plays. Shown as a blue box when the hero is selected.")]
@@ -187,8 +226,17 @@ public class HeroController : MonoBehaviour
     [SerializeField] private bool upAttackUsesSpecial = true;
 
     [Header("Hurt")]
-    [Tooltip("Speed the hero is knocked back with when hit, in units per second. X pushes away from the enemy, Y pops them upwards.")]
-    [SerializeField] private Vector2 knockback = new Vector2(4f, 6f);
+    [Tooltip("Speed a normal hit knocks the hero back with, in units per second: a short, low hop away from the enemy, in the style of Symphony of the Night. X pushes away, Y lifts. The hero keeps this speed through the air and gets control back on landing.")]
+    [SerializeField] private Vector2 knockback = new Vector2(4.5f, 5f);
+
+    [Tooltip("Speed a heavy hit flings the hero back with, in units per second: further and higher than a normal hit.")]
+    [SerializeField] private Vector2 heavyKnockback = new Vector2(7f, 8f);
+
+    [Tooltip("Share of max health a hit has to take before it starts pushing harder than a normal hit (X), and the share where it counts as fully heavy (Y). In between, the knockback blends from normal to heavy.")]
+    [SerializeField] private Vector2 heavyHitRange = new Vector2(0.1f, 0.3f);
+
+    [Tooltip("Speed the killing blow knocks the hero back with, in units per second. Much harder than a normal hit so the final strike lands with weight.")]
+    [SerializeField] private Vector2 deathKnockback = new Vector2(10f, 11f);
 
     [Tooltip("Minimum seconds the hero stays stunned after a hit. They also stay stunned until they land.")]
     [SerializeField] private float minHurtTime = 0.2f;
@@ -237,7 +285,12 @@ public class HeroController : MonoBehaviour
     [Tooltip("Random pitch change on each sound so repeats don't sound identical. 0.08 means up to 8% higher or lower.")]
     [SerializeField, Range(0f, 0.3f)] private float pitchVariation = 0.08f;
 
+    public string CharacterId => characterId;
+    public float MaxSpeed => maxSpeed;
     public bool IsGrounded { get; private set; }
+
+    // Points straight out of the ground the hero is standing on; straight up on flat ground.
+    public Vector2 GroundNormal => groundNormal;
     public bool IsLookingUp { get; private set; }
     public int Facing { get; private set; } = 1;
     public HeroStats Stats => stats;
@@ -279,6 +332,7 @@ public class HeroController : MonoBehaviour
     private float stateTimer;
     private float moveInput;
     private bool hasControl = true;
+    private float diedTime;
     private bool inputEnabled = true;
     private float lastGroundedTime = float.NegativeInfinity;
     private float lastJumpPressedTime = float.NegativeInfinity;
@@ -307,6 +361,11 @@ public class HeroController : MonoBehaviour
     private bool chargeHeld;
     private float chargeStartTime;
     private Action pendingDrinkEffect;
+    private int comboIndex;
+    private bool comboQueued;
+    private int[] comboAnimations;
+    private AudioClip[] delayedAttackSound;
+    private float delayedAttackSoundTime;
 
     private void Awake()
     {
@@ -333,6 +392,9 @@ public class HeroController : MonoBehaviour
         solidFilter.SetLayerMask(groundLayers);
 
         groundAttack = new AttackSettings(attackDuration, hitStart, hitEnd, hitboxOffset, hitboxSize, 1f);
+        comboAnimations = new int[comboFollowUps.Length];
+        for (int i = 0; i < comboFollowUps.Length; i++)
+            comboAnimations[i] = Animator.StringToHash(comboFollowUps[i].animation);
 
         InputActionMap map = InputSystem.actions.FindActionMap("Player", true);
         moveLeft = map.FindAction("MoveLeft", true);
@@ -436,6 +498,7 @@ public class HeroController : MonoBehaviour
         Vector2 velocity = rb.linearVelocity;
         UpdateGround(velocity);
         if (IsGrounded) lastGroundedTime = Time.time;
+        SettleBody();
 
         bool dashing = state == State.Attacking && currentKind == AttackKind.Charge;
         Vector2 along = IsGrounded ? new Vector2(groundNormal.y, -groundNormal.x) : Vector2.right;
@@ -577,7 +640,10 @@ public class HeroController : MonoBehaviour
         if (jumpPressedOnGround && Time.time - lastJumpPressedTime <= jumpBufferTime && TryDropThrough()) return;
 
         if (attack.WasPressedThisFrame())
+        {
+            if (crouchAttackBlocks) health.BlockFacing = Facing;
             StartAttack(crouchAttack, CrouchAttackAnim, AttackKind.Crouch, attackSounds);
+        }
         else if (specialItem.WasPressedThisFrame())
             UseSpecialItem();
     }
@@ -589,6 +655,7 @@ public class HeroController : MonoBehaviour
             case AttackKind.Ground:
                 moveInput = IsGrounded ? 0f : HorizontalInput();
                 TryJumpCut();
+                if (TryContinueCombo()) return;
                 break;
             case AttackKind.Air:
                 moveInput = HorizontalInput();
@@ -603,6 +670,8 @@ public class HeroController : MonoBehaviour
                 moveInput = 0f;
                 break;
         }
+
+        PlayDelayedAttackSound();
 
         if (stateTimer >= currentAttack.hitStart && stateTimer <= currentAttack.hitEnd)
             DealDamage();
@@ -627,6 +696,17 @@ public class HeroController : MonoBehaviour
         if (stateTimer >= minHurtTime && IsGrounded)
         {
             state = State.Normal;
+            hasControl = true;
+        }
+    }
+
+    // Taking control back with no input is what slows the body down once it lands, since the hero has no
+    // friction. Checked in FixedUpdate so it still happens while input is switched off.
+    private void SettleBody()
+    {
+        if (state == State.Dead && !hasControl && IsGrounded && Time.time - diedTime >= minHurtTime)
+        {
+            moveInput = 0f;
             hasControl = true;
         }
     }
@@ -763,14 +843,14 @@ public class HeroController : MonoBehaviour
         }
 
         if (IsGrounded)
-            StartAttack(groundAttack, AttackAnim, AttackKind.Ground, attackSounds);
+            StartAttack(groundAttack, AttackAnim, AttackKind.Ground, OrAttackSounds(firstHitSound));
         else
             StartAttack(airAttack, AirAttackAnim, AttackKind.Air, attackSounds);
     }
 
     private void TrySpecialAttack()
     {
-        if (!stats.HasAbility(HeroAbility.SpecialAttack) || !IsGrounded) return;
+        if (!stats.HasAbility(specialAbility) || !IsGrounded) return;
         if (!stats.TrySpendMana(specialManaCost)) return;
 
         health.Invulnerable = true;
@@ -809,14 +889,59 @@ public class HeroController : MonoBehaviour
         stateTimer = 0f;
         currentAttack = settings;
         currentKind = kind;
+        comboIndex = 0;
+        comboQueued = false;
+        delayedAttackSound = null;
         hitThisAttack.Clear();
         PlayAnimation(animation, true);
         PlaySound(sounds);
     }
 
+    // Pressing Attack during a ground hit queues the next one, which starts once this hit reaches its chain
+    // time. Pressing it later, during the recovery, still chains straight away. The hero can turn between hits.
+    private bool TryContinueCombo()
+    {
+        if (comboIndex >= comboFollowUps.Length || !IsGrounded) return false;
+
+        if (attack.WasPressedThisFrame() && stateTimer > 0f) comboQueued = true;
+
+        float chainTime = comboIndex == 0 ? attackChainTime : comboFollowUps[comboIndex - 1].chainTime;
+        if (!comboQueued || stateTimer < chainTime) return false;
+
+        int next = comboIndex + 1;
+        int input = HorizontalInput();
+        if (input != 0) Facing = input;
+
+        ComboStep step = comboFollowUps[next - 1];
+        bool delayed = step.soundDelay > 0f;
+        StartAttack(step.attack, comboAnimations[next - 1], AttackKind.Ground, delayed ? null : OrAttackSounds(step.sound));
+        if (delayed)
+        {
+            delayedAttackSound = OrAttackSounds(step.sound);
+            delayedAttackSoundTime = step.soundDelay;
+        }
+        comboIndex = next;
+        return true;
+    }
+
+    // A hit's sound waiting for the moment of the strike. Dropped if the hit ends or is interrupted first.
+    private void PlayDelayedAttackSound()
+    {
+        if (delayedAttackSound == null || stateTimer < delayedAttackSoundTime) return;
+
+        PlaySound(delayedAttackSound);
+        delayedAttackSound = null;
+    }
+
+    private AudioClip[] OrAttackSounds(AudioClip sound)
+    {
+        return sound != null ? new[] { sound } : attackSounds;
+    }
+
     private void EndAttack()
     {
         if (currentKind == AttackKind.Special) health.Invulnerable = false;
+        health.BlockFacing = 0;
 
         bool crouchHeld = IsGrounded && crouch.IsPressed();
 
@@ -937,6 +1062,8 @@ public class HeroController : MonoBehaviour
 
         chargeHeld = false;
         pendingDrinkEffect = null;
+        delayedAttackSound = null;
+        health.BlockFacing = 0;
 
         int away = source.x > transform.position.x ? -1 : 1;
         Facing = -away;
@@ -944,17 +1071,27 @@ public class HeroController : MonoBehaviour
         stateTimer = 0f;
         hasControl = false;
         moveInput = 0f;
-        rb.linearVelocity = new Vector2(knockback.x * away, knockback.y);
+        Vector2 push = health.IsDead ? deathKnockback : HitKnockback(health.LastDamage);
+        rb.linearVelocity = new Vector2(push.x * away, push.y);
 
         if (!health.IsDead) PlaySound(hurtSounds);
     }
 
+    private Vector2 HitKnockback(int damage)
+    {
+        float share = health.Max > 0 ? (float)damage / health.Max : 1f;
+        return Vector2.Lerp(knockback, heavyKnockback, Mathf.InverseLerp(heavyHitRange.x, heavyHitRange.y, share));
+    }
+
+    // The body flies with the killing blow's knockback until it lands; UpdateDead then brakes it to a stop.
     private void OnDied()
     {
         state = State.Dead;
-        hasControl = true;
+        diedTime = Time.time;
+        hasControl = false;
         moveInput = 0f;
         health.Invulnerable = false;
+        health.BlockFacing = 0;
         PlaySound(deathSounds);
     }
 
@@ -1038,6 +1175,11 @@ public class HeroController : MonoBehaviour
         int facing = Application.isPlaying ? Facing : 1;
 
         DrawHitbox(new AttackSettings(attackDuration, hitStart, hitEnd, hitboxOffset, hitboxSize, 1f), facing, Color.red);
+        if (comboFollowUps != null)
+        {
+            foreach (ComboStep step in comboFollowUps)
+                DrawHitbox(step.attack, facing, new Color(0.6f, 0f, 0f));
+        }
         if (airAttackUsesArc) DrawArc(airAttackArc, facing, new Color(1f, 0.5f, 0f));
         else DrawHitbox(airAttack, facing, new Color(1f, 0.5f, 0f));
         DrawHitbox(crouchAttack, facing, Color.yellow);

@@ -277,10 +277,13 @@ MonoBehaviour:
   corpseTime: 0
   wakeUpSounds:
   - {fileID: 8300000, guid: 831991d77cb07c14593406bce8e54753, type: 3}
-  deathSounds: []
+  deathSounds:
+  - {fileID: 8300000, guid: 560100c08b75311458c796845eed2017, type: 3}
   soundVolume: 1
   dropChance: 100
   lootTable: {fileID: 0}
+  staysDefeated: 0
+  saveId: 
   wakeRadius: 11
   dormantBob: 0.3
   orbitRadius: {x: 4, y: 7}
@@ -293,6 +296,7 @@ MonoBehaviour:
   acceleration: 18
   circleTime: {x: 2.5, y: 5}
   breathChance: 0.4
+  chargeChance: 0.3
   approachSpeed: 10
   approachTimeout: 2
   clawStart: {x: 3, y: 1}
@@ -313,6 +317,15 @@ MonoBehaviour:
   fireBreathSounds:
   - {fileID: 8300000, guid: e00b05f1afc141a4798848e5a9a72c7a, type: 3}
   fireBreathVolume: 1
+  chargeDistance: 9
+  chargeHoverHeight: 2.6
+  chargeWindup: 0.8
+  chargeWarningColor: {r: 1, g: 0.45, b: 0.45, a: 1}
+  chargeSpeed: 14
+  chargeTravel: 18
+  chargeDamage: 12
+  chargeOffset: {x: 0.5, y: -1.6}
+  chargeSize: {x: 3, y: 2}
   recoverTime: 0.7
   deathFlameFrames:
   - {fileID: -3357456237637211654, guid: 708c15b5b0bd3a84580ddb470cbfc55b, type: 3}
@@ -321,6 +334,7 @@ MonoBehaviour:
   - {fileID: -9207330750096012830, guid: 708c15b5b0bd3a84580ddb470cbfc55b, type: 3}
   - {fileID: -7372521762662162072, guid: 708c15b5b0bd3a84580ddb470cbfc55b, type: 3}
   burnTime: 1.4
+  musicFadeOnDefeat: 5
   flameBursts: 16
   flameFramesPerSecond: 14
   flameArea: {x: 4.5, y: 5}

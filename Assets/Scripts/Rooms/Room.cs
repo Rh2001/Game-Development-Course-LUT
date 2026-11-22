@@ -176,7 +176,17 @@ public class Room : MonoBehaviour
         }
 
         virtualCamera = FindFirstObjectByType<CinemachineCamera>();
-        if (virtualCamera != null) virtualCamera.PreviousStateIsValid = false;
+        if (virtualCamera != null)
+        {
+            // A character dragged in to replace the hero (deleted or just disabled) would leave the camera
+            // following nothing, or a hero who isn't there, so it follows whichever hero is active.
+            if (virtualCamera.Follow == null || !virtualCamera.Follow.gameObject.activeInHierarchy)
+            {
+                var hero = FindFirstObjectByType<HeroController>();
+                if (hero != null) virtualCamera.Follow = hero.transform;
+            }
+            virtualCamera.PreviousStateIsValid = false;
+        }
         fittedLensSize = 0f;
     }
 

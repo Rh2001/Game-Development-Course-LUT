@@ -30,6 +30,7 @@ public class SpriteShatter : MonoBehaviour
         float ppu = sprite.pixelsPerUnit;
         Rect area = VisiblePixels(sprite);
         Rect textureRect = sprite.textureRect;
+        Vector2 trimOffset = sprite.textureRectOffset;
         Vector2 center = source.bounds.center;
         float cellWidth = area.width / columns;
         float cellHeight = area.height / rows;
@@ -39,7 +40,7 @@ public class SpriteShatter : MonoBehaviour
             for (int row = 0; row < rows; row++)
             {
                 var cell = new Rect(area.x + column * cellWidth, area.y + row * cellHeight, cellWidth, cellHeight);
-                var cut = new Rect(textureRect.x + cell.x, textureRect.y + cell.y, cell.width, cell.height);
+                if (!TryCut(cell, textureRect, trimOffset, out Rect cut, out cell)) continue;
                 Sprite piece = Sprite.Create(sprite.texture, cut, new Vector2(0.5f, 0.5f), ppu, 0, SpriteMeshType.FullRect);
 
                 Vector2 local = (cell.center - sprite.pivot) / ppu;
@@ -73,6 +74,22 @@ public class SpriteShatter : MonoBehaviour
             }
         }
         return shatter;
+    }
+
+    // Turns a cell in the sprite's own pixel space into the matching area of its texture. Sprites with a tight mesh
+    // or in an atlas only keep a trimmed part of their canvas on the texture (textureRect), starting textureRectOffset
+    // into the sprite, so the cell is shifted by that offset and clipped to it. Returns false if nothing is left,
+    // and gives back the clipped cell so the shard is placed where its pixels really are.
+    private static bool TryCut(Rect cell, Rect textureRect, Vector2 trimOffset, out Rect cut, out Rect clippedCell)
+    {
+        float xMin = Mathf.Max(textureRect.xMin, textureRect.x + cell.xMin - trimOffset.x);
+        float yMin = Mathf.Max(textureRect.yMin, textureRect.y + cell.yMin - trimOffset.y);
+        float xMax = Mathf.Min(textureRect.xMax, textureRect.x + cell.xMax - trimOffset.x);
+        float yMax = Mathf.Min(textureRect.yMax, textureRect.y + cell.yMax - trimOffset.y);
+
+        cut = Rect.MinMaxRect(xMin, yMin, xMax, yMax);
+        clippedCell = new Rect(cut.x - textureRect.x + trimOffset.x, cut.y - textureRect.y + trimOffset.y, cut.width, cut.height);
+        return cut.width >= 1f && cut.height >= 1f;
     }
 
     // The pixel area the sprite actually draws, taken from its tight mesh, so empty canvas isn't cut into shards.

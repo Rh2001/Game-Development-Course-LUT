@@ -199,15 +199,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: enemy-death_0
+      name: enemy-death_1
       rect:
         serializedVersion: 2
-        x: 113
+        x: 81
         y: 0
-        width: 17
+        width: 81
         height: 66
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -221,15 +221,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemy-death_1
+      name: enemy-death_2
       rect:
         serializedVersion: 2
-        x: 178
+        x: 162
         y: 0
-        width: 49
-        height: 65
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -243,15 +243,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemy-death_2
+      name: enemy-death_3
       rect:
         serializedVersion: 2
-        x: 255
+        x: 243
         y: 0
-        width: 60
-        height: 62
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -265,15 +265,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemy-death_3
+      name: enemy-death_4
       rect:
         serializedVersion: 2
-        x: 330
+        x: 324
         y: 0
-        width: 69
-        height: 63
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -287,15 +287,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemy-death_4
+      name: enemy-death_5
       rect:
         serializedVersion: 2
-        x: 407
+        x: 405
         y: 0
-        width: 72
+        width: 81
         height: 66
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -309,15 +309,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemy-death_5
+      name: enemy-death_7
       rect:
         serializedVersion: 2
-        x: 489
-        y: 4
-        width: 38
-        height: 58
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 567
+        y: 0
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -331,235 +331,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemy-death_6
+      name: enemy-death_0
       rect:
         serializedVersion: 2
-        x: 513
-        y: 56
-        width: 11
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1e0e0d4bff4847800800000000000000
-      internalID: 609258083386974433
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_7
-      rect:
-        serializedVersion: 2
-        x: 529
-        y: 24
-        width: 14
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 010f44c82c7812ab0800000000000000
-      internalID: -5034593638776770544
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_8
-      rect:
-        serializedVersion: 2
-        x: 534
-        y: 56
-        width: 9
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: eb5dfb0c23b7683a0800000000000000
-      internalID: -6663503140735691330
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_9
-      rect:
-        serializedVersion: 2
-        x: 542
-        y: 32
-        width: 13
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 209a0182cab338db0800000000000000
-      internalID: -4790919967999481598
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_10
-      rect:
-        serializedVersion: 2
-        x: 568
-        y: 41
-        width: 7
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e38397f67e856c4f0800000000000000
-      internalID: -808861332035520450
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_11
-      rect:
-        serializedVersion: 2
-        x: 578
-        y: 50
-        width: 13
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 81d708494a7888680800000000000000
-      internalID: -8752596734858724072
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_12
-      rect:
-        serializedVersion: 2
-        x: 615
-        y: 50
-        width: 8
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0621b755c347e1dc0800000000000000
-      internalID: -3666365244152016288
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_13
-      rect:
-        serializedVersion: 2
-        x: 619
-        y: 56
-        width: 8
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5d3e54020571f0280800000000000000
-      internalID: -9075009091221986347
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_14
-      rect:
-        serializedVersion: 2
-        x: 626
-        y: 52
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 46afc2bb93eee8780800000000000000
-      internalID: -8678737500175533468
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_15
-      rect:
-        serializedVersion: 2
-        x: 627
-        y: 35
-        width: 17
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dc9a86acc93db74f0800000000000000
-      internalID: -829837035955508787
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_16
-      rect:
-        serializedVersion: 2
-        x: 21
+        x: 0
         y: 0
-        width: 35
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -573,15 +353,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemy-death_17
+      name: enemy-death_6
       rect:
         serializedVersion: 2
-        x: 488
-        y: 19
-        width: 13
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 486
+        y: 0
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -595,323 +375,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemy-death_18
+      name: enemy-death_8
       rect:
         serializedVersion: 2
-        x: 550
-        y: 5
-        width: 14
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 369312b3bee5e5d60800000000000000
-      internalID: 7880840762347305315
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_19
-      rect:
-        serializedVersion: 2
-        x: 568
-        y: 26
-        width: 7
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 335d23882157b95d0800000000000000
-      internalID: -3054719199785855693
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_20
-      rect:
-        serializedVersion: 2
-        x: 576
-        y: 25
-        width: 7
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9cb088fe21392a0b0800000000000000
-      internalID: -5718846867269743671
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_21
-      rect:
-        serializedVersion: 2
-        x: 578
-        y: 35
-        width: 9
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 31f3110b86f5a0480800000000000000
-      internalID: -8932222007700799725
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_22
-      rect:
-        serializedVersion: 2
-        x: 583
-        y: 22
-        width: 9
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c887fbc65c1d8d5f0800000000000000
-      internalID: -731604293584455540
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_23
-      rect:
-        serializedVersion: 2
-        x: 590
-        y: 27
-        width: 8
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9ce8fa1be413c6740800000000000000
-      internalID: 5146542688235917001
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_24
-      rect:
-        serializedVersion: 2
-        x: 615
-        y: 25
-        width: 9
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: eb019f19391f86d80800000000000000
-      internalID: -8257084300672298818
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_25
-      rect:
-        serializedVersion: 2
-        x: 503
-        y: 1
-        width: 14
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d6d9626236ac9e8a0800000000000000
-      internalID: -6275262078573437587
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_26
-      rect:
-        serializedVersion: 2
-        x: 535
-        y: 1
-        width: 21
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a94738f8b9800b400800000000000000
-      internalID: 337779436273497242
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_27
-      rect:
-        serializedVersion: 2
-        x: 568
-        y: 12
-        width: 6
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1ada09b014f3728a0800000000000000
-      internalID: -6330021202646487647
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_28
-      rect:
-        serializedVersion: 2
-        x: 580
-        y: 1
-        width: 7
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9819c9d46b5c02190800000000000000
-      internalID: -7989168352178433655
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_29
-      rect:
-        serializedVersion: 2
-        x: 581
-        y: 15
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7839fd48592349b20800000000000000
-      internalID: 3140190457944839047
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_30
-      rect:
-        serializedVersion: 2
-        x: 621
-        y: 5
-        width: 16
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c1dcc4a8ae0333ec0800000000000000
-      internalID: -3588470694183383780
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_31
-      rect:
-        serializedVersion: 2
-        x: 637
-        y: 15
-        width: 8
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 32ad05d7b73dcbc90800000000000000
-      internalID: -7152609580834301405
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: enemy-death_32
-      rect:
-        serializedVersion: 2
-        x: 494
-        y: 1
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 648
+        y: 0
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -924,33 +396,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: enemy-death_33
-      rect:
-        serializedVersion: 2
-        x: 552
-        y: 0
-        width: 7
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6b373f8ef967b63c0800000000000000
-      internalID: -4365264984625417290
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 80a1092d3ef652b43b9c10c03c9604cb
     internalID: 0
     vertices: []
     indices: 

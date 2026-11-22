@@ -20,7 +20,7 @@ public class InteractionPrompt : MonoBehaviour
 
     private void Start()
     {
-        bubble.Configure(new Vector2(0f, TopOffset()), fontSize);
+        bubble.Configure(BubbleOffset(), fontSize);
         bubble.Prewarm(KeyLabel());
     }
 
@@ -28,13 +28,18 @@ public class InteractionPrompt : MonoBehaviour
     {
         if (!IsHero(other)) return;
 
-        bubble.Configure(new Vector2(0f, TopOffset()), fontSize);
+        bubble.Configure(BubbleOffset(), fontSize);
         bubble.Show(KeyLabel(), this);
     }
 
-    private float TopOffset()
+    // Centred above the collider rather than the object's pivot, which can sit well off to the side.
+    private Vector2 BubbleOffset()
     {
-        return (area.bounds.max.y - transform.position.y + heightAboveCollider) / transform.lossyScale.y;
+        Bounds bounds = area.bounds;
+        Vector3 scale = transform.lossyScale;
+        return new Vector2(
+            (bounds.center.x - transform.position.x) / scale.x,
+            (bounds.max.y - transform.position.y + heightAboveCollider) / scale.y);
     }
 
     private string KeyLabel()

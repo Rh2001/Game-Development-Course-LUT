@@ -149,6 +149,9 @@ public class DemonBoss : Enemy
     [Tooltip("Seconds the demon burns before it shatters.")]
     [SerializeField] private float burnTime = 1.4f;
 
+    [Tooltip("Seconds the music takes to fade away to silence once the demon is defeated. Walking into another room brings that room's music back. 0 leaves the music playing.")]
+    [SerializeField, Min(0f)] private float musicFadeOnDefeat = 5f;
+
     [Tooltip("How many flame bursts cover the demon while it burns. They come faster towards the end.")]
     [SerializeField] private int flameBursts = 16;
 
@@ -207,6 +210,8 @@ public class DemonBoss : Enemy
 
     protected override bool Staggers => false;
 
+    protected override bool StaysDefeated => true;
+
     // During the charge only the low charge area hurts, otherwise its tall body couldn't be jumped over.
     protected override bool DealsContactDamage => state != State.ChargeWindup && state != State.Charge;
 
@@ -246,6 +251,7 @@ public class DemonBoss : Enemy
     protected override void OnDied()
     {
         if (wingSource != null) wingSource.Stop();
+        if (musicFadeOnDefeat > 0f) MusicDirector.Silence(musicFadeOnDefeat, false);
         StartCoroutine(BurnAndShatter());
     }
 

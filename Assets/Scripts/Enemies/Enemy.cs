@@ -38,6 +38,13 @@ public abstract class Enemy : MonoBehaviour
     [Tooltip("What this enemy can drop, and how likely each item is once a drop happens. Leave empty to use the shared EnemyLoot table in Assets/Resources.")]
     [SerializeField] private LootTable lootTable;
 
+    [Header("Saving")]
+    [Tooltip("Stays dead once killed: the kill goes into the save file, and the enemy doesn't appear when its scene loads again. Bosses always stay dead.")]
+    [SerializeField] private bool staysDefeated;
+
+    [Tooltip("Name the kill is saved under. Must be unique across the game. Left empty, the enemy's scene and place in the hierarchy are used, so renaming or moving it would forget the kill.")]
+    [SerializeField] private string saveId = "";
+
     protected Rigidbody2D rb;
     protected BoxCollider2D body;
     protected SpriteRenderer sprite;
@@ -50,6 +57,9 @@ public abstract class Enemy : MonoBehaviour
     protected bool grounded;
     protected bool IsDead { get; private set; }
 
+    // Set when a saved kill removes the enemy in Awake. Subclasses' Awake should stop there too.
+    protected bool Removed { get; private set; }
+
     private bool hasWokenUp;
 
     protected virtual bool DealsContactDamage => true;
@@ -60,6 +70,10 @@ public abstract class Enemy : MonoBehaviour
     // How long the body stays after dying. Enemies with their own death sequence can ask for longer.
     protected virtual float CorpseTime => corpseTime;
 
+    protected virtual bool StaysDefeated => staysDefeated;
+    // The name this enemy's kill is saved under, e.g. for a door that opens once a boss is beaten.
+    public string DefeatKey => !string.IsNullOrEmpty(saveId) ? saveId : WorldState.SceneKey("defeated", this);
+
     private static readonly List<Enemy> active = new List<Enemy>();
 
     private Collider2D[] colliders;
@@ -67,8 +81,18 @@ public abstract class Enemy : MonoBehaviour
     private ContactFilter2D solidFilter;
     private readonly List<RaycastHit2D> hits = new List<RaycastHit2D>();
 
+    // An enemy that was killed for good is switched off before it can enable, wake or play a sound.
+    // Loading a save restores the world state before the scene loads, so this sees the saved kills.
     protected virtual void Awake()
     {
+        if (StaysDefeated && WorldState.IsSet(DefeatKey))
+        {
+            Removed = true;
+            gameObject.SetActive(false);
+            Destroy(gameObject);
+            return;
+        }
+
         rb = GetComponent<Rigidbody2D>();
         sprite = GetComponentInChildren<SpriteRenderer>();
         animator = GetComponentInChildren<Animator>();
@@ -289,6 +313,7 @@ public abstract class Enemy : MonoBehaviour
     private void HandleDied()
     {
         IsDead = true;
+        if (StaysDefeated) WorldState.Set(DefeatKey);
 
         if (hero != null) hero.Stats.AddExperience(experienceReward);
 
@@ -319,10 +344,41 @@ public abstract class Enemy : MonoBehaviour
     {
         if (deathEffect != null)
         {
-            GameObject effect = Instantiate(deathEffect, sprite.bounds.center, Quaternion.identity);
+            GameObject effect = Instantiate(deathEffect, DeathEffectPosition(), Quaternion.identity);
             Destroy(effect, deathEffectLifetime);
         }
 
         Destroy(gameObject);
+    }
+
+    // Centred on what the last frame actually draws rather than its whole sprite cell, which for big sheets
+    // is mostly empty space above a body lying on the ground. It's also kept low enough that the effect
+    // rests on the ground under the body instead of floating above it.
+    private Vector3 DeathEffectPosition()
+    {
+        Bounds drawn = DrawnBounds();
+        Vector3 position = drawn.center;
+
+        var effectSprite = deathEffect.GetComponentInChildren<SpriteRenderer>();
+        if (effectSprite != null && effectSprite.sprite != null)
+        {
+            float halfHeight = effectSprite.sprite.bounds.extents.y * Mathf.Abs(deathEffect.transform.localScale.y);
+            position.y = Mathf.Min(position.y, drawn.min.y + halfHeight);
+        }
+        return position;
+    }
+
+    private Bounds DrawnBounds()
+    {
+        Sprite shown = sprite.sprite;
+        Vector2[] vertices = shown != null ? shown.vertices : null;
+        if (vertices == null || vertices.Length == 0) return sprite.bounds;
+
+        var bounds = new Bounds(ToWorld(vertices[0]), Vector3.zero);
+        for (int i = 1; i < vertices.Length; i++) bounds.Encapsulate(ToWorld(vertices[i]));
+        return bounds;
+
+        Vector3 ToWorld(Vector2 vertex) =>
+            sprite.transform.TransformPoint(new Vector3(sprite.flipX ? -vertex.x : vertex.x, sprite.flipY ? -vertex.y : vertex.y));
     }
 }

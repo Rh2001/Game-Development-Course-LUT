@@ -9,10 +9,18 @@ public class GameSaveData
     public string savedAt;
     public string scene;
     public string room;
+    public string character;
     public Vector2 position;
     public int facing = 1;
     public HeroSaveData hero = new HeroSaveData();
     public InventorySaveData inventory = new InventorySaveData();
+    public WorldSaveData world = new WorldSaveData();
+}
+
+[Serializable]
+public class WorldSaveData
+{
+    public List<string> flags = new List<string>();
 }
 
 [Serializable]

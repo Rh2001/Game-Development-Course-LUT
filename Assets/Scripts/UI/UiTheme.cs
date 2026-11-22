@@ -34,6 +34,7 @@ public class UiTheme : ScriptableObject
 
     public Sprite Frame => frame;
     public Color TextColor => textColor;
+    public TMP_FontAsset Font => font;
     public float FrameHeight => frame != null ? frame.rect.height * HudPixelsPerUnit / frame.pixelsPerUnit : FallbackHeight;
 
     public static UiTheme Current
