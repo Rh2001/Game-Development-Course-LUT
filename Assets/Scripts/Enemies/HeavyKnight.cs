@@ -4,7 +4,7 @@ using UnityEngine;
 // and every so often jumps over the hero to land on their other side.
 public class HeavyKnight : Enemy
 {
-    private enum State { Idle, Chase, Attack, JumpWindup, Jump, Land, Hurt, Dead }
+    private enum State { Idle, Chase, Attack, JumpWindup, Jump, Land, Dead }
 
     [Header("Detection")]
     [Tooltip("How close (in units) the hero has to come before the knight notices them. Yellow circle when selected.")]
@@ -17,9 +17,12 @@ public class HeavyKnight : Enemy
     [Tooltip("Walking speed while following the hero, in units per second.")]
     [SerializeField] private float walkSpeed = 1.6f;
 
+    [Tooltip("How fast the walk animation plays: 1 is its normal speed, 0.5 half as fast. About 0.5 keeps the feet from sliding at a Walk Speed of 1.6; raise it with Walk Speed.")]
+    [SerializeField, Min(0.05f)] private float walkAnimationSpeed = 0.5f;
+
     [Header("Attack")]
-    [Tooltip("Horizontal distance (in units) to the hero at which the knight starts a swing.")]
-    [SerializeField] private float attackRange = 2.4f;
+    [Tooltip("Horizontal distance (in units) to the hero at which the knight starts a swing. Keep it within the sword's reach (the red box) or the swing misses.")]
+    [SerializeField] private float attackRange = 3.2f;
 
     [Tooltip("Damage the sword deals.")]
     [SerializeField] private int attackDamage = 12;
@@ -64,7 +67,6 @@ public class HeavyKnight : Enemy
     private static readonly int IdleAnim = Animator.StringToHash("Idle");
     private static readonly int WalkAnim = Animator.StringToHash("Walk");
     private static readonly int AttackAnim = Animator.StringToHash("Attack");
-    private static readonly int HurtAnim = Animator.StringToHash("Hurt");
     private static readonly int DeathAnim = Animator.StringToHash("Death");
     private static readonly int JumpCrouchAnim = Animator.StringToHash("JumpCrouch");
     private static readonly int JumpRiseAnim = Animator.StringToHash("JumpRise");
@@ -85,7 +87,8 @@ public class HeavyKnight : Enemy
     private readonly RaycastHit2D[] groundHits = new RaycastHit2D[8];
     private readonly Collider2D[] swingHits = new Collider2D[8];
 
-    protected override bool Staggers => state != State.Attack && state != State.JumpWindup && state != State.Jump;
+    // Too heavy to be knocked back or interrupted: hits only make it flash.
+    protected override bool Staggers => false;
 
     protected override void Start()
     {
@@ -107,22 +110,18 @@ public class HeavyKnight : Enemy
             case State.JumpWindup: UpdateJumpWindup(); break;
             case State.Jump: UpdateJump(); break;
             case State.Land: UpdateLand(); break;
-            case State.Hurt: UpdateHurt(); break;
         }
+
+        animator.speed = state == State.Chase && moveSpeed != 0f ? walkAnimationSpeed : 1f;
     }
 
     protected override void FixedUpdate()
     {
         base.FixedUpdate();
-        if (state == State.Jump || state == State.Hurt) return;
+        if (state == State.Jump) return;
         if (state == State.Dead && !grounded) return;
 
         SetHorizontalSpeed(moveSpeed);
-    }
-
-    protected override void OnHurt()
-    {
-        EnterState(State.Hurt);
     }
 
     protected override void OnDied()
@@ -213,16 +212,11 @@ public class HeavyKnight : Enemy
         EnterState(HeroAlive() ? State.Chase : State.Idle);
     }
 
-    private void UpdateHurt()
-    {
-        if (stateTimer >= hurtStunTime && grounded)
-            EnterState(HeroAlive() ? State.Chase : State.Idle);
-    }
-
     private void EnterState(State next)
     {
         state = next;
         stateTimer = 0f;
+        animator.speed = 1f;
 
         switch (next)
         {
@@ -252,10 +246,6 @@ public class HeavyKnight : Enemy
                 moveSpeed = 0f;
                 FaceHero();
                 PlayAnimation(JumpLandAnim, true);
-                break;
-            case State.Hurt:
-                moveSpeed = 0f;
-                PlayAnimation(HurtAnim, true);
                 break;
             case State.Dead:
                 moveSpeed = 0f;
