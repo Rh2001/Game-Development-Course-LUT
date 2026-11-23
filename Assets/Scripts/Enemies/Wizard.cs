@@ -139,7 +139,21 @@ public class Wizard : Enemy
         Vector2 from = HandPosition();
         Vector2 direction = HeroAlive() ? (AimPoint() - from).normalized : new Vector2(facing, 0f);
         if (direction.x * facing <= 0f) direction = new Vector2(facing, 0f);
-        Fireball.Launch(fireballPrefab, from, direction * fireballSpeed, transform);
+        Fireball.Launch(fireballPrefab, from, direction * fireballSpeed, transform, GroundUnderFeet());
+    }
+
+    // Whatever the wizard is standing on, so its fireballs can fly down past the edge of its own ledge.
+    private List<Collider2D> GroundUnderFeet()
+    {
+        var ground = new List<Collider2D>();
+        int count = body.Cast(Vector2.down, sightFilter, sightHits, 0.1f);
+        for (int i = 0; i < count; i++)
+        {
+            Rigidbody2D other = sightHits[i].rigidbody;
+            if (other != null && other.bodyType == RigidbodyType2D.Dynamic) continue;
+            if (!ground.Contains(sightHits[i].collider)) ground.Add(sightHits[i].collider);
+        }
+        return ground;
     }
 
     private void EndCast()

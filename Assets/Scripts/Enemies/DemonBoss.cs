@@ -577,7 +577,7 @@ public class DemonBoss : Enemy
             Rigidbody2D other = attackHits[i].attachedRigidbody;
             if (other == null || other.gameObject != hero.gameObject) continue;
 
-            heroHealth.TakeDamage(damage, rb.position);
+            heroHealth.TakeDamage(damage, rb.position, Health.OverlapCenter(new Bounds(center, size), attackHits[i].bounds));
             return true;
         }
         return false;

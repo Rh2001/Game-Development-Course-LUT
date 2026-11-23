@@ -997,8 +997,19 @@ public class HeroController : MonoBehaviour
             if (useArc && !InsideArc(other, arcCenter, arcFrom, arcTo)) continue;
 
             var target = other.GetComponentInParent<IDamageable>();
-            if (target != null && hitThisAttack.Add(target))
+            if (target == null || !hitThisAttack.Add(target)) continue;
+
+            if (target is Health health)
+            {
+                Vector2 impact = useArc
+                    ? other.ClosestPoint(arcCenter)
+                    : Health.OverlapCenter(new Bounds(HitboxCenter(currentAttack, Facing), currentAttack.hitboxSize), other.bounds);
+                health.TakeDamage(damage, transform.position, impact);
+            }
+            else
+            {
                 target.TakeDamage(damage, transform.position);
+            }
         }
     }
 

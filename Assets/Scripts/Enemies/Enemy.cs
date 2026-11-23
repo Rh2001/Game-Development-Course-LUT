@@ -287,7 +287,18 @@ public abstract class Enemy : MonoBehaviour
         if (IsDead || !DealsContactDamage || !HeroAlive()) return;
         if (other.attachedRigidbody == null || other.attachedRigidbody.gameObject != hero.gameObject) return;
 
-        heroHealth.TakeDamage(contactDamage, transform.position);
+        heroHealth.TakeDamage(contactDamage, transform.position, ContactPoint(other));
+    }
+
+    // Where touching the hero landed: the middle of where this enemy's hit area and the hero overlap.
+    private Vector2 ContactPoint(Collider2D heroPart)
+    {
+        foreach (Collider2D mine in colliders)
+        {
+            if (mine != null && mine.isTrigger && mine.bounds.Intersects(heroPart.bounds))
+                return Health.OverlapCenter(mine.bounds, heroPart.bounds);
+        }
+        return heroPart.ClosestPoint(transform.position);
     }
 
     private void HandleDamaged(Vector2 source)

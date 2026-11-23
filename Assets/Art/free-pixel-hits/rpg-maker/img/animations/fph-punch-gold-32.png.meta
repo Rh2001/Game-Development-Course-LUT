@@ -1,0 +1,1053 @@
+fileFormatVersion: 2
+guid: 3b512de4b135b394d8fd1ac5fdad90f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5399655823604517404
+    second: fph-punch-gold-32_0
+  - first:
+      213: 211845363570228658
+    second: fph-punch-gold-32_1
+  - first:
+      213: 7389532408652772119
+    second: fph-punch-gold-32_2
+  - first:
+      213: 522456943982482726
+    second: fph-punch-gold-32_3
+  - first:
+      213: 5105807052993161227
+    second: fph-punch-gold-32_4
+  - first:
+      213: 7275012648532103794
+    second: fph-punch-gold-32_5
+  - first:
+      213: -6574382717129224953
+    second: fph-punch-gold-32_6
+  - first:
+      213: -4777373617656971751
+    second: fph-punch-gold-32_7
+  - first:
+      213: 7531920510349250613
+    second: fph-punch-gold-32_8
+  - first:
+      213: 227150219848885716
+    second: fph-punch-gold-32_9
+  - first:
+      213: 7245642400191418021
+    second: fph-punch-gold-32_10
+  - first:
+      213: -2623124827967276586
+    second: fph-punch-gold-32_11
+  - first:
+      213: -7360200782318721404
+    second: fph-punch-gold-32_12
+  - first:
+      213: 1932941749797935104
+    second: fph-punch-gold-32_13
+  - first:
+      213: -1616376560507217960
+    second: fph-punch-gold-32_14
+  - first:
+      213: 4103947716677071700
+    second: fph-punch-gold-32_15
+  - first:
+      213: -7242456842746252366
+    second: fph-punch-gold-32_16
+  - first:
+      213: -1365828131332736209
+    second: fph-punch-gold-32_17
+  - first:
+      213: -6892204414186426976
+    second: fph-punch-gold-32_18
+  - first:
+      213: 1373599121752231562
+    second: fph-punch-gold-32_19
+  - first:
+      213: -8738927453285379915
+    second: fph-punch-gold-32_20
+  - first:
+      213: -5500087509593734493
+    second: fph-punch-gold-32_21
+  - first:
+      213: -1292173776542962985
+    second: fph-punch-gold-32_22
+  - first:
+      213: 3790296548213556168
+    second: fph-punch-gold-32_23
+  - first:
+      213: 2970047203587598318
+    second: fph-punch-gold-32_24
+  - first:
+      213: 3667772662615564403
+    second: fph-punch-gold-32_25
+  - first:
+      213: -9221656054710297288
+    second: fph-punch-gold-32_26
+  - first:
+      213: 6209365390786307259
+    second: fph-punch-gold-32_27
+  - first:
+      213: -4516637627353834914
+    second: fph-punch-gold-32_28
+  - first:
+      213: 8108522914663500212
+    second: fph-punch-gold-32_29
+  - first:
+      213: 3184570186674124055
+    second: fph-punch-gold-32_30
+  - first:
+      213: -4420812000909506575
+    second: fph-punch-gold-32_31
+  - first:
+      213: -1161853367061874078
+    second: fph-punch-gold-32_32
+  - first:
+      213: -4804964770034862236
+    second: fph-punch-gold-32_33
+  - first:
+      213: -6497000126066221255
+    second: fph-punch-gold-32_34
+  - first:
+      213: -7607667073226271896
+    second: fph-punch-gold-32_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fph-punch-gold-32_0
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 266
+        width: 50
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5fea413a19015b0800000000000000
+      internalID: -5399655823604517404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_1
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 254
+        width: 68
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bdbaea5c30a0f200800000000000000
+      internalID: 211845363570228658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_2
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 254
+        width: 71
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7133cf10394ec8660800000000000000
+      internalID: 7389532408652772119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_3
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 254
+        width: 71
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625138c82d3204700800000000000000
+      internalID: 522456943982482726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_4
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 275
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08675586787bd640800000000000000
+      internalID: 5105807052993161227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_5
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 245
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272da3c857906f460800000000000000
+      internalID: 7275012648532103794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_6
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 272
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d8b0850c913c4a0800000000000000
+      internalID: -6574382717129224953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_7
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 125
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ebb30a10c53bdb0800000000000000
+      internalID: -4777373617656971751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_8
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 128
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53098df5cc1c68860800000000000000
+      internalID: 7531920510349250613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_9
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 95
+        width: 20
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5aeb4ebeff62300800000000000000
+      internalID: 227150219848885716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_10
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 134
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae0be8bf51bd8460800000000000000
+      internalID: 7245642400191418021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_11
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 80
+        width: 29
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9b08bedd9c89bd0800000000000000
+      internalID: -2623124827967276586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_12
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 137
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486275e62605bd990800000000000000
+      internalID: -7360200782318721404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_13
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 128
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0085a30c74033da10800000000000000
+      internalID: 1932941749797935104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_14
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 125
+        width: 65
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d713b7051a7199e0800000000000000
+      internalID: -1616376560507217960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_15
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 56
+        width: 86
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453ff4564b624f830800000000000000
+      internalID: 4103947716677071700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_16
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 113
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3330bafdf9d7b90800000000000000
+      internalID: -7242456842746252366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_17
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 113
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b3daf0d8a9b0de0800000000000000
+      internalID: -1365828131332736209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_18
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 113
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ade90d0a98f950a0800000000000000
+      internalID: -6892204414186426976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_19
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 113
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e84d3af11001310800000000000000
+      internalID: 1373599121752231562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_20
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 47
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0140538c719b680800000000000000
+      internalID: -8738927453285379915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_21
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 80
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a24a1dfc83cba3b0800000000000000
+      internalID: -5500087509593734493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_22
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 95
+        width: 32
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dae415ebc6411ee0800000000000000
+      internalID: -1292173776542962985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_23
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 62
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c388a5f0a6d99430800000000000000
+      internalID: 3790296548213556168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_24
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 56
+        width: 8
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee72bf7123ab73920800000000000000
+      internalID: 2970047203587598318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_25
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 59
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370e610ddcb86e230800000000000000
+      internalID: 3667772662615564403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_26
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 47
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d992a3da8160080800000000000000
+      internalID: -9221656054710297288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_27
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 71
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb42c6e9ce81c2650800000000000000
+      internalID: 6209365390786307259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_28
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 80
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a5962120ea151c0800000000000000
+      internalID: -4516637627353834914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_29
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 53
+        width: 32
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b902ad41a2478070800000000000000
+      internalID: 8108522914663500212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_30
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 62
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715b20356bdd13c20800000000000000
+      internalID: 3184570186674124055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_31
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 56
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7410b58ee16a2c0800000000000000
+      internalID: -4420812000909506575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_32
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 47
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a7f27b48440efe0800000000000000
+      internalID: -1161853367061874078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_33
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 71
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4673ecbdff5515db0800000000000000
+      internalID: -4804964770034862236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_34
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 47
+        width: 59
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f9724dec406d5a0800000000000000
+      internalID: -6497000126066221255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-punch-gold-32_35
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 59
+        width: 56
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86399e2aa132c6690800000000000000
+      internalID: -7607667073226271896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fph-punch-gold-32_0: -5399655823604517404
+      fph-punch-gold-32_1: 211845363570228658
+      fph-punch-gold-32_10: 7245642400191418021
+      fph-punch-gold-32_11: -2623124827967276586
+      fph-punch-gold-32_12: -7360200782318721404
+      fph-punch-gold-32_13: 1932941749797935104
+      fph-punch-gold-32_14: -1616376560507217960
+      fph-punch-gold-32_15: 4103947716677071700
+      fph-punch-gold-32_16: -7242456842746252366
+      fph-punch-gold-32_17: -1365828131332736209
+      fph-punch-gold-32_18: -6892204414186426976
+      fph-punch-gold-32_19: 1373599121752231562
+      fph-punch-gold-32_2: 7389532408652772119
+      fph-punch-gold-32_20: -8738927453285379915
+      fph-punch-gold-32_21: -5500087509593734493
+      fph-punch-gold-32_22: -1292173776542962985
+      fph-punch-gold-32_23: 3790296548213556168
+      fph-punch-gold-32_24: 2970047203587598318
+      fph-punch-gold-32_25: 3667772662615564403
+      fph-punch-gold-32_26: -9221656054710297288
+      fph-punch-gold-32_27: 6209365390786307259
+      fph-punch-gold-32_28: -4516637627353834914
+      fph-punch-gold-32_29: 8108522914663500212
+      fph-punch-gold-32_3: 522456943982482726
+      fph-punch-gold-32_30: 3184570186674124055
+      fph-punch-gold-32_31: -4420812000909506575
+      fph-punch-gold-32_32: -1161853367061874078
+      fph-punch-gold-32_33: -4804964770034862236
+      fph-punch-gold-32_34: -6497000126066221255
+      fph-punch-gold-32_35: -7607667073226271896
+      fph-punch-gold-32_4: 5105807052993161227
+      fph-punch-gold-32_5: 7275012648532103794
+      fph-punch-gold-32_6: -6574382717129224953
+      fph-punch-gold-32_7: -4777373617656971751
+      fph-punch-gold-32_8: 7531920510349250613
+      fph-punch-gold-32_9: 227150219848885716
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

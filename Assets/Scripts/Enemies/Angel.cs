@@ -45,7 +45,7 @@ public class Angel : Enemy
     [Tooltip("Seconds it waits after getting back before it can lock on again.")]
     [SerializeField, Min(0f)] private float cooldown = 1f;
 
-    [Tooltip("Speed the angel is knocked back with when hit, in units per second. A hit stops a dive or a lock-on.")]
+    [Tooltip("Speed the angel is knocked back with when hit while hovering or gliding back, in units per second. Hits during a lock-on or dive don't knock it back or stop it.")]
     [SerializeField, Min(0f)] private float hitRecoil = 5f;
 
     private const float FloorClearance = 0.5f;
@@ -215,11 +215,13 @@ public class Angel : Enemy
         PlayAnimation(IdleAnim);
     }
 
-    // The base class has already turned the angel to face whoever hit it.
+    // Hits never interrupt a lock-on or dive: the angel takes the damage and keeps coming.
+    protected override bool Staggers => state != State.Lock && state != State.Dive;
+
+    // Only called when Staggers allows it. The base class has already turned the angel to face whoever hit it.
     protected override void OnHurt()
     {
         recoil = new Vector2(-facing, 0.4f).normalized * hitRecoil;
-        if (state == State.Lock || state == State.Dive) EnterRecover();
         readyTime = Time.time + cooldown;
     }
 

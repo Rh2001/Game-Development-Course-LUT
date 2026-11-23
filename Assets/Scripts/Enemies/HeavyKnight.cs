@@ -297,7 +297,7 @@ public class HeavyKnight : Enemy
             Rigidbody2D body = swingHits[i].attachedRigidbody;
             if (body == null || body.gameObject != hero.gameObject) continue;
 
-            heroHealth.TakeDamage(attackDamage, transform.position);
+            heroHealth.TakeDamage(attackDamage, transform.position, Health.OverlapCenter(new Bounds(center, hitboxSize), swingHits[i].bounds));
             return true;
         }
         return false;

@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: c60d2c3222202f94da06c9107525fb84
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5883564419636104641
+    second: fph-spark-white-32_0
+  - first:
+      213: -9037958610166396282
+    second: fph-spark-white-32_1
+  - first:
+      213: 7688665299624668962
+    second: fph-spark-white-32_2
+  - first:
+      213: -3535586998019122784
+    second: fph-spark-white-32_3
+  - first:
+      213: -7483615382584216450
+    second: fph-spark-white-32_4
+  - first:
+      213: 4448143144870789583
+    second: fph-spark-white-32_5
+  - first:
+      213: -6158041561915119698
+    second: fph-spark-white-32_6
+  - first:
+      213: 1393545730909625057
+    second: fph-spark-white-32_7
+  - first:
+      213: 8797134000357260148
+    second: fph-spark-white-32_8
+  - first:
+      213: -7263846859209203956
+    second: fph-spark-white-32_9
+  - first:
+      213: -1986662526708721428
+    second: fph-spark-white-32_10
+  - first:
+      213: -6830481281812191578
+    second: fph-spark-white-32_11
+  - first:
+      213: -8344659045735142791
+    second: fph-spark-white-32_12
+  - first:
+      213: 7342223609063129884
+    second: fph-spark-white-32_13
+  - first:
+      213: 7778149190194355368
+    second: fph-spark-white-32_14
+  - first:
+      213: 6950546260447928993
+    second: fph-spark-white-32_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fph-spark-white-32_0
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 257
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd898dcaae96a150800000000000000
+      internalID: 5883564419636104641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-spark-white-32_1
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 245
+        width: 86
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a495a7788b29280800000000000000
+      internalID: -9037958610166396282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-spark-white-32_2
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 242
+        width: 92
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f200d8a50a3ba60800000000000000
+      internalID: 7688665299624668962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-spark-white-32_3
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 242
+        width: 92
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9949e8b521feec0800000000000000
+      internalID: -3535586998019122784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-spark-white-32_4
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 242
+        width: 92
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e743b6d957bd42890800000000000000
+      internalID: -7483615382584216450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-spark-white-32_5
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 53
+        width: 86
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1cc1c7f9afabd30800000000000000
+      internalID: 4448143144870789583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-spark-white-32_6
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 62
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea725fd73dd3a8aa0800000000000000
+      internalID: -6158041561915119698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-spark-white-32_7
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 68
+        width: 56
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea512d757ed65310800000000000000
+      internalID: 1393545730909625057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-spark-white-32_8
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 68
+        width: 56
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b3ecc93c2b51a70800000000000000
+      internalID: 8797134000357260148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-spark-white-32_9
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 113
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f9ffd54c1a13b90800000000000000
+      internalID: -7263846859209203956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-spark-white-32_10
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 65
+        width: 83
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce852fe25f4fd64e0800000000000000
+      internalID: -1986662526708721428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-spark-white-32_11
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 116
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a621a0b6714531a0800000000000000
+      internalID: -6830481281812191578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-spark-white-32_12
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 104
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ae43f4fc0d13c80800000000000000
+      internalID: -8344659045735142791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-spark-white-32_13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 74
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13c1bfb871d4e560800000000000000
+      internalID: 7342223609063129884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-spark-white-32_14
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 80
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8acd6836a7981fb60800000000000000
+      internalID: 7778149190194355368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-spark-white-32_15
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 71
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a22be09ffc457060800000000000000
+      internalID: 6950546260447928993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fph-spark-white-32_0: 5883564419636104641
+      fph-spark-white-32_1: -9037958610166396282
+      fph-spark-white-32_10: -1986662526708721428
+      fph-spark-white-32_11: -6830481281812191578
+      fph-spark-white-32_12: -8344659045735142791
+      fph-spark-white-32_13: 7342223609063129884
+      fph-spark-white-32_14: 7778149190194355368
+      fph-spark-white-32_15: 6950546260447928993
+      fph-spark-white-32_2: 7688665299624668962
+      fph-spark-white-32_3: -3535586998019122784
+      fph-spark-white-32_4: -7483615382584216450
+      fph-spark-white-32_5: 4448143144870789583
+      fph-spark-white-32_6: -6158041561915119698
+      fph-spark-white-32_7: 1393545730909625057
+      fph-spark-white-32_8: 8797134000357260148
+      fph-spark-white-32_9: -7263846859209203956
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

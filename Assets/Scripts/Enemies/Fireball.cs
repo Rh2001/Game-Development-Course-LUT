@@ -2,7 +2,8 @@ using System.Collections.Generic;
 using UnityEngine;
 
 // A projectile that flies in a straight line, hurts the hero on contact and bursts against walls and floors.
-// It passes through one-way platforms, other enemies and the enemy that threw it.
+// It passes through one-way platforms, other enemies, the enemy that threw it and whatever the thrower was
+// standing on, so an enemy on a ledge can shoot down past its own edge.
 [RequireComponent(typeof(SpriteRenderer))]
 public class Fireball : MonoBehaviour
 {
@@ -28,6 +29,7 @@ public class Fireball : MonoBehaviour
     [SerializeField, Min(1f)] private float burstGrowth = 1.8f;
 
     private readonly List<Collider2D> overlaps = new List<Collider2D>();
+    private readonly List<Collider2D> passThrough = new List<Collider2D>();
 
     private SpriteRenderer spriteRenderer;
     private ContactFilter2D filter;
@@ -37,11 +39,12 @@ public class Fireball : MonoBehaviour
     private float age;
     private float burstAge = -1f;
 
-    public static Fireball Launch(Fireball prefab, Vector2 position, Vector2 velocity, Transform owner)
+    public static Fireball Launch(Fireball prefab, Vector2 position, Vector2 velocity, Transform owner, IEnumerable<Collider2D> ignore = null)
     {
         Fireball fireball = Instantiate(prefab, position, Quaternion.identity);
         fireball.velocity = velocity;
         fireball.owner = owner;
+        if (ignore != null) fireball.passThrough.AddRange(ignore);
         fireball.spriteRenderer.flipX = velocity.x < 0f;
         return fireball;
     }
@@ -77,13 +80,14 @@ public class Fireball : MonoBehaviour
         {
             Collider2D other = overlaps[i];
             if (owner != null && other.transform.IsChildOf(owner)) continue;
+            if (passThrough.Contains(other)) continue;
 
             Rigidbody2D body = other.attachedRigidbody;
             HeroController hero = body != null ? body.GetComponent<HeroController>() : null;
             if (hero != null)
             {
                 if (other.isTrigger) continue;
-                hero.Stats.Health.TakeDamage(damage, transform.position);
+                hero.Stats.Health.TakeDamage(damage, transform.position, transform.position);
                 return true;
             }
 
