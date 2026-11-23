@@ -48,6 +48,51 @@ public class HeroController : MonoBehaviour
         }
     }
 
+    [Serializable]
+    private class ComboStep
+    {
+        [Tooltip("Name of the Animator state played for this hit.")]
+        public string animation = "Attack2";
+
+        [Tooltip("Timing, hitbox and damage of this hit. Shown as a dark red box when the hero is selected.")]
+        public AttackSettings attack = new AttackSettings();
+
+        [Tooltip("Seconds into this hit when the next one can start, if Attack was pressed again before then (or during the recovery after). Usually the end of the strike, before the recovery frames. Unused on the last hit.")]
+        public float chainTime = 0.3f;
+
+        [Tooltip("Played when this hit starts, or Sound Delay later. Leave empty to use Attack Sounds.")]
+        public AudioClip sound = null;
+
+        [Tooltip("Seconds into this hit before its sound plays, so it lines up with the actual strike rather than the wind-up. 0 plays it straight away.")]
+        public float soundDelay = 0f;
+    }
+
+    [Serializable]
+    private class ArcHitbox
+    {
+        [Tooltip("Centre of the swing relative to the hero's feet, in units. X is forward, Y is up. Usually around the hero's shoulders.")]
+        public Vector2 center = new Vector2(0.3f, 1.4f);
+
+        [Tooltip("How far the swing reaches from its centre, in units.")]
+        public float radius = 2.8f;
+
+        [Tooltip("Targets closer to the centre than this aren't hit. 0 hits right up to the hero.")]
+        public float innerRadius = 0.3f;
+
+        [Tooltip("Angle the swing starts at, in degrees. 0 is straight ahead, 90 straight up, -90 straight down.")]
+        public float startAngle = 100f;
+
+        [Tooltip("Angle the swing ends at, in degrees. 0 is straight ahead, 90 straight up, -90 straight down.")]
+        public float endAngle = -80f;
+
+        [Tooltip("Grow the arc from Start Angle to End Angle during the attack's hit window, following the spear. Off makes the whole arc active for the entire hit window.")]
+        public bool sweep = true;
+    }
+
+    [Header("Character")]
+    [Tooltip("Name save files use to remember which character the player is. Each playable character needs its own, matching its entry in Resources/Characters.")]
+    [SerializeField] private string characterId = "hero";
+
     [Header("Running")]
     [Tooltip("Top running speed, in units per second.")]
     [SerializeField] private float maxSpeed = 7f;
@@ -122,13 +167,32 @@ public class HeroController : MonoBehaviour
     [Tooltip("Which physics layers the attack can hit.")]
     [SerializeField] private LayerMask hittableLayers = ~0;
 
+    [Header("Ground Combo")]
+    [Tooltip("Seconds into the ground attack above when the first combo hit can start, if Attack was pressed again before then (or during the recovery after). Only used when Combo Follow Ups has entries.")]
+    [SerializeField] private float attackChainTime = 0.25f;
+
+    [Tooltip("Extra hits that follow the ground attack when Attack is pressed again during it, in order. Leave empty for a single attack.")]
+    [SerializeField] private ComboStep[] comboFollowUps = Array.Empty<ComboStep>();
+
+    [Tooltip("Played when the first ground hit starts. With the follow-ups' own sounds, each hit of the combo has its own sound in order. Leave empty to use Attack Sounds.")]
+    [SerializeField] private AudioClip firstHitSound;
+
     [Header("Air Attack")]
-    [Tooltip("The downward stab used when attacking in the air. Ends early if the hero lands. Shown as an orange box when the hero is selected.")]
+    [Tooltip("The downward stab used when attacking in the air. Ends early if the hero lands. Its timing and damage are used with the arc below; the box offset and size only apply if Air Attack Uses Arc is off.")]
     [SerializeField] private AttackSettings airAttack = new AttackSettings(0.43f, 0.2f, 0.43f, new Vector2(1f, 0.5f), new Vector2(2.4f, 1.8f), 1f);
+
+    [Tooltip("Use the arc below as the air attack's hitbox instead of a box. Shown as an orange arc when the hero is selected.")]
+    [SerializeField] private bool airAttackUsesArc = true;
+
+    [Tooltip("The swing shape of the air attack: from the spear raised overhead, forward, down to the stab.")]
+    [SerializeField] private ArcHitbox airAttackArc = new ArcHitbox();
 
     [Header("Crouch Attack")]
     [Tooltip("The low thrust used when attacking while crouched. The hero stays crouched. Shown as a yellow box when the hero is selected.")]
     [SerializeField] private AttackSettings crouchAttack = new AttackSettings(0.33f, 0.08f, 0.33f, new Vector2(2f, 0.8f), new Vector2(3f, 0.8f), 1f);
+
+    [Tooltip("The crouch attack also blocks: from the moment it starts until it ends, hits from the front do nothing while it still deals its damage. Hits from behind still land.")]
+    [SerializeField] private bool crouchAttackBlocks;
 
     [Header("Charge Attack (ability)")]
     [Tooltip("Seconds Attack must be held before releasing it does a charge attack. Needs the Charge Attack ability.")]
@@ -144,7 +208,10 @@ public class HeroController : MonoBehaviour
     [SerializeField] private AttackSettings chargeAttack = new AttackSettings(0.35f, 0f, 0.35f, new Vector2(1.6f, 1.3f), new Vector2(2.6f, 1.2f), 2f);
 
     [Header("Special Attack (ability)")]
-    [Tooltip("Mana spent on each special attack. Needs the Special Attack ability.")]
+    [Tooltip("The ability that has to be unlocked before this character can use their special attack. Characters with different specials should use different abilities.")]
+    [SerializeField] private HeroAbility specialAbility = HeroAbility.SpecialAttack;
+
+    [Tooltip("Mana spent on each special attack. Needs the Special Ability above.")]
     [SerializeField] private int specialManaCost = 10;
 
     [Tooltip("The spirit storm. The hero can't be hurt while it plays. Shown as a blue box when the hero is selected.")]
@@ -159,8 +226,17 @@ public class HeroController : MonoBehaviour
     [SerializeField] private bool upAttackUsesSpecial = true;
 
     [Header("Hurt")]
-    [Tooltip("Speed the hero is knocked back with when hit, in units per second. X pushes away from the enemy, Y pops them upwards.")]
-    [SerializeField] private Vector2 knockback = new Vector2(4f, 6f);
+    [Tooltip("Speed a normal hit knocks the hero back with, in units per second: a short, low hop away from the enemy, in the style of Symphony of the Night. X pushes away, Y lifts. The hero keeps this speed through the air and gets control back on landing.")]
+    [SerializeField] private Vector2 knockback = new Vector2(4.5f, 5f);
+
+    [Tooltip("Speed a heavy hit flings the hero back with, in units per second: further and higher than a normal hit.")]
+    [SerializeField] private Vector2 heavyKnockback = new Vector2(7f, 8f);
+
+    [Tooltip("Share of max health a hit has to take before it starts pushing harder than a normal hit (X), and the share where it counts as fully heavy (Y). In between, the knockback blends from normal to heavy.")]
+    [SerializeField] private Vector2 heavyHitRange = new Vector2(0.1f, 0.3f);
+
+    [Tooltip("Speed the killing blow knocks the hero back with, in units per second. Much harder than a normal hit so the final strike lands with weight.")]
+    [SerializeField] private Vector2 deathKnockback = new Vector2(10f, 11f);
 
     [Tooltip("Minimum seconds the hero stays stunned after a hit. They also stay stunned until they land.")]
     [SerializeField] private float minHurtTime = 0.2f;
@@ -209,12 +285,23 @@ public class HeroController : MonoBehaviour
     [Tooltip("Random pitch change on each sound so repeats don't sound identical. 0.08 means up to 8% higher or lower.")]
     [SerializeField, Range(0f, 0.3f)] private float pitchVariation = 0.08f;
 
+    public string CharacterId => characterId;
+    public float MaxSpeed => maxSpeed;
     public bool IsGrounded { get; private set; }
+
+    // Points straight out of the ground the hero is standing on; straight up on flat ground.
+    public Vector2 GroundNormal => groundNormal;
     public bool IsLookingUp { get; private set; }
     public int Facing { get; private set; } = 1;
     public HeroStats Stats => stats;
+    public Inventory Inventory => inventory;
     public bool InputEnabled => inputEnabled;
     public bool IsDrinking => state == State.Drinking;
+
+    // Every surface under the hero's feet at the last ground check, not just the nearest, so standing across
+    // two platforms counts as both. It isn't cleared by jumping until the next check, so a jump made the instant
+    // the hero lands still counts as having stood there.
+    public bool IsStandingOn(Collider2D surface) => standingOn.Contains(surface);
 
     private static readonly int IdleAnim = Animator.StringToHash("Idle");
     private static readonly int RunAnim = Animator.StringToHash("Run");
@@ -236,6 +323,7 @@ public class HeroController : MonoBehaviour
     private Animator animator;
     private Health health;
     private HeroStats stats;
+    private Inventory inventory;
     private AudioSource sfxSource;
 
     private InputAction moveLeft, moveRight, lookUp, crouch, jump, attack, specialItem, interact, specialAttackInput;
@@ -244,14 +332,24 @@ public class HeroController : MonoBehaviour
     private float stateTimer;
     private float moveInput;
     private bool hasControl = true;
+    private float diedTime;
     private bool inputEnabled = true;
     private float lastGroundedTime = float.NegativeInfinity;
     private float lastJumpPressedTime = float.NegativeInfinity;
     private float lastJumpTime = float.NegativeInfinity;
     private Vector2 groundNormal = Vector2.up;
     private readonly List<RaycastHit2D> groundHits = new List<RaycastHit2D>();
+    private readonly List<Collider2D> standingOn = new List<Collider2D>();
+    private const float StandingOnTolerance = 0.05f;
     private int currentAnimation;
     private bool wasGrounded = true;
+    private bool justLanded;
+    private Vector2 lastSetVelocity;
+    private const float DropThroughGrace = 0.25f;
+    private readonly List<Collider2D> droppedThrough = new List<Collider2D>();
+    private readonly List<Collider2D> dropCandidates = new List<Collider2D>();
+    private float dropThroughTime;
+    private bool jumpPressedOnGround;
     private float footstepTimer;
     private ContactFilter2D solidFilter;
     private readonly HashSet<IDamageable> hitThisAttack = new HashSet<IDamageable>();
@@ -263,6 +361,11 @@ public class HeroController : MonoBehaviour
     private bool chargeHeld;
     private float chargeStartTime;
     private Action pendingDrinkEffect;
+    private int comboIndex;
+    private bool comboQueued;
+    private int[] comboAnimations;
+    private AudioClip[] delayedAttackSound;
+    private float delayedAttackSoundTime;
 
     private void Awake()
     {
@@ -273,6 +376,8 @@ public class HeroController : MonoBehaviour
         health = GetComponent<Health>();
         stats = GetComponent<HeroStats>();
         if (stats == null) stats = gameObject.AddComponent<HeroStats>();
+        inventory = GetComponent<Inventory>();
+        if (inventory == null) inventory = gameObject.AddComponent<Inventory>();
 
         sfxSource = GetComponent<AudioSource>();
         if (sfxSource == null) sfxSource = gameObject.AddComponent<AudioSource>();
@@ -287,6 +392,9 @@ public class HeroController : MonoBehaviour
         solidFilter.SetLayerMask(groundLayers);
 
         groundAttack = new AttackSettings(attackDuration, hitStart, hitEnd, hitboxOffset, hitboxSize, 1f);
+        comboAnimations = new int[comboFollowUps.Length];
+        for (int i = 0; i < comboFollowUps.Length; i++)
+            comboAnimations[i] = Animator.StringToHash(comboFollowUps[i].animation);
 
         InputActionMap map = InputSystem.actions.FindActionMap("Player", true);
         moveLeft = map.FindAction("MoveLeft", true);
@@ -360,7 +468,11 @@ public class HeroController : MonoBehaviour
         }
 
         IsLookingUp = lookUp.IsPressed();
-        if (jump.WasPressedThisFrame()) lastJumpPressedTime = Time.time;
+        if (jump.WasPressedThisFrame())
+        {
+            lastJumpPressedTime = Time.time;
+            jumpPressedOnGround = IsGrounded;
+        }
         stateTimer += Time.deltaTime;
 
         UpdateCharge();
@@ -382,9 +494,11 @@ public class HeroController : MonoBehaviour
 
     private void FixedUpdate()
     {
+        RestoreDroppedPlatforms();
         Vector2 velocity = rb.linearVelocity;
         UpdateGround(velocity);
         if (IsGrounded) lastGroundedTime = Time.time;
+        SettleBody();
 
         bool dashing = state == State.Attacking && currentKind == AttackKind.Charge;
         Vector2 along = IsGrounded ? new Vector2(groundNormal.y, -groundNormal.x) : Vector2.right;
@@ -397,7 +511,9 @@ public class HeroController : MonoBehaviour
         }
         else if (hasControl)
         {
-            float current = Vector2.Dot(velocity, along);
+            // On the landing step only the horizontal speed carries over, like on flat ground,
+            // so the fall speed doesn't turn into sliding down a slope.
+            float current = justLanded ? velocity.x : Vector2.Dot(velocity, along);
             float target = moveInput * maxSpeed;
             bool speedingUp = Mathf.Abs(target) > 0.01f
                 && (Mathf.Abs(current) < 0.01f || Mathf.Sign(target) == Mathf.Sign(current));
@@ -417,17 +533,22 @@ public class HeroController : MonoBehaviour
 
         velocity.y = Mathf.Max(velocity.y, -maxFallSpeed);
         rb.linearVelocity = velocity;
+        lastSetVelocity = velocity;
     }
 
     // Casts the whole collider down so slopes are detected even when only one corner touches,
-    // then snaps the hero onto the surface so walking down slopes doesn't launch them into the air.
+    // then snaps the hero onto the surface so walking over slopes and stairs doesn't launch them into the air.
     private void UpdateGround(Vector2 velocity)
     {
         bool wasOnGround = IsGrounded;
         IsGrounded = false;
+        justLanded = false;
+        standingOn.Clear();
         if (Time.time - lastJumpTime < 0.1f) return;
 
-        float distance = wasOnGround ? groundSnapDistance : 0.05f;
+        // While falling, look as far down as this physics step will move the hero, so landing is caught
+        // before the frictionless collider hits a slope and the physics turns the fall into a slide.
+        float distance = wasOnGround ? groundSnapDistance : 0.05f + Mathf.Max(0f, -velocity.y) * Time.fixedDeltaTime;
         int count = box.Cast(Vector2.down, solidFilter, groundHits, distance);
         float minNormalY = Mathf.Cos(maxSlopeAngle * Mathf.Deg2Rad);
 
@@ -436,7 +557,7 @@ public class HeroController : MonoBehaviour
         for (int i = 0; i < count; i++)
         {
             RaycastHit2D hit = groundHits[i];
-            if (hit.normal.y < minNormalY || IsMovingBody(hit.rigidbody)) continue;
+            if (!IsStandable(hit, minNormalY)) continue;
             if (!found || hit.distance < best.distance)
             {
                 best = hit;
@@ -444,12 +565,39 @@ public class HeroController : MonoBehaviour
             }
         }
 
-        if (!found || Vector2.Dot(velocity, best.normal) > 0.1f) return;
+        if (!found) return;
+
+        // Bumping into the bottom of stairs or running over their top only redirects the speed the hero
+        // already had, so while walking only a jump (handled above) or a stronger push lifts them off.
+        float awaySpeed = Vector2.Dot(velocity, best.normal);
+        bool leavingGround = wasOnGround && hasControl
+            ? awaySpeed > lastSetVelocity.magnitude + 0.1f
+            : awaySpeed > 0.1f && (!wasOnGround || Vector2.Dot(velocity, groundNormal) > 0.1f);
+        if (leavingGround) return;
 
         IsGrounded = true;
-        groundNormal = best.normal;
+        justLanded = !wasOnGround;
+
+        for (int i = 0; i < count; i++)
+        {
+            RaycastHit2D hit = groundHits[i];
+            if (hit.distance <= best.distance + StandingOnTolerance && IsStandable(hit, minNormalY))
+                standingOn.Add(hit.collider);
+        }
+
+        // A cast that starts already touching the ground can't measure the slope (Unity reports straight up),
+        // so keep the slope from the last step instead of treating stairs as flat for a frame.
+        if (best.distance > 0f || !wasOnGround) groundNormal = best.normal;
         if (best.distance > 0.02f)
             rb.position += Vector2.down * (best.distance - 0.01f);
+    }
+
+    private bool IsStandable(RaycastHit2D hit, float minNormalY)
+    {
+        return hit.normal.y >= minNormalY
+            && !IsMovingBody(hit.rigidbody)
+            && !droppedThrough.Contains(hit.collider)
+            && OneWayPlatform.CanStandOn(hit, box);
     }
 
     private void UpdateNormal()
@@ -489,8 +637,13 @@ public class HeroController : MonoBehaviour
             return;
         }
 
+        if (jumpPressedOnGround && Time.time - lastJumpPressedTime <= jumpBufferTime && TryDropThrough()) return;
+
         if (attack.WasPressedThisFrame())
+        {
+            if (crouchAttackBlocks) health.BlockFacing = Facing;
             StartAttack(crouchAttack, CrouchAttackAnim, AttackKind.Crouch, attackSounds);
+        }
         else if (specialItem.WasPressedThisFrame())
             UseSpecialItem();
     }
@@ -502,6 +655,7 @@ public class HeroController : MonoBehaviour
             case AttackKind.Ground:
                 moveInput = IsGrounded ? 0f : HorizontalInput();
                 TryJumpCut();
+                if (TryContinueCombo()) return;
                 break;
             case AttackKind.Air:
                 moveInput = HorizontalInput();
@@ -516,6 +670,8 @@ public class HeroController : MonoBehaviour
                 moveInput = 0f;
                 break;
         }
+
+        PlayDelayedAttackSound();
 
         if (stateTimer >= currentAttack.hitStart && stateTimer <= currentAttack.hitEnd)
             DealDamage();
@@ -540,6 +696,17 @@ public class HeroController : MonoBehaviour
         if (stateTimer >= minHurtTime && IsGrounded)
         {
             state = State.Normal;
+            hasControl = true;
+        }
+    }
+
+    // Taking control back with no input is what slows the body down once it lands, since the hero has no
+    // friction. Checked in FixedUpdate so it still happens while input is switched off.
+    private void SettleBody()
+    {
+        if (state == State.Dead && !hasControl && IsGrounded && Time.time - diedTime >= minHurtTime)
+        {
+            moveInput = 0f;
             hasControl = true;
         }
     }
@@ -599,14 +766,66 @@ public class HeroController : MonoBehaviour
         int count = Physics2D.OverlapBox(center, new Vector2(standingSize.x * 0.9f, gap), 0f, solidFilter, overlaps);
         for (int i = 0; i < count; i++)
         {
-            if (!IsMovingBody(overlaps[i].attachedRigidbody)) return false;
+            if (!IsMovingBody(overlaps[i].attachedRigidbody) && !OneWayPlatform.IsOneWay(overlaps[i])) return false;
         }
         return true;
     }
 
+    // Crouch + jump drops through one-way platforms, like in Symphony of the Night.
+    // It only happens when everything underfoot is one-way, so it never drops through solid ground.
+    private bool TryDropThrough()
+    {
+        int count = box.Cast(Vector2.down, solidFilter, groundHits, 0.05f);
+        float minNormalY = Mathf.Cos(maxSlopeAngle * Mathf.Deg2Rad);
+        dropCandidates.Clear();
+        for (int i = 0; i < count; i++)
+        {
+            RaycastHit2D hit = groundHits[i];
+            if (hit.normal.y < minNormalY || IsMovingBody(hit.rigidbody) || droppedThrough.Contains(hit.collider)) continue;
+            if (!OneWayPlatform.IsOneWay(hit.collider)) return false;
+            dropCandidates.Add(hit.collider);
+        }
+        if (dropCandidates.Count == 0) return false;
+
+        foreach (Collider2D platform in dropCandidates)
+        {
+            foreach (Collider2D part in platform.GetComponents<Collider2D>())
+            {
+                if (droppedThrough.Contains(part) || !OneWayPlatform.IsOneWay(part)) continue;
+                Physics2D.IgnoreCollision(box, part, true);
+                droppedThrough.Add(part);
+            }
+        }
+
+        dropThroughTime = Time.time;
+        lastJumpPressedTime = float.NegativeInfinity;
+        lastGroundedTime = float.NegativeInfinity;
+        IsGrounded = false;
+        ExitCrouch();
+        return true;
+    }
+
+    // Platforms dropped through become solid again once the hero is clear of them.
+    // A platform that's switched off waits until it's back, since overlap can't be checked while it's inactive.
+    private void RestoreDroppedPlatforms()
+    {
+        if (droppedThrough.Count == 0 || Time.time - dropThroughTime < DropThroughGrace) return;
+
+        for (int i = droppedThrough.Count - 1; i >= 0; i--)
+        {
+            Collider2D platform = droppedThrough[i];
+            if (platform != null)
+            {
+                if (!platform.isActiveAndEnabled || box.Distance(platform).isOverlapped) continue;
+                Physics2D.IgnoreCollision(box, platform, false);
+            }
+            droppedThrough.RemoveAt(i);
+        }
+    }
+
     private static bool IsMovingBody(Rigidbody2D body)
     {
-        return body != null && body.bodyType == RigidbodyType2D.Dynamic;
+        return body != null && (body.bodyType == RigidbodyType2D.Dynamic || body.TryGetComponent(out Enemy _));
     }
 
     private void SetColliderSize(Vector2 size)
@@ -624,14 +843,14 @@ public class HeroController : MonoBehaviour
         }
 
         if (IsGrounded)
-            StartAttack(groundAttack, AttackAnim, AttackKind.Ground, attackSounds);
+            StartAttack(groundAttack, AttackAnim, AttackKind.Ground, OrAttackSounds(firstHitSound));
         else
             StartAttack(airAttack, AirAttackAnim, AttackKind.Air, attackSounds);
     }
 
     private void TrySpecialAttack()
     {
-        if (!stats.HasAbility(HeroAbility.SpecialAttack) || !IsGrounded) return;
+        if (!stats.HasAbility(specialAbility) || !IsGrounded) return;
         if (!stats.TrySpendMana(specialManaCost)) return;
 
         health.Invulnerable = true;
@@ -670,14 +889,59 @@ public class HeroController : MonoBehaviour
         stateTimer = 0f;
         currentAttack = settings;
         currentKind = kind;
+        comboIndex = 0;
+        comboQueued = false;
+        delayedAttackSound = null;
         hitThisAttack.Clear();
         PlayAnimation(animation, true);
         PlaySound(sounds);
     }
 
+    // Pressing Attack during a ground hit queues the next one, which starts once this hit reaches its chain
+    // time. Pressing it later, during the recovery, still chains straight away. The hero can turn between hits.
+    private bool TryContinueCombo()
+    {
+        if (comboIndex >= comboFollowUps.Length || !IsGrounded) return false;
+
+        if (attack.WasPressedThisFrame() && stateTimer > 0f) comboQueued = true;
+
+        float chainTime = comboIndex == 0 ? attackChainTime : comboFollowUps[comboIndex - 1].chainTime;
+        if (!comboQueued || stateTimer < chainTime) return false;
+
+        int next = comboIndex + 1;
+        int input = HorizontalInput();
+        if (input != 0) Facing = input;
+
+        ComboStep step = comboFollowUps[next - 1];
+        bool delayed = step.soundDelay > 0f;
+        StartAttack(step.attack, comboAnimations[next - 1], AttackKind.Ground, delayed ? null : OrAttackSounds(step.sound));
+        if (delayed)
+        {
+            delayedAttackSound = OrAttackSounds(step.sound);
+            delayedAttackSoundTime = step.soundDelay;
+        }
+        comboIndex = next;
+        return true;
+    }
+
+    // A hit's sound waiting for the moment of the strike. Dropped if the hit ends or is interrupted first.
+    private void PlayDelayedAttackSound()
+    {
+        if (delayedAttackSound == null || stateTimer < delayedAttackSoundTime) return;
+
+        PlaySound(delayedAttackSound);
+        delayedAttackSound = null;
+    }
+
+    private AudioClip[] OrAttackSounds(AudioClip sound)
+    {
+        return sound != null ? new[] { sound } : attackSounds;
+    }
+
     private void EndAttack()
     {
         if (currentKind == AttackKind.Special) health.Invulnerable = false;
+        health.BlockFacing = 0;
 
         bool crouchHeld = IsGrounded && crouch.IsPressed();
 
@@ -705,16 +969,74 @@ public class HeroController : MonoBehaviour
         filter.SetLayerMask(hittableLayers);
 
         int damage = Mathf.Max(1, Mathf.RoundToInt(stats.Attack * currentAttack.damageMultiplier));
-        int count = Physics2D.OverlapBox(HitboxCenter(currentAttack, Facing), currentAttack.hitboxSize, 0f, filter, overlaps);
+        bool useArc = currentKind == AttackKind.Air && airAttackUsesArc;
+
+        Vector2 arcCenter = default;
+        float arcFrom = 0f, arcTo = 0f;
+        int count;
+
+        if (useArc)
+        {
+            arcCenter = ArcCenter(airAttackArc, Facing);
+            float progress = airAttackArc.sweep
+                ? Mathf.InverseLerp(currentAttack.hitStart, currentAttack.hitEnd, stateTimer)
+                : 1f;
+            arcFrom = airAttackArc.startAngle;
+            arcTo = Mathf.Lerp(airAttackArc.startAngle, airAttackArc.endAngle, progress);
+            count = Physics2D.OverlapCircle(arcCenter, airAttackArc.radius, filter, overlaps);
+        }
+        else
+        {
+            count = Physics2D.OverlapBox(HitboxCenter(currentAttack, Facing), currentAttack.hitboxSize, 0f, filter, overlaps);
+        }
+
         for (int i = 0; i < count; i++)
         {
             Collider2D other = overlaps[i];
             if (other.attachedRigidbody == rb) continue;
+            if (useArc && !InsideArc(other, arcCenter, arcFrom, arcTo)) continue;
 
             var target = other.GetComponentInParent<IDamageable>();
-            if (target != null && hitThisAttack.Add(target))
+            if (target == null || !hitThisAttack.Add(target)) continue;
+
+            if (target is Health health)
+            {
+                Vector2 impact = useArc
+                    ? other.ClosestPoint(arcCenter)
+                    : Health.OverlapCenter(new Bounds(HitboxCenter(currentAttack, Facing), currentAttack.hitboxSize), other.bounds);
+                health.TakeDamage(damage, transform.position, impact);
+            }
+            else
+            {
                 target.TakeDamage(damage, transform.position);
+            }
         }
+    }
+
+    // A collider counts as inside the swing if the point on it nearest the swing's centre, or its middle,
+    // lies within the ring between Inner Radius and Radius and between the two angles.
+    // Angles are measured with the hero's facing, so 0 is always straight ahead.
+    private bool InsideArc(Collider2D other, Vector2 center, float fromAngle, float toAngle)
+    {
+        float low = Mathf.Min(fromAngle, toAngle);
+        float high = Mathf.Max(fromAngle, toAngle);
+
+        foreach (Vector2 point in new[] { other.ClosestPoint(center), (Vector2)other.bounds.center })
+        {
+            Vector2 offset = point - center;
+            float distance = offset.magnitude;
+            if (distance < 0.001f) return true;
+            if (distance < airAttackArc.innerRadius || distance > airAttackArc.radius) continue;
+
+            float angle = Mathf.Atan2(offset.y, offset.x * Facing) * Mathf.Rad2Deg;
+            if (angle >= low && angle <= high) return true;
+        }
+        return false;
+    }
+
+    private Vector2 ArcCenter(ArcHitbox arc, int facing)
+    {
+        return (Vector2)transform.position + new Vector2(arc.center.x * facing, arc.center.y);
     }
 
     private Vector2 HitboxCenter(AttackSettings settings, int facing)
@@ -751,6 +1073,8 @@ public class HeroController : MonoBehaviour
 
         chargeHeld = false;
         pendingDrinkEffect = null;
+        delayedAttackSound = null;
+        health.BlockFacing = 0;
 
         int away = source.x > transform.position.x ? -1 : 1;
         Facing = -away;
@@ -758,17 +1082,27 @@ public class HeroController : MonoBehaviour
         stateTimer = 0f;
         hasControl = false;
         moveInput = 0f;
-        rb.linearVelocity = new Vector2(knockback.x * away, knockback.y);
+        Vector2 push = health.IsDead ? deathKnockback : HitKnockback(health.LastDamage);
+        rb.linearVelocity = new Vector2(push.x * away, push.y);
 
         if (!health.IsDead) PlaySound(hurtSounds);
     }
 
+    private Vector2 HitKnockback(int damage)
+    {
+        float share = health.Max > 0 ? (float)damage / health.Max : 1f;
+        return Vector2.Lerp(knockback, heavyKnockback, Mathf.InverseLerp(heavyHitRange.x, heavyHitRange.y, share));
+    }
+
+    // The body flies with the killing blow's knockback until it lands; UpdateDead then brakes it to a stop.
     private void OnDied()
     {
         state = State.Dead;
-        hasControl = true;
+        diedTime = Time.time;
+        hasControl = false;
         moveInput = 0f;
         health.Invulnerable = false;
+        health.BlockFacing = 0;
         PlaySound(deathSounds);
     }
 
@@ -852,7 +1186,13 @@ public class HeroController : MonoBehaviour
         int facing = Application.isPlaying ? Facing : 1;
 
         DrawHitbox(new AttackSettings(attackDuration, hitStart, hitEnd, hitboxOffset, hitboxSize, 1f), facing, Color.red);
-        DrawHitbox(airAttack, facing, new Color(1f, 0.5f, 0f));
+        if (comboFollowUps != null)
+        {
+            foreach (ComboStep step in comboFollowUps)
+                DrawHitbox(step.attack, facing, new Color(0.6f, 0f, 0f));
+        }
+        if (airAttackUsesArc) DrawArc(airAttackArc, facing, new Color(1f, 0.5f, 0f));
+        else DrawHitbox(airAttack, facing, new Color(1f, 0.5f, 0f));
         DrawHitbox(crouchAttack, facing, Color.yellow);
         DrawHitbox(chargeAttack, facing, Color.magenta);
         DrawHitbox(specialAttack, facing, new Color(0.3f, 0.6f, 1f));
@@ -873,5 +1213,31 @@ public class HeroController : MonoBehaviour
 
         Gizmos.color = color;
         Gizmos.DrawWireCube(HitboxCenter(settings, facing), settings.hitboxSize);
+    }
+
+    private void DrawArc(ArcHitbox arc, int facing, Color color)
+    {
+        if (arc == null) return;
+
+        Gizmos.color = color;
+        Vector2 center = ArcCenter(arc, facing);
+        const int segments = 24;
+
+        Vector2 PointAt(float angle, float radius)
+        {
+            float radians = angle * Mathf.Deg2Rad;
+            return center + new Vector2(Mathf.Cos(radians) * facing, Mathf.Sin(radians)) * radius;
+        }
+
+        for (int i = 0; i < segments; i++)
+        {
+            float a = Mathf.Lerp(arc.startAngle, arc.endAngle, (float)i / segments);
+            float b = Mathf.Lerp(arc.startAngle, arc.endAngle, (float)(i + 1) / segments);
+            Gizmos.DrawLine(PointAt(a, arc.radius), PointAt(b, arc.radius));
+            Gizmos.DrawLine(PointAt(a, arc.innerRadius), PointAt(b, arc.innerRadius));
+        }
+
+        Gizmos.DrawLine(PointAt(arc.startAngle, arc.innerRadius), PointAt(arc.startAngle, arc.radius));
+        Gizmos.DrawLine(PointAt(arc.endAngle, arc.innerRadius), PointAt(arc.endAngle, arc.radius));
     }
 }

@@ -266,7 +266,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HellHound
   contactDamage: 6
-  experienceReward: 15
+  experienceReward: 22
   hurtKnockback: {x: 3, y: 3}
   hurtStunTime: 0.25
   hurtFlashColor: {r: 1, g: 0.4, b: 0.4, a: 1}
@@ -274,6 +274,15 @@ MonoBehaviour:
   spriteFacesRight: 0
   deathEffect: {fileID: 8853001598726574154, guid: 853420d7b5c36714cb2a86996287cad0, type: 3}
   deathEffectLifetime: 0.5
+  corpseTime: 0
+  wakeUpSounds: []
+  deathSounds:
+  - {fileID: 8300000, guid: 5d534e090bb2de545877635b8ac577ed, type: 3}
+  soundVolume: 1
+  dropChance: 33.33
+  lootTable: {fileID: 0}
+  staysDefeated: 0
+  saveId: 
   detectRadius: 8
   loseRadius: 12
   walkSpeed: 2

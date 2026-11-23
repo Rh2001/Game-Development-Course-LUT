@@ -31,6 +31,15 @@ public class AfterimageTrail : MonoBehaviour
     [Tooltip("Show the trail once the character has been falling for at least Min Fall Distance. It stays on for the rest of the fall.")]
     [SerializeField] private bool triggerOnFall = true;
 
+    [Tooltip("Keep the trail on for as long as the character runs at top speed during one of the Top Speed States, e.g. the water priestess surfing.")]
+    [SerializeField] private bool triggerOnTopSpeed;
+
+    [Tooltip("How close to the character's top running speed counts as top speed. 0.95 means 95% of it.")]
+    [SerializeField, Range(0.5f, 1f)] private float topSpeedFraction = 0.95f;
+
+    [Tooltip("Animator states in which top speed shows the trail. Leave empty for any state.")]
+    [SerializeField] private string[] topSpeedStates = { "Surf" };
+
     [Tooltip("Seconds the trail stays fully visible after a trigger. Triggering again restarts this timer.")]
     [SerializeField] private float activeTime = 0.35f;
 
@@ -62,6 +71,8 @@ public class AfterimageTrail : MonoBehaviour
     private SpriteRenderer source;
     private Rigidbody2D body;
     private HeroController hero;
+    private Animator animator;
+    private int[] topSpeedHashes;
     private SpriteRenderer[] ghosts;
     private Transform container;
 
@@ -78,6 +89,9 @@ public class AfterimageTrail : MonoBehaviour
         source = GetComponentInChildren<SpriteRenderer>();
         body = GetComponent<Rigidbody2D>();
         hero = GetComponent<HeroController>();
+        animator = GetComponentInChildren<Animator>();
+        topSpeedHashes = new int[topSpeedStates.Length];
+        for (int i = 0; i < topSpeedStates.Length; i++) topSpeedHashes[i] = Animator.StringToHash(topSpeedStates[i]);
         lastFlip = source.flipX;
         CreateGhosts();
     }
@@ -88,13 +102,23 @@ public class AfterimageTrail : MonoBehaviour
         recorded = 0;
         activeUntil = 0f;
         intensity = 0f;
-        foreach (SpriteRenderer ghost in ghosts) ghost.enabled = false;
+        HideGhosts();
     }
 
     private void OnDisable()
     {
         intensity = 0f;
-        foreach (SpriteRenderer ghost in ghosts) ghost.enabled = false;
+        HideGhosts();
+    }
+
+    // The ghosts live outside the character, so when a scene unloads they can be destroyed before it is.
+    private void HideGhosts()
+    {
+        if (ghosts == null) return;
+        foreach (SpriteRenderer ghost in ghosts)
+        {
+            if (ghost != null) ghost.enabled = false;
+        }
     }
 
     private void OnDestroy()
@@ -156,7 +180,8 @@ public class AfterimageTrail : MonoBehaviour
         if ((triggerOnMove && moving && !wasMoving)
             || (triggerOnTurn && turned)
             || (triggerOnJump && rising && !wasRising)
-            || (triggerOnFall && longFall))
+            || (triggerOnFall && longFall)
+            || (triggerOnTopSpeed && AtTopSpeed(velocity, airborne)))
         {
             activeUntil = Time.time + activeTime;
         }
@@ -165,6 +190,21 @@ public class AfterimageTrail : MonoBehaviour
         wasRising = rising;
         wasFalling = falling;
         lastFlip = source.flipX;
+    }
+
+    private bool AtTopSpeed(Vector2 velocity, bool airborne)
+    {
+        // Full speed along the ground, so climbing a slope still counts as running flat out.
+        if (hero == null || airborne || velocity.magnitude < hero.MaxSpeed * topSpeedFraction) return false;
+        if (topSpeedHashes.Length == 0) return true;
+        if (animator == null) return false;
+
+        int state = animator.GetCurrentAnimatorStateInfo(0).shortNameHash;
+        foreach (int hash in topSpeedHashes)
+        {
+            if (hash == state) return true;
+        }
+        return false;
     }
 
     private void UpdateIntensity()

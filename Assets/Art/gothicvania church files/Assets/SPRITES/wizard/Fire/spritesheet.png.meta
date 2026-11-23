@@ -136,15 +136,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: spritesheet_0
+      name: spritesheet_3
       rect:
         serializedVersion: 2
-        x: 269
+        x: 243
         y: 0
-        width: 40
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -158,15 +158,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_1
+      name: spritesheet_4
       rect:
         serializedVersion: 2
-        x: 350
+        x: 324
         y: 0
-        width: 41
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -180,15 +180,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_2
+      name: spritesheet_5
       rect:
         serializedVersion: 2
-        x: 431
+        x: 405
         y: 0
-        width: 41
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -202,15 +202,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_3
+      name: spritesheet_6
       rect:
         serializedVersion: 2
-        x: 488
+        x: 486
         y: 0
-        width: 56
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -224,15 +224,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_4
+      name: spritesheet_8
       rect:
         serializedVersion: 2
-        x: 580
-        y: 43
-        width: 11
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 648
+        y: 0
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -246,15 +246,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_5
+      name: spritesheet_9
       rect:
         serializedVersion: 2
-        x: 592
-        y: 46
-        width: 11
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 729
+        y: 0
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -268,37 +268,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_6
+      name: spritesheet_0
       rect:
         serializedVersion: 2
-        x: 655
-        y: 32
-        width: 12
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 25a502d0b44c21290800000000000000
-      internalID: -7921052967969465774
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: spritesheet_7
-      rect:
-        serializedVersion: 2
-        x: 20
+        x: 0
         y: 0
-        width: 36
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -312,15 +290,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_8
+      name: spritesheet_1
       rect:
         serializedVersion: 2
-        x: 107
+        x: 81
         y: 0
-        width: 38
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -334,15 +312,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_9
+      name: spritesheet_2
       rect:
         serializedVersion: 2
-        x: 188
+        x: 162
         y: 0
-        width: 40
-        height: 45
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -356,15 +334,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet_10
+      name: spritesheet_7
       rect:
         serializedVersion: 2
-        x: 569
+        x: 567
         y: 0
-        width: 56
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 81
+        height: 66
+      alignment: 9
+      pivot: {x: 0.47530866, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -377,55 +355,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: spritesheet_11
-      rect:
-        serializedVersion: 2
-        x: 649
-        y: 0
-        width: 57
-        height: 41
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 148ee0d91605e9110800000000000000
-      internalID: 1269540525142108225
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: spritesheet_12
-      rect:
-        serializedVersion: 2
-        x: 734
-        y: 0
-        width: 53
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5576ade39d6ef7bd0800000000000000
-      internalID: -2630129836624287915
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 35caaa0f05445dc44961f305bf694371
     internalID: 0
     vertices: []
     indices: 

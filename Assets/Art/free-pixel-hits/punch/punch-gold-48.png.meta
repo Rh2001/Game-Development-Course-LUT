@@ -1,0 +1,497 @@
+fileFormatVersion: 2
+guid: f42cd8bd40529dd449af0fcd46a40944
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7400691880531916280
+    second: punch-gold-48_0
+  - first:
+      213: -5399583571033981313
+    second: punch-gold-48_1
+  - first:
+      213: -1768016380194281789
+    second: punch-gold-48_2
+  - first:
+      213: -7921767021795544523
+    second: punch-gold-48_3
+  - first:
+      213: -3858920553203670529
+    second: punch-gold-48_4
+  - first:
+      213: 1881930172763734280
+    second: punch-gold-48_5
+  - first:
+      213: 6689851227447012530
+    second: punch-gold-48_6
+  - first:
+      213: 2166290133893362360
+    second: punch-gold-48_7
+  - first:
+      213: 3389553718327395536
+    second: punch-gold-48_8
+  - first:
+      213: 3651240920643952223
+    second: punch-gold-48_9
+  - first:
+      213: -8277114509721320527
+    second: punch-gold-48_10
+  - first:
+      213: -1840054761527594226
+    second: punch-gold-48_11
+  - first:
+      213: 4523490483514432865
+    second: punch-gold-48_12
+  - first:
+      213: -5106539946752607171
+    second: punch-gold-48_13
+  - first:
+      213: 9199157911749989579
+    second: punch-gold-48_14
+  - first:
+      213: -3790575709151863536
+    second: punch-gold-48_15
+  - first:
+      213: -7186058354520263664
+    second: punch-gold-48_16
+  - first:
+      213: -8285589709699762237
+    second: punch-gold-48_17
+  - first:
+      213: 7342711163780820501
+    second: punch-gold-48_18
+  - first:
+      213: -6370948582928686572
+    second: punch-gold-48_19
+  - first:
+      213: -4040449102301773345
+    second: punch-gold-48_20
+  - first:
+      213: 3168436467868838559
+    second: punch-gold-48_21
+  - first:
+      213: 4320919528692745230
+    second: punch-gold-48_22
+  - first:
+      213: 1409588752535400966
+    second: punch-gold-48_23
+  - first:
+      213: 798101867044057174
+    second: punch-gold-48_24
+  - first:
+      213: 2080321299317516218
+    second: punch-gold-48_25
+  - first:
+      213: -2896701262548570423
+    second: punch-gold-48_26
+  - first:
+      213: 48099423898025695
+    second: punch-gold-48_27
+  - first:
+      213: -182879438096070428
+    second: punch-gold-48_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: punch-gold-48_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5f8370e0a84b660800000000000000
+      internalID: 7400691880531916280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: punch-gold-48_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7efb71b953d015b0800000000000000
+      internalID: -5399583571033981313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: punch-gold-48_4
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6a275387eb677e0800000000000000
+      internalID: -1768016380194281789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: punch-gold-48_6
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532f8707dda301290800000000000000
+      internalID: -7921767021795544523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: punch-gold-48_9
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff167d9c33c527ac0800000000000000
+      internalID: -3858920553203670529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: punch-gold-48_11
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8010caf6585fd1a10800000000000000
+      internalID: 1881930172763734280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: punch-gold-48_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ddcb6d0aaa6ce30800000000000000
+      internalID: 4523490483514432865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: punch-gold-48_3
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3cf77a59fce129b0800000000000000
+      internalID: -5106539946752607171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: punch-gold-48_8
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4159aa169f9af70800000000000000
+      internalID: 9199157911749989579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: punch-gold-48_10
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1c14cd2f07de7c0800000000000000
+      internalID: -4040449102301773345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: punch-gold-48_5
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602324a808ddf8310800000000000000
+      internalID: 1409588752535400966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: punch-gold-48_7
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650bcb76b6d631b00800000000000000
+      internalID: 798101867044057174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e4dcfba21d509d941864bc7439746414
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      punch-gold-48_0: 7400691880531916280
+      punch-gold-48_1: -5399583571033981313
+      punch-gold-48_10: -8277114509721320527
+      punch-gold-48_11: -1840054761527594226
+      punch-gold-48_12: 4523490483514432865
+      punch-gold-48_13: -5106539946752607171
+      punch-gold-48_14: 9199157911749989579
+      punch-gold-48_15: -3790575709151863536
+      punch-gold-48_16: -7186058354520263664
+      punch-gold-48_17: -8285589709699762237
+      punch-gold-48_18: 7342711163780820501
+      punch-gold-48_19: -6370948582928686572
+      punch-gold-48_2: -1768016380194281789
+      punch-gold-48_20: -4040449102301773345
+      punch-gold-48_21: 3168436467868838559
+      punch-gold-48_22: 4320919528692745230
+      punch-gold-48_23: 1409588752535400966
+      punch-gold-48_24: 798101867044057174
+      punch-gold-48_25: 2080321299317516218
+      punch-gold-48_26: -2896701262548570423
+      punch-gold-48_27: 48099423898025695
+      punch-gold-48_28: -182879438096070428
+      punch-gold-48_3: -7921767021795544523
+      punch-gold-48_4: -3858920553203670529
+      punch-gold-48_5: 1881930172763734280
+      punch-gold-48_6: 6689851227447012530
+      punch-gold-48_7: 2166290133893362360
+      punch-gold-48_8: 3389553718327395536
+      punch-gold-48_9: 3651240920643952223
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

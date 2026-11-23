@@ -42,9 +42,13 @@ public static class EnemyAssetTools
         return prefab;
     }
 
+    // flying: colliders are centred on the sprite's pivot instead of sitting on its feet, and the body is
+    // kinematic with no gravity so the enemy moves itself and passes through walls.
+    // configure: lets the caller set the enemy's own Inspector values before the prefab is saved.
     public static GameObject BuildPrefab<T>(
         string path, Sprite firstFrame, RuntimeAnimatorController controller,
-        Vector2 bodySize, Vector2 hitboxSize, int maxHealth) where T : Enemy
+        Vector2 bodySize, Vector2 hitboxSize, int maxHealth,
+        bool flying = false, System.Action<SerializedObject> configure = null) where T : Enemy
     {
         var existing = AssetDatabase.LoadAssetAtPath<GameObject>(path);
         if (existing != null) return existing;
@@ -58,7 +62,8 @@ public static class EnemyAssetTools
         enemy.AddComponent<Animator>().runtimeAnimatorController = controller;
 
         var body = enemy.AddComponent<Rigidbody2D>();
-        body.gravityScale = 3f;
+        body.bodyType = flying ? RigidbodyType2D.Kinematic : RigidbodyType2D.Dynamic;
+        body.gravityScale = flying ? 0f : 3f;
         body.freezeRotation = true;
         body.interpolation = RigidbodyInterpolation2D.Interpolate;
         body.collisionDetectionMode = CollisionDetectionMode2D.Continuous;
@@ -66,12 +71,12 @@ public static class EnemyAssetTools
         var solid = enemy.AddComponent<BoxCollider2D>();
         solid.sharedMaterial = NoFriction();
         solid.size = bodySize;
-        solid.offset = new Vector2(0f, bodySize.y / 2f);
+        solid.offset = new Vector2(0f, flying ? 0f : bodySize.y / 2f);
 
         var hitbox = enemy.AddComponent<BoxCollider2D>();
         hitbox.isTrigger = true;
         hitbox.size = hitboxSize;
-        hitbox.offset = new Vector2(0f, hitboxSize.y / 2f);
+        hitbox.offset = new Vector2(0f, flying ? 0f : hitboxSize.y / 2f);
 
         var health = new SerializedObject(enemy.AddComponent<Health>());
         health.FindProperty("maxHealth").intValue = maxHealth;
@@ -80,6 +85,7 @@ public static class EnemyAssetTools
 
         var ai = new SerializedObject(enemy.AddComponent<T>());
         ai.FindProperty("deathEffect").objectReferenceValue = DeathEffect();
+        configure?.Invoke(ai);
         ai.ApplyModifiedPropertiesWithoutUndo();
 
         GameObject prefab = PrefabUtility.SaveAsPrefabAsset(enemy, path);

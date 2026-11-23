@@ -8,14 +8,33 @@ public class Health : MonoBehaviour, IDamageable
     [SerializeField] private float invincibilityTime = 1.5f;
 
     public event Action<Vector2> Damaged;
+
+    // Raised for every hit anywhere that actually does damage, with where the blow landed. Used for hit effects.
+    public static event Action<Health, Vector2> AnyHit;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetEvents()
+    {
+        AnyHit = null;
+    }
+
+    // A hit was stopped by Block Facing. Passes where it came from.
+    public event Action<Vector2> Blocked;
     public event Action Died;
     public event Action<int, int> Changed;
 
     public int Current { get; private set; }
     public int Max => maxHealth;
+
+    // Damage the last hit actually did, after defense. Set before Damaged is raised, so listeners can read it.
+    public int LastDamage { get; private set; }
     public bool IsDead => Current <= 0;
     public bool IsInvincible => Time.time < invincibleUntil;
     public bool Invulnerable { get; set; }
+
+    // While set to 1 or -1, hits coming from that side (right or left) are blocked; hits from behind still land.
+    // 0 blocks nothing.
+    public int BlockFacing { get; set; }
 
     public int Defense
     {
@@ -43,17 +62,49 @@ public class Health : MonoBehaviour, IDamageable
         Changed?.Invoke(Current, maxHealth);
     }
 
-    public void TakeDamage(int amount, Vector2 sourcePosition)
+    public void TakeDamage(int amount, Vector2 sourcePosition) => TakeDamage(amount, sourcePosition, null);
+
+    // impactPoint is where the blow lands, for the hit effect. Without one it's the edge of this body nearest the source.
+    public void TakeDamage(int amount, Vector2 sourcePosition, Vector2? impactPoint)
     {
         if (amount <= 0 || IsDead || IsInvincible || Invulnerable) return;
+        if (BlockFacing != 0 && (sourcePosition.x - transform.position.x) * BlockFacing >= 0f)
+        {
+            Blocked?.Invoke(sourcePosition);
+            return;
+        }
 
         int damage = Mathf.Max(1, amount - defense);
+        LastDamage = damage;
         Current = Mathf.Max(Current - damage, 0);
         invincibleUntil = Time.time + invincibilityTime;
 
         Changed?.Invoke(Current, maxHealth);
+        AnyHit?.Invoke(this, impactPoint ?? NearestPoint(sourcePosition));
         Damaged?.Invoke(sourcePosition);
         if (IsDead) Died?.Invoke();
+    }
+
+    private Vector2 NearestPoint(Vector2 source)
+    {
+        Collider2D body = null;
+        foreach (Collider2D part in GetComponents<Collider2D>())
+        {
+            if (body == null || (!part.isTrigger && body.isTrigger)) body = part;
+        }
+        if (body == null) return transform.position;
+
+        Vector2 point = body.ClosestPoint(source);
+        return point == source ? (Vector2)body.bounds.center : point;
+    }
+
+    // The middle of where two areas overlap, e.g. an attack's hitbox and the body it struck.
+    public static Vector2 OverlapCenter(Bounds a, Bounds b)
+    {
+        Vector2 min = Vector2.Max(a.min, b.min);
+        Vector2 max = Vector2.Min(a.max, b.max);
+        if (min.x > max.x || min.y > max.y) return b.ClosestPoint(a.center);
+        return (min + max) / 2f;
     }
 
     public void Heal(int amount)

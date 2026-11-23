@@ -189,29 +189,20 @@ public class HellHound : Enemy
         }
     }
 
-    // Solves the jump so the arc peaks leapHeight above the higher of the two points
-    // and comes down where the hero is standing.
     private void LeapAtHero()
     {
-        float gravity = Mathf.Abs(Physics2D.gravity.y) * rb.gravityScale;
         Vector2 target = HeroAlive()
             ? (Vector2)hero.transform.position
             : (Vector2)transform.position + new Vector2(facing * leapRange, 0f);
 
-        float dx = target.x - transform.position.x;
-        float dy = target.y - transform.position.y;
-        float apex = leapHeight + Mathf.Max(0f, dy);
-
-        float riseSpeed = Mathf.Sqrt(2f * gravity * apex);
-        float airTime = riseSpeed / gravity + Mathf.Sqrt(2f * Mathf.Max(apex - dy, 0.01f) / gravity);
-        float horizontalSpeed = Mathf.Clamp(dx / airTime, -maxLeapSpeed, maxLeapSpeed);
-
-        rb.linearVelocity = new Vector2(horizontalSpeed, riseSpeed);
+        LaunchToward(target, leapHeight, maxLeapSpeed);
     }
 
     private bool CanSeeHero()
     {
-        return HeroAlive() && DistanceToHero() <= detectRadius;
+        bool seen = HeroAlive() && DistanceToHero() <= detectRadius;
+        if (seen) WakeUp();
+        return seen;
     }
 
     private void OnDrawGizmosSelected()

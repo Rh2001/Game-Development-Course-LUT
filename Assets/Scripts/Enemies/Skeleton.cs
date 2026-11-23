@@ -77,6 +77,7 @@ public class Skeleton : Enemy
         sprite.enabled = true;
         animator.speed = 1f;
         PlayAnimation(RiseAnim, true);
+        WakeUp();
     }
 
     private void StartWalking()

@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4932040ad7fc1ed4698dd19127a0dc3a, type: 3}
+  m_Name: HitEffects
+  m_EditorClassIdentifier: Assembly-CSharp::HitEffects
+  enemyHit:
+  - {fileID: 1217549162550373709, guid: 4e624428a0ddc324daae528cd4e1e80c, type: 3}
+  - {fileID: -2431709511047502903, guid: 4e624428a0ddc324daae528cd4e1e80c, type: 3}
+  - {fileID: 1897841136225388139, guid: 4e624428a0ddc324daae528cd4e1e80c, type: 3}
+  - {fileID: 4503859393790113427, guid: 4e624428a0ddc324daae528cd4e1e80c, type: 3}
+  - {fileID: -1743710075503569332, guid: 4e624428a0ddc324daae528cd4e1e80c, type: 3}
+  - {fileID: 4830713659979288286, guid: 4e624428a0ddc324daae528cd4e1e80c, type: 3}
+  - {fileID: 7900822264121954497, guid: 4e624428a0ddc324daae528cd4e1e80c, type: 3}
+  - {fileID: -3609907339389559923, guid: 4e624428a0ddc324daae528cd4e1e80c, type: 3}
+  - {fileID: 6955562369028010994, guid: 4e624428a0ddc324daae528cd4e1e80c, type: 3}
+  - {fileID: 3865931165482264880, guid: 4e624428a0ddc324daae528cd4e1e80c, type: 3}
+  enemyHeavyHit:
+  - {fileID: 8096707907701179227, guid: eb4439a992f379d48a8fbd887b9f34c0, type: 3}
+  - {fileID: -85741293282676027, guid: eb4439a992f379d48a8fbd887b9f34c0, type: 3}
+  - {fileID: -4125575339054788923, guid: eb4439a992f379d48a8fbd887b9f34c0, type: 3}
+  - {fileID: 6470709640934718933, guid: eb4439a992f379d48a8fbd887b9f34c0, type: 3}
+  - {fileID: 1057008786894232971, guid: eb4439a992f379d48a8fbd887b9f34c0, type: 3}
+  - {fileID: -6752259083645387310, guid: eb4439a992f379d48a8fbd887b9f34c0, type: 3}
+  - {fileID: -5333153021636183422, guid: eb4439a992f379d48a8fbd887b9f34c0, type: 3}
+  - {fileID: -1958802297, guid: eb4439a992f379d48a8fbd887b9f34c0, type: 3}
+  - {fileID: -1979014751, guid: eb4439a992f379d48a8fbd887b9f34c0, type: 3}
+  - {fileID: 192548146, guid: eb4439a992f379d48a8fbd887b9f34c0, type: 3}
+  - {fileID: 1782631479, guid: eb4439a992f379d48a8fbd887b9f34c0, type: 3}
+  - {fileID: -1217139933, guid: eb4439a992f379d48a8fbd887b9f34c0, type: 3}
+  heroHit:
+  - {fileID: 5747991157214199285, guid: 49f0bfb3ae52f934cb9253b0ed994f11, type: 3}
+  - {fileID: -3774188779358648439, guid: 49f0bfb3ae52f934cb9253b0ed994f11, type: 3}
+  - {fileID: -4762711351490128011, guid: 49f0bfb3ae52f934cb9253b0ed994f11, type: 3}
+  - {fileID: 5174923504787444949, guid: 49f0bfb3ae52f934cb9253b0ed994f11, type: 3}
+  - {fileID: 4770977056966600037, guid: 49f0bfb3ae52f934cb9253b0ed994f11, type: 3}
+  - {fileID: -7706762749449371487, guid: 49f0bfb3ae52f934cb9253b0ed994f11, type: 3}
+  - {fileID: -3038131067165907522, guid: 49f0bfb3ae52f934cb9253b0ed994f11, type: 3}
+  - {fileID: -7596051389016381642, guid: 49f0bfb3ae52f934cb9253b0ed994f11, type: 3}
+  - {fileID: 3206532816540003453, guid: 49f0bfb3ae52f934cb9253b0ed994f11, type: 3}
+  - {fileID: 6125440058161508258, guid: 49f0bfb3ae52f934cb9253b0ed994f11, type: 3}
+  heroHeavyHit:
+  - {fileID: 4523490483514432865, guid: f42cd8bd40529dd449af0fcd46a40944, type: 3}
+  - {fileID: 7400691880531916280, guid: f42cd8bd40529dd449af0fcd46a40944, type: 3}
+  - {fileID: -5399583571033981313, guid: f42cd8bd40529dd449af0fcd46a40944, type: 3}
+  - {fileID: -5106539946752607171, guid: f42cd8bd40529dd449af0fcd46a40944, type: 3}
+  - {fileID: -1768016380194281789, guid: f42cd8bd40529dd449af0fcd46a40944, type: 3}
+  - {fileID: 1409588752535400966, guid: f42cd8bd40529dd449af0fcd46a40944, type: 3}
+  - {fileID: -7921767021795544523, guid: f42cd8bd40529dd449af0fcd46a40944, type: 3}
+  - {fileID: 798101867044057174, guid: f42cd8bd40529dd449af0fcd46a40944, type: 3}
+  - {fileID: 9199157911749989579, guid: f42cd8bd40529dd449af0fcd46a40944, type: 3}
+  - {fileID: -3858920553203670529, guid: f42cd8bd40529dd449af0fcd46a40944, type: 3}
+  - {fileID: -4040449102301773345, guid: f42cd8bd40529dd449af0fcd46a40944, type: 3}
+  - {fileID: 1881930172763734280, guid: f42cd8bd40529dd449af0fcd46a40944, type: 3}
+  framesPerSecond: 50
+  heavyHitShare: 0.25
+  sortingOrder: 50

@@ -18,6 +18,33 @@ public abstract class Enemy : MonoBehaviour
     [SerializeField] private GameObject deathEffect;
     [SerializeField] private float deathEffectLifetime = 0.5f;
 
+    [Tooltip("Seconds the body stays after dying, so a death animation can play, before it vanishes in the death effect. 0 removes it at once.")]
+    [SerializeField] private float corpseTime;
+
+    [Header("Sounds")]
+    [Tooltip("Played once when the enemy first notices the hero. One is picked at random if there are several. Leave empty for silence.")]
+    [SerializeField] private AudioClip[] wakeUpSounds;
+
+    [Tooltip("Played when the enemy dies. One is picked at random if there are several. Leave empty for silence.")]
+    [SerializeField] private AudioClip[] deathSounds;
+
+    [Tooltip("Volume of the wake-up and death sounds.")]
+    [SerializeField, Range(0f, 1f)] private float soundVolume = 1f;
+
+    [Header("Drops")]
+    [Tooltip("Chance this kind of enemy drops anything when killed, in percent. If it does, the loot table picks what drops.")]
+    [SerializeField, Range(0f, 100f)] private float dropChance = 30f;
+
+    [Tooltip("What this enemy can drop, and how likely each item is once a drop happens. Leave empty to use the shared EnemyLoot table in Assets/Resources.")]
+    [SerializeField] private LootTable lootTable;
+
+    [Header("Saving")]
+    [Tooltip("Stays dead once killed: the kill goes into the save file, and the enemy doesn't appear when its scene loads again. Bosses always stay dead.")]
+    [SerializeField] private bool staysDefeated;
+
+    [Tooltip("Name the kill is saved under. Must be unique across the game. Left empty, the enemy's scene and place in the hierarchy are used, so renaming or moving it would forget the kill.")]
+    [SerializeField] private string saveId = "";
+
     protected Rigidbody2D rb;
     protected BoxCollider2D body;
     protected SpriteRenderer sprite;
@@ -30,7 +57,22 @@ public abstract class Enemy : MonoBehaviour
     protected bool grounded;
     protected bool IsDead { get; private set; }
 
+    // Set when a saved kill removes the enemy in Awake. Subclasses' Awake should stop there too.
+    protected bool Removed { get; private set; }
+
+    private bool hasWokenUp;
+
     protected virtual bool DealsContactDamage => true;
+
+    // False while an enemy shouldn't be knocked back or interrupted by hits, e.g. mid-attack. It still takes damage.
+    protected virtual bool Staggers => true;
+
+    // How long the body stays after dying. Enemies with their own death sequence can ask for longer.
+    protected virtual float CorpseTime => corpseTime;
+
+    protected virtual bool StaysDefeated => staysDefeated;
+    // The name this enemy's kill is saved under, e.g. for a door that opens once a boss is beaten.
+    public string DefeatKey => !string.IsNullOrEmpty(saveId) ? saveId : WorldState.SceneKey("defeated", this);
 
     private static readonly List<Enemy> active = new List<Enemy>();
 
@@ -39,8 +81,18 @@ public abstract class Enemy : MonoBehaviour
     private ContactFilter2D solidFilter;
     private readonly List<RaycastHit2D> hits = new List<RaycastHit2D>();
 
+    // An enemy that was killed for good is switched off before it can enable, wake or play a sound.
+    // Loading a save restores the world state before the scene loads, so this sees the saved kills.
     protected virtual void Awake()
     {
+        if (StaysDefeated && WorldState.IsSet(DefeatKey))
+        {
+            Removed = true;
+            gameObject.SetActive(false);
+            Destroy(gameObject);
+            return;
+        }
+
         rb = GetComponent<Rigidbody2D>();
         sprite = GetComponentInChildren<SpriteRenderer>();
         animator = GetComponentInChildren<Animator>();
@@ -65,6 +117,29 @@ public abstract class Enemy : MonoBehaviour
     protected virtual void OnDestroy()
     {
         active.Remove(this);
+    }
+
+    // Call when the enemy first notices the hero. Plays a wake-up sound the first time only.
+    protected void WakeUp()
+    {
+        if (hasWokenUp) return;
+        hasWokenUp = true;
+        PlaySound(wakeUpSounds);
+    }
+
+    // Plays from a short-lived object of its own, so the sound isn't cut off when the enemy is destroyed.
+    private void PlaySound(AudioClip[] clips)
+    {
+        if (clips == null || clips.Length == 0) return;
+
+        AudioClip clip = clips[Random.Range(0, clips.Length)];
+        if (clip == null) return;
+
+        var player = new GameObject($"{name} Sound").AddComponent<AudioSource>();
+        player.transform.position = transform.position;
+        player.outputAudioMixerGroup = VolumeSettings.SfxGroup;
+        player.PlayOneShot(clip, soundVolume);
+        Destroy(player.gameObject, clip.length);
     }
 
     private void IgnoreOtherEnemies()
@@ -121,6 +196,10 @@ public abstract class Enemy : MonoBehaviour
     {
     }
 
+    protected virtual void OnDied()
+    {
+    }
+
     protected bool HeroAlive()
     {
         return hero != null && heroHealth != null && !heroHealth.IsDead;
@@ -144,6 +223,21 @@ public abstract class Enemy : MonoBehaviour
         rb.linearVelocity = new Vector2(speed, rb.linearVelocity.y);
     }
 
+    // Solves the jump so the arc peaks height above the higher of the two points and comes down on target.
+    protected void LaunchToward(Vector2 target, float height, float maxHorizontalSpeed)
+    {
+        float gravity = Mathf.Abs(Physics2D.gravity.y) * rb.gravityScale;
+        float dx = target.x - transform.position.x;
+        float dy = target.y - transform.position.y;
+        float apex = height + Mathf.Max(0f, dy);
+
+        float riseSpeed = Mathf.Sqrt(2f * gravity * apex);
+        float airTime = riseSpeed / gravity + Mathf.Sqrt(2f * Mathf.Max(apex - dy, 0.01f) / gravity);
+        float horizontalSpeed = Mathf.Clamp(dx / airTime, -maxHorizontalSpeed, maxHorizontalSpeed);
+
+        rb.linearVelocity = new Vector2(horizontalSpeed, riseSpeed);
+    }
+
     protected bool BlockedAhead()
     {
         if (!grounded) return false;
@@ -152,7 +246,7 @@ public abstract class Enemy : MonoBehaviour
         int count = body.Cast(direction, solidFilter, hits, 0.1f);
         for (int i = 0; i < count; i++)
         {
-            if (!IsDynamic(hits[i]) && Mathf.Abs(hits[i].normal.x) > 0.7f) return true;
+            if (!IsDynamic(hits[i]) && !OneWayPlatform.IsOneWay(hits[i].collider) && Mathf.Abs(hits[i].normal.x) > 0.7f) return true;
         }
 
         Bounds bounds = body.bounds;
@@ -178,7 +272,7 @@ public abstract class Enemy : MonoBehaviour
         int count = body.Cast(Vector2.down, solidFilter, hits, 0.05f);
         for (int i = 0; i < count; i++)
         {
-            if (!IsDynamic(hits[i]) && hits[i].normal.y > 0.6f) return true;
+            if (!IsDynamic(hits[i]) && hits[i].normal.y > 0.6f && OneWayPlatform.CanStandOn(hits[i], body)) return true;
         }
         return false;
     }
@@ -193,17 +287,30 @@ public abstract class Enemy : MonoBehaviour
         if (IsDead || !DealsContactDamage || !HeroAlive()) return;
         if (other.attachedRigidbody == null || other.attachedRigidbody.gameObject != hero.gameObject) return;
 
-        heroHealth.TakeDamage(contactDamage, transform.position);
+        heroHealth.TakeDamage(contactDamage, transform.position, ContactPoint(other));
+    }
+
+    // Where touching the hero landed: the middle of where this enemy's hit area and the hero overlap.
+    private Vector2 ContactPoint(Collider2D heroPart)
+    {
+        foreach (Collider2D mine in colliders)
+        {
+            if (mine != null && mine.isTrigger && mine.bounds.Intersects(heroPart.bounds))
+                return Health.OverlapCenter(mine.bounds, heroPart.bounds);
+        }
+        return heroPart.ClosestPoint(transform.position);
     }
 
     private void HandleDamaged(Vector2 source)
     {
         if (health.IsDead) return;
 
+        StartCoroutine(Flash());
+        if (!Staggers) return;
+
         int away = source.x > transform.position.x ? -1 : 1;
         facing = -away;
         rb.linearVelocity = new Vector2(hurtKnockback.x * away, hurtKnockback.y);
-        StartCoroutine(Flash());
         OnHurt();
     }
 
@@ -217,15 +324,72 @@ public abstract class Enemy : MonoBehaviour
     private void HandleDied()
     {
         IsDead = true;
+        if (StaysDefeated) WorldState.Set(DefeatKey);
 
         if (hero != null) hero.Stats.AddExperience(experienceReward);
 
+        LootTable loot = lootTable != null ? lootTable : LootTable.Default;
+        if (loot != null && dropChance > 0f && Random.value * 100f <= dropChance)
+            loot.Roll(body != null ? (Vector2)body.bounds.center : (Vector2)transform.position);
+
+        PlaySound(deathSounds);
+
+        if (CorpseTime <= 0f)
+        {
+            Vanish();
+            return;
+        }
+
+        rb.linearVelocity = new Vector2(0f, Mathf.Min(rb.linearVelocity.y, 0f));
+        OnDied();
+        StartCoroutine(VanishAfterCorpseTime());
+    }
+
+    private IEnumerator VanishAfterCorpseTime()
+    {
+        yield return new WaitForSeconds(CorpseTime);
+        Vanish();
+    }
+
+    private void Vanish()
+    {
         if (deathEffect != null)
         {
-            GameObject effect = Instantiate(deathEffect, sprite.bounds.center, Quaternion.identity);
+            GameObject effect = Instantiate(deathEffect, DeathEffectPosition(), Quaternion.identity);
             Destroy(effect, deathEffectLifetime);
         }
 
         Destroy(gameObject);
+    }
+
+    // Centred on what the last frame actually draws rather than its whole sprite cell, which for big sheets
+    // is mostly empty space above a body lying on the ground. It's also kept low enough that the effect
+    // rests on the ground under the body instead of floating above it.
+    private Vector3 DeathEffectPosition()
+    {
+        Bounds drawn = DrawnBounds();
+        Vector3 position = drawn.center;
+
+        var effectSprite = deathEffect.GetComponentInChildren<SpriteRenderer>();
+        if (effectSprite != null && effectSprite.sprite != null)
+        {
+            float halfHeight = effectSprite.sprite.bounds.extents.y * Mathf.Abs(deathEffect.transform.localScale.y);
+            position.y = Mathf.Min(position.y, drawn.min.y + halfHeight);
+        }
+        return position;
+    }
+
+    private Bounds DrawnBounds()
+    {
+        Sprite shown = sprite.sprite;
+        Vector2[] vertices = shown != null ? shown.vertices : null;
+        if (vertices == null || vertices.Length == 0) return sprite.bounds;
+
+        var bounds = new Bounds(ToWorld(vertices[0]), Vector3.zero);
+        for (int i = 1; i < vertices.Length; i++) bounds.Encapsulate(ToWorld(vertices[i]));
+        return bounds;
+
+        Vector3 ToWorld(Vector2 vertex) =>
+            sprite.transform.TransformPoint(new Vector3(sprite.flipX ? -vertex.x : vertex.x, sprite.flipY ? -vertex.y : vertex.y));
     }
 }

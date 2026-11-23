@@ -18,6 +18,8 @@ GameObject:
   - component: {fileID: 81609932477286380}
   - component: {fileID: 9100832365024371699}
   - component: {fileID: 6590509038197260584}
+  - component: {fileID: 2417458537345152413}
+  - component: {fileID: 499052727066348502}
   m_Layer: 0
   m_Name: Hero
   m_TagString: Untagged
@@ -221,15 +223,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9bf96d2fb3fa0c14a8131ad7a1d4a75a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HeroController
+  characterId: hero
   maxSpeed: 9
   groundAcceleration: 70
   groundDeceleration: 90
   airAcceleration: 55
   airDeceleration: 45
-  jumpHeight: 3.5
+  jumpHeight: 4.5
   jumpCutMultiplier: 0.5
   gravityScale: 3
-  fallGravityMultiplier: 1.6
+  fallGravityMultiplier: 1.2
   maxFallSpeed: 20
   coyoteTime: 0.1
   jumpBufferTime: 0.12
@@ -248,8 +251,57 @@ MonoBehaviour:
   hittableLayers:
     serializedVersion: 2
     m_Bits: 4294967295
+  attackChainTime: 0.25
+  comboFollowUps: []
+  firstHitSound: {fileID: 0}
+  airAttack:
+    duration: 0.43
+    hitStart: 0.2
+    hitEnd: 0.43
+    hitboxOffset: {x: 1, y: 0.5}
+    hitboxSize: {x: 2.4, y: 1.8}
+    damageMultiplier: 1
+  airAttackUsesArc: 1
+  airAttackArc:
+    center: {x: 0.3, y: 1.4}
+    radius: 2.8
+    innerRadius: 0.3
+    startAngle: 100
+    endAngle: -80
+    sweep: 1
+  crouchAttack:
+    duration: 0.33
+    hitStart: 0.08
+    hitEnd: 0.33
+    hitboxOffset: {x: 2, y: 0.8}
+    hitboxSize: {x: 3, y: 0.8}
+    damageMultiplier: 1
+  crouchAttackBlocks: 0
+  chargeTime: 0.8
+  chargeColor: {r: 0.75, g: 0.6, b: 1, a: 1}
+  chargeDashSpeed: 14
+  chargeAttack:
+    duration: 0.35
+    hitStart: 0
+    hitEnd: 0.35
+    hitboxOffset: {x: 1.6, y: 1.3}
+    hitboxSize: {x: 2.6, y: 1.2}
+    damageMultiplier: 2
+  specialAbility: 1
+  specialManaCost: 10
+  specialAttack:
+    duration: 1.25
+    hitStart: 0.75
+    hitEnd: 1.17
+    hitboxOffset: {x: 0.8, y: 2}
+    hitboxSize: {x: 7.5, y: 4.5}
+    damageMultiplier: 3
+  drinkDuration: 0.9
   upAttackUsesSpecial: 1
-  knockback: {x: 4, y: 6}
+  knockback: {x: 4.5, y: 5}
+  knockbackScale: {x: 0.6, y: 1.6}
+  heavyHitShare: 0.4
+  deathKnockback: {x: 10, y: 11}
   minHurtTime: 0.2
   flickerInterval: 0.08
   interactRadius: 1
@@ -259,10 +311,14 @@ MonoBehaviour:
   footstepSounds: []
   attackSounds:
   - {fileID: 8300000, guid: 537d50a8959ffc1498a00f53540a47c0, type: 3}
+  chargeAttackSounds: []
+  specialAttackSounds: []
   specialItemSounds: []
+  drinkSounds: []
   hurtSounds:
   - {fileID: 8300000, guid: a3dd62a86c78595438afc0eabdf2ca1f, type: 3}
-  deathSounds: []
+  deathSounds:
+  - {fileID: 8300000, guid: ebad3752b7435e742a8ab5bb2d9196ea, type: 3}
   footstepInterval: 0.3
   pitchVariation: 0.08
 --- !u!114 &81609932477286380
@@ -291,6 +347,7 @@ MonoBehaviour:
   defensePerLevel: 1
   startingHearts: 5
   maxHearts: 99
+  startingAbilities: 
 --- !u!114 &9100832365024371699
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -312,6 +369,10 @@ MonoBehaviour:
   triggerOnTurn: 1
   triggerOnJump: 0
   triggerOnFall: 1
+  triggerOnTopSpeed: 0
+  topSpeedFraction: 0.95
+  topSpeedStates:
+  - Surf
   activeTime: 0.35
   fadeTime: 0.2
   moveThreshold: 0.5
@@ -353,7 +414,7 @@ MonoBehaviour:
   pauseGame: 1
   pauseDuration: 1.5
   levelUpSounds:
-  - {fileID: 8300000, guid: c34db9140476bd64180dc575c92c4a35, type: 3}
+  - {fileID: 8300000, guid: d99537798a2545e4cab9a7ef5df46761, type: 3}
   volume: 1
   glowHero: 1
   glowColor: {r: 0.85, g: 0.65, b: 1, a: 1}
@@ -366,3 +427,49 @@ MonoBehaviour:
   glowFadeOut: 0.5
   glowPulseSpeed: 4
   glowMaterial: {fileID: 0}
+--- !u!114 &2417458537345152413
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5045684625145030079}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a83183019d0a48439b1332a536cc576, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ItemPickupPopup
+  corner: 0
+  margin: {x: 6, y: 6}
+  spacing: 2
+  maxShown: 4
+  sortingOrder: 11
+  showTime: 2
+  fadeInTime: 0.08
+  fadeOutTime: 0.35
+  slideSpeed: 14
+--- !u!114 &499052727066348502
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5045684625145030079}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cef9e7cdde714427b8d6522b76fbaa7c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameOver
+  slowMotionSpeed: 0.35
+  slowMotionHold: 0.6
+  slowMotionRecover: 0.8
+  flashColor: {r: 0.7, g: 0, b: 0, a: 0.28}
+  flashIn: 0.08
+  flashOut: 0.6
+  music: {fileID: 8300000, guid: 43cb541e3cba53143a7513856aaa8b98, type: 3}
+  musicVolume: 0.8
+  pauseAfterDeath: 1
+  musicFadeOut: 1
+  silentWait: 1.3
+  restartScene: Hub
+  saveSlot: 0

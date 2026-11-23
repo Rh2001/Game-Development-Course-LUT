@@ -1,0 +1,357 @@
+fileFormatVersion: 2
+guid: d751613b22f8cab48977a51bf1b02ea7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -329489186498959726
+    second: SimpleEnemies Bat_Attack Spritesheet_0
+  - first:
+      213: 7601435090610320724
+    second: SimpleEnemies Bat_Attack Spritesheet_1
+  - first:
+      213: -2900808215008116095
+    second: SimpleEnemies Bat_Attack Spritesheet_2
+  - first:
+      213: 5777578101352304065
+    second: SimpleEnemies Bat_Attack Spritesheet_3
+  - first:
+      213: -3831620573826613309
+    second: SimpleEnemies Bat_Attack Spritesheet_4
+  - first:
+      213: 8248522269052029244
+    second: SimpleEnemies Bat_Attack Spritesheet_5
+  - first:
+      213: 5291716415240347694
+    second: SimpleEnemies Bat_Attack Spritesheet_6
+  - first:
+      213: 302446568570318119
+    second: SimpleEnemies Bat_Attack Spritesheet_7
+  - first:
+      213: 5514741607485079338
+    second: SimpleEnemies Bat_Attack Spritesheet_8
+  - first:
+      213: -115239646960020852
+    second: SimpleEnemies Bat_Attack Spritesheet_9
+  - first:
+      213: 5197051496306041304
+    second: SimpleEnemies Bat_Attack Spritesheet_10
+  - first:
+      213: 2173823852842216837
+    second: SimpleEnemies Bat_Attack Spritesheet_11
+  - first:
+      213: -7133776913840947552
+    second: SimpleEnemies Bat_Attack Spritesheet_12
+  - first:
+      213: -4449605955592260232
+    second: SimpleEnemies Bat_Attack Spritesheet_13
+  - first:
+      213: 6381096260126522010
+    second: SimpleEnemies Bat_Attack Spritesheet_14
+  - first:
+      213: -7540357221671238232
+    second: SimpleEnemies Bat_Attack Spritesheet_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SimpleEnemies Bat_Attack Spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10
+        width: 32
+        height: 22
+      alignment: 9
+      pivot: {x: 0.47, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 296a561a45b6d6bf0800000000000000
+      internalID: -329489186498959726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SimpleEnemies Bat_Attack Spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 10
+        width: 32
+        height: 22
+      alignment: 9
+      pivot: {x: 0.47, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4557407d0f8bd7960800000000000000
+      internalID: 7601435090610320724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SimpleEnemies Bat_Attack Spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 10
+        width: 32
+        height: 22
+      alignment: 9
+      pivot: {x: 0.47, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18208ee2c424eb7d0800000000000000
+      internalID: -2900808215008116095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SimpleEnemies Bat_Attack Spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 10
+        width: 32
+        height: 22
+      alignment: 9
+      pivot: {x: 0.47, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd0e291ca41e2050800000000000000
+      internalID: 5777578101352304065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SimpleEnemies Bat_Attack Spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 10
+        width: 32
+        height: 22
+      alignment: 9
+      pivot: {x: 0.47, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ff63e064c488c40800000000000000
+      internalID: 5514741607485079338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SimpleEnemies Bat_Attack Spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 10
+        width: 32
+        height: 22
+      alignment: 9
+      pivot: {x: 0.47, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8218e2d626966ef0800000000000000
+      internalID: -115239646960020852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SimpleEnemies Bat_Attack Spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 10
+        width: 32
+        height: 22
+      alignment: 9
+      pivot: {x: 0.47, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1ebbcfcc2af1840800000000000000
+      internalID: 5197051496306041304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SimpleEnemies Bat_Attack Spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 10
+        width: 32
+        height: 22
+      alignment: 9
+      pivot: {x: 0.47, y: 0.4}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d6ee8d649fa2e10800000000000000
+      internalID: 2173823852842216837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2c979762d568dd94fb521cf1d5d97738
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SimpleEnemies Bat_Attack Spritesheet_0: -329489186498959726
+      SimpleEnemies Bat_Attack Spritesheet_1: 7601435090610320724
+      SimpleEnemies Bat_Attack Spritesheet_10: 5197051496306041304
+      SimpleEnemies Bat_Attack Spritesheet_11: 2173823852842216837
+      SimpleEnemies Bat_Attack Spritesheet_12: -7133776913840947552
+      SimpleEnemies Bat_Attack Spritesheet_13: -4449605955592260232
+      SimpleEnemies Bat_Attack Spritesheet_14: 6381096260126522010
+      SimpleEnemies Bat_Attack Spritesheet_15: -7540357221671238232
+      SimpleEnemies Bat_Attack Spritesheet_2: -2900808215008116095
+      SimpleEnemies Bat_Attack Spritesheet_3: 5777578101352304065
+      SimpleEnemies Bat_Attack Spritesheet_4: -3831620573826613309
+      SimpleEnemies Bat_Attack Spritesheet_5: 8248522269052029244
+      SimpleEnemies Bat_Attack Spritesheet_6: 5291716415240347694
+      SimpleEnemies Bat_Attack Spritesheet_7: 302446568570318119
+      SimpleEnemies Bat_Attack Spritesheet_8: 5514741607485079338
+      SimpleEnemies Bat_Attack Spritesheet_9: -115239646960020852
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

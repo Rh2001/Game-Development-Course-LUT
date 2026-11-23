@@ -3,10 +3,30 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+// Writes out paragraphs of story text one letter at a time. Used for the intro, and as an interlude when a scene
+// transition sends the hero through this scene on the way to a new area: then the transition picks which
+// chapter is shown, and the hero carries on to the transition's target scene afterwards.
 public class IntroSequence : MonoBehaviour
 {
+    [System.Serializable]
+    private class Chapter
+    {
+        [Tooltip("Name a scene transition uses to pick this text, in its Interlude Chapter field, e.g. Level 01 Tower.")]
+        public string id = "";
+
+        [Tooltip("The paragraphs shown for this chapter, one at a time.")]
+        [TextArea(3, 10)] public string[] paragraphs = new string[0];
+    }
+
     [SerializeField] private TMP_Text text;
+
+    [Tooltip("Shown when the scene is played on its own, and for interludes whose chapter isn't in Chapters.")]
     [SerializeField, TextArea(3, 10)] private string[] paragraphs;
+
+    [Tooltip("Text for each place the hero can arrive from as an interlude. The scene transition names the chapter to show.")]
+    [SerializeField] private Chapter[] chapters = new Chapter[0];
+
+    [Tooltip("Scene loaded afterwards when this isn't playing as an interlude. As an interlude, the hero goes on to the transition's target scene instead.")]
     [SerializeField] private string nextScene = "Hub";
 
     [Header("Timing")]
@@ -22,6 +42,7 @@ public class IntroSequence : MonoBehaviour
     private const string PauseCharacters = ".,!?;:";
 
     private CanvasGroup textGroup;
+    private string[] shown;
     private float[] revealTimes;
     private byte[] baseAlpha;
     private bool leaving;
@@ -37,7 +58,22 @@ public class IntroSequence : MonoBehaviour
 
     private void Start()
     {
+        shown = ChooseParagraphs();
         StartCoroutine(Play());
+    }
+
+    private string[] ChooseParagraphs()
+    {
+        string wanted = SceneTravel.InInterlude ? SceneTravel.InterludeChapter : null;
+        if (!string.IsNullOrEmpty(wanted))
+        {
+            foreach (Chapter chapter in chapters)
+            {
+                if (chapter != null && chapter.id == wanted) return chapter.paragraphs;
+            }
+            Debug.LogWarning($"{name}: no chapter called '{wanted}', so the default paragraphs are shown.", this);
+        }
+        return paragraphs ?? new string[0];
     }
 
     private void Update()
@@ -53,11 +89,11 @@ public class IntroSequence : MonoBehaviour
     {
         yield return new WaitForSecondsRealtime(startDelay);
 
-        for (int i = 0; i < paragraphs.Length; i++)
+        for (int i = 0; i < shown.Length; i++)
         {
             if (i > 0) yield return FadeText(0f);
 
-            yield return TypeParagraph(paragraphs[i]);
+            yield return TypeParagraph(shown[i]);
 
             SetPromptVisible(true);
             yield return null;
@@ -148,7 +184,8 @@ public class IntroSequence : MonoBehaviour
         leaving = true;
         SetPromptVisible(false);
         yield return FadeText(0f);
-        ScreenFader.LoadScene(nextScene);
+        if (SceneTravel.InInterlude) SceneTravel.ContinueJourney();
+        else ScreenFader.LoadScene(nextScene);
     }
 
     private void SetPromptVisible(bool visible)

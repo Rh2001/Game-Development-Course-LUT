@@ -1,0 +1,747 @@
+fileFormatVersion: 2
+guid: 3ad42c09354a43b4abbabd86524a8adb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4907332249421691957
+    second: FlyingObelisk_no_lightnings_no_letter_0
+  - first:
+      213: 2711595844817695102
+    second: FlyingObelisk_no_lightnings_no_letter_1
+  - first:
+      213: -6301536804030023951
+    second: FlyingObelisk_no_lightnings_no_letter_2
+  - first:
+      213: -7038597293627556754
+    second: FlyingObelisk_no_lightnings_no_letter_3
+  - first:
+      213: -2636754903660593822
+    second: FlyingObelisk_no_lightnings_no_letter_4
+  - first:
+      213: -6628247455287111077
+    second: FlyingObelisk_no_lightnings_no_letter_5
+  - first:
+      213: 1018367456394941948
+    second: FlyingObelisk_no_lightnings_no_letter_6
+  - first:
+      213: 8279941866946492332
+    second: FlyingObelisk_no_lightnings_no_letter_7
+  - first:
+      213: -2348071828552085776
+    second: FlyingObelisk_no_lightnings_no_letter_8
+  - first:
+      213: -2691958001320938985
+    second: FlyingObelisk_no_lightnings_no_letter_9
+  - first:
+      213: 2315301673043366331
+    second: FlyingObelisk_no_lightnings_no_letter_10
+  - first:
+      213: -5164427967933692264
+    second: FlyingObelisk_no_lightnings_no_letter_11
+  - first:
+      213: -8969369803326488034
+    second: FlyingObelisk_no_lightnings_no_letter_12
+  - first:
+      213: 2119509879661765413
+    second: FlyingObelisk_no_lightnings_no_letter_13
+  - first:
+      213: 8324457905924598716
+    second: FlyingObelisk_no_lightnings_no_letter_14
+  - first:
+      213: -3814861071557036669
+    second: FlyingObelisk_no_lightnings_no_letter_15
+  - first:
+      213: 3135524179663791437
+    second: FlyingObelisk_no_lightnings_no_letter_16
+  - first:
+      213: 4138184556705564633
+    second: FlyingObelisk_no_lightnings_no_letter_17
+  - first:
+      213: -4214050868143917252
+    second: FlyingObelisk_no_lightnings_no_letter_18
+  - first:
+      213: 336840022424004756
+    second: FlyingObelisk_no_lightnings_no_letter_19
+  - first:
+      213: 1681218063947050033
+    second: FlyingObelisk_no_lightnings_no_letter_20
+  - first:
+      213: -1916853288589966212
+    second: FlyingObelisk_no_lightnings_no_letter_21
+  - first:
+      213: -1441487319060082592
+    second: FlyingObelisk_no_lightnings_no_letter_22
+  - first:
+      213: -6504468978957874481
+    second: FlyingObelisk_no_lightnings_no_letter_23
+  - first:
+      213: 1908771681114380489
+    second: FlyingObelisk_no_lightnings_no_letter_24
+  - first:
+      213: 6900213379687647910
+    second: FlyingObelisk_no_lightnings_no_letter_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Obelisk_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 24
+        width: 100
+        height: 376
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8303ec54460683c41815d1dbfad61612
+      internalID: -739919482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk Shadow_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 14
+        width: 100
+        height: 10
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61fbe4d419c932b4baddd017510bc560
+      internalID: -168061859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk_1
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 24
+        width: 100
+        height: 376
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f3af3e8431de454f87e02ff86ad268b
+      internalID: 498445373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk Shadow_1
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 14
+        width: 100
+        height: 10
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82918b4b4de271b4faeb669439b01df5
+      internalID: -1818435404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk_2
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 24
+        width: 100
+        height: 376
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55aaebfdf7b17c24684743d1fee7b6df
+      internalID: 1290004991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk Shadow_2
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 14
+        width: 100
+        height: 10
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd45ebaff5a8f4e4c9b58c3a1e530745
+      internalID: 2065051950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk_3
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 24
+        width: 100
+        height: 376
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5168a031d1d4bd4994441080c77826d
+      internalID: 535716707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk Shadow_3
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 14
+        width: 100
+        height: 10
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd7b4d7b567aaec4f9942b933c7a9bbc
+      internalID: 1499186798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk_4
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 24
+        width: 100
+        height: 376
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c4b976427ed1a945a91b376d73f6c0d
+      internalID: 414714398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk Shadow_4
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 14
+        width: 100
+        height: 10
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 417f1813879674048aae741b76b493a3
+      internalID: 1007780339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk_5
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 24
+        width: 100
+        height: 376
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfe1c9cea2fb6d0479519f5a17b11f05
+      internalID: -51415788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk Shadow_5
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 14
+        width: 100
+        height: 10
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da52ae005c9ef4541b7ad3449c58026b
+      internalID: -1610110080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk_6
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 24
+        width: 100
+        height: 376
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12778846dc3219f44963a03f11d0fb7b
+      internalID: -1239287435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk Shadow_6
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 14
+        width: 100
+        height: 10
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4649687055f2af3448f248c5f2628afa
+      internalID: -2049862118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk_7
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 24
+        width: 100
+        height: 376
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 985da5b80e016c640be307e85f8ef3eb
+      internalID: 1370099544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk Shadow_7
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 14
+        width: 100
+        height: 10
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f3b5e8156727f74bb1e10811221b43c
+      internalID: -621127115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk_8
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 24
+        width: 100
+        height: 376
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9443f674a4adcf941b6081dae453208e
+      internalID: -1607825900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk Shadow_8
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 14
+        width: 100
+        height: 10
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 052258ce32f037f4ab618b4689467d69
+      internalID: 1434329809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk_9
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 24
+        width: 100
+        height: 376
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c72144f6ac286e4bb882c96e170ec5d
+      internalID: 153180836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk Shadow_9
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 14
+        width: 100
+        height: 10
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c339abcd39695e459f2ba650170e98c
+      internalID: -1906130612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk_10
+      rect:
+        serializedVersion: 2
+        x: 2050
+        y: 24
+        width: 100
+        height: 376
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03c3c6a786f8d894e829bf1a034e8b63
+      internalID: 1086461454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk Shadow_10
+      rect:
+        serializedVersion: 2
+        x: 2050
+        y: 14
+        width: 100
+        height: 10
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea7e2ebf847680b4fb138916ee95f211
+      internalID: -1198052853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk_11
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 24
+        width: 100
+        height: 376
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b90555f12535c8418b3dc5aee45d241
+      internalID: -333588441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Obelisk Shadow_11
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 14
+        width: 100
+        height: 10
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33159773bf868b54bb454761d1931b23
+      internalID: -1362565626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a3a56f4d421689749a20f36efefc44eb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Obelisk Shadow_0: -168061859
+      Obelisk Shadow_1: -1818435404
+      Obelisk Shadow_10: -1198052853
+      Obelisk Shadow_11: -1362565626
+      Obelisk Shadow_2: 2065051950
+      Obelisk Shadow_3: 1499186798
+      Obelisk Shadow_4: 1007780339
+      Obelisk Shadow_5: -1610110080
+      Obelisk Shadow_6: -2049862118
+      Obelisk Shadow_7: -621127115
+      Obelisk Shadow_8: 1434329809
+      Obelisk Shadow_9: -1906130612
+      Obelisk_0: -739919482
+      Obelisk_1: 498445373
+      Obelisk_10: 1086461454
+      Obelisk_11: -333588441
+      Obelisk_2: 1290004991
+      Obelisk_3: 535716707
+      Obelisk_4: 414714398
+      Obelisk_5: -51415788
+      Obelisk_6: -1239287435
+      Obelisk_7: 1370099544
+      Obelisk_8: -1607825900
+      Obelisk_9: 153180836
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

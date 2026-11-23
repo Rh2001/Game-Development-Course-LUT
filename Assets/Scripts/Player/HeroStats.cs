@@ -7,6 +7,7 @@ public enum HeroAbility
 {
     ChargeAttack,
     SpecialAttack,
+    WaterSpecial,
 }
 
 [RequireComponent(typeof(Health))]

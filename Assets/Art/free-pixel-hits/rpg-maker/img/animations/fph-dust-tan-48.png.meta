@@ -1,0 +1,1183 @@
+fileFormatVersion: 2
+guid: 3343c9060e0b2e94caa49ce31a465cd0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3671762171484396844
+    second: fph-dust-tan-48_0
+  - first:
+      213: 6919678879940773605
+    second: fph-dust-tan-48_1
+  - first:
+      213: 2591730047669081542
+    second: fph-dust-tan-48_2
+  - first:
+      213: 1909277648242582656
+    second: fph-dust-tan-48_3
+  - first:
+      213: 5618386952621344653
+    second: fph-dust-tan-48_4
+  - first:
+      213: -8162466110793471273
+    second: fph-dust-tan-48_5
+  - first:
+      213: 3018693336964973618
+    second: fph-dust-tan-48_6
+  - first:
+      213: 774160754725396821
+    second: fph-dust-tan-48_7
+  - first:
+      213: 1474721208622323310
+    second: fph-dust-tan-48_8
+  - first:
+      213: -1004522053610794258
+    second: fph-dust-tan-48_9
+  - first:
+      213: 564536917971961684
+    second: fph-dust-tan-48_10
+  - first:
+      213: 1998786458846971911
+    second: fph-dust-tan-48_11
+  - first:
+      213: 5156221277204865772
+    second: fph-dust-tan-48_12
+  - first:
+      213: -1451890732143878870
+    second: fph-dust-tan-48_13
+  - first:
+      213: 2652111495410436510
+    second: fph-dust-tan-48_14
+  - first:
+      213: 9112087356052121063
+    second: fph-dust-tan-48_15
+  - first:
+      213: -6002428339917377515
+    second: fph-dust-tan-48_16
+  - first:
+      213: -6320135153743582868
+    second: fph-dust-tan-48_17
+  - first:
+      213: -758150076196192132
+    second: fph-dust-tan-48_18
+  - first:
+      213: 7533811233085129062
+    second: fph-dust-tan-48_19
+  - first:
+      213: -2318011017847344458
+    second: fph-dust-tan-48_20
+  - first:
+      213: 5039809051034271450
+    second: fph-dust-tan-48_21
+  - first:
+      213: -1675671536754986624
+    second: fph-dust-tan-48_22
+  - first:
+      213: -3358595428876449643
+    second: fph-dust-tan-48_23
+  - first:
+      213: 499468813783673120
+    second: fph-dust-tan-48_24
+  - first:
+      213: -7863970967450795137
+    second: fph-dust-tan-48_25
+  - first:
+      213: 3097410505876303622
+    second: fph-dust-tan-48_26
+  - first:
+      213: 5132349233886175635
+    second: fph-dust-tan-48_27
+  - first:
+      213: -8918775444172658933
+    second: fph-dust-tan-48_28
+  - first:
+      213: -3971925811683842036
+    second: fph-dust-tan-48_29
+  - first:
+      213: 8009601722792410596
+    second: fph-dust-tan-48_30
+  - first:
+      213: 6718783664302567959
+    second: fph-dust-tan-48_31
+  - first:
+      213: -426108714480845661
+    second: fph-dust-tan-48_32
+  - first:
+      213: -870216001399094670
+    second: fph-dust-tan-48_33
+  - first:
+      213: 9116739453796981797
+    second: fph-dust-tan-48_34
+  - first:
+      213: 563977763351339689
+    second: fph-dust-tan-48_35
+  - first:
+      213: -2221499808959398586
+    second: fph-dust-tan-48_36
+  - first:
+      213: 4551064533017901425
+    second: fph-dust-tan-48_37
+  - first:
+      213: 7771976620970200758
+    second: fph-dust-tan-48_38
+  - first:
+      213: 7124696104681625007
+    second: fph-dust-tan-48_39
+  - first:
+      213: 9007196341563377582
+    second: fph-dust-tan-48_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fph-dust-tan-48_0
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 407
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d5b0bbd38b4f230800000000000000
+      internalID: 3671762171484396844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_1
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 407
+        width: 110
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e684ae7743a70060800000000000000
+      internalID: 6919678879940773605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_2
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 407
+        width: 128
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5950d2fbca7f320800000000000000
+      internalID: 2591730047669081542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_3
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 407
+        width: 95
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084a711c7ed1f7a10800000000000000
+      internalID: 1909277648242582656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_4
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 410
+        width: 113
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d874fa97a2588fd40800000000000000
+      internalID: 5618386952621344653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 215
+        width: 125
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7daadfe915819be80800000000000000
+      internalID: -8162466110793471273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_6
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 218
+        width: 134
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234c2a3a89d84e920800000000000000
+      internalID: 3018693336964973618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_7
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 215
+        width: 140
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 551a470da1f5eba00800000000000000
+      internalID: 774160754725396821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_8
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 221
+        width: 77
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e661ba63023477410800000000000000
+      internalID: 1474721208622323310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_9
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 221
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee29b71b3883f02f0800000000000000
+      internalID: -1004522053610794258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_10
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 230
+        width: 44
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457005af553a5d700800000000000000
+      internalID: 564536917971961684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_11
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 260
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7084f6db1bd1dbb10800000000000000
+      internalID: 1998786458846971911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_12
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 263
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce26b1bcee39e8740800000000000000
+      internalID: 5156221277204865772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_13
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 248
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2dd1e15219d9dbe0800000000000000
+      internalID: -1451890732143878870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_14
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 257
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e994ba48a513ec420800000000000000
+      internalID: 2652111495410436510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_15
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 242
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5a0d32c23a47e70800000000000000
+      internalID: 9112087356052121063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_16
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 230
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510bc712a3713bca0800000000000000
+      internalID: -6002428339917377515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_17
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 251
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69a7ac209e5a48a0800000000000000
+      internalID: -6320135153743582868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_18
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 242
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7004e5c5828a75f0800000000000000
+      internalID: -758150076196192132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_19
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 224
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66103e096697d8860800000000000000
+      internalID: 7533811233085129062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_20
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 221
+        width: 41
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b274c7b245c4dfd0800000000000000
+      internalID: -2318011017847344458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_21
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 236
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade32be31aff0f540800000000000000
+      internalID: 5039809051034271450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_22
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 224
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0817c7b8d91deb8e0800000000000000
+      internalID: -1675671536754986624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_23
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 233
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5988195804fd361d0800000000000000
+      internalID: -3358595428876449643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_24
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 221
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02926f56d387ee600800000000000000
+      internalID: 499468813783673120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_25
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 56
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f734c19f1109dd290800000000000000
+      internalID: -7863970967450795137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_26
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 68
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60fe15eb1763cfa20800000000000000
+      internalID: 3097410505876303622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_27
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 71
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391a8059f64c93740800000000000000
+      internalID: 5132349233886175635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_28
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 68
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07ac9abcf42a3480800000000000000
+      internalID: -8918775444172658933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_29
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 35
+        width: 131
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c082168b482e0e8c0800000000000000
+      internalID: -3971925811683842036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_30
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 44
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4edf5678452d72f60800000000000000
+      internalID: 8009601722792410596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_31
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 32
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 712b371252aed3d50800000000000000
+      internalID: 6718783664302567959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_32
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 32
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3acbbadb168261af0800000000000000
+      internalID: -426108714480845661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_33
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 56
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2720fb6482f5ce3f0800000000000000
+      internalID: -870216001399094670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_34
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 50
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c9b5d0b3a258e70800000000000000
+      internalID: 9116739453796981797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_35
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 41
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2a6c5a9c6a3d700800000000000000
+      internalID: 563977763351339689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_36
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 56
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d706a91b5ab21e0800000000000000
+      internalID: -2221499808959398586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_37
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 35
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17939688411a82f30800000000000000
+      internalID: 4551064533017901425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_38
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 35
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bec19f1f8b9bdb60800000000000000
+      internalID: 7771976620970200758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_39
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 47
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa55824eb5100e260800000000000000
+      internalID: 7124696104681625007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fph-dust-tan-48_40
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 29
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea74519b95dfffc70800000000000000
+      internalID: 9007196341563377582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fph-dust-tan-48_0: 3671762171484396844
+      fph-dust-tan-48_1: 6919678879940773605
+      fph-dust-tan-48_10: 564536917971961684
+      fph-dust-tan-48_11: 1998786458846971911
+      fph-dust-tan-48_12: 5156221277204865772
+      fph-dust-tan-48_13: -1451890732143878870
+      fph-dust-tan-48_14: 2652111495410436510
+      fph-dust-tan-48_15: 9112087356052121063
+      fph-dust-tan-48_16: -6002428339917377515
+      fph-dust-tan-48_17: -6320135153743582868
+      fph-dust-tan-48_18: -758150076196192132
+      fph-dust-tan-48_19: 7533811233085129062
+      fph-dust-tan-48_2: 2591730047669081542
+      fph-dust-tan-48_20: -2318011017847344458
+      fph-dust-tan-48_21: 5039809051034271450
+      fph-dust-tan-48_22: -1675671536754986624
+      fph-dust-tan-48_23: -3358595428876449643
+      fph-dust-tan-48_24: 499468813783673120
+      fph-dust-tan-48_25: -7863970967450795137
+      fph-dust-tan-48_26: 3097410505876303622
+      fph-dust-tan-48_27: 5132349233886175635
+      fph-dust-tan-48_28: -8918775444172658933
+      fph-dust-tan-48_29: -3971925811683842036
+      fph-dust-tan-48_3: 1909277648242582656
+      fph-dust-tan-48_30: 8009601722792410596
+      fph-dust-tan-48_31: 6718783664302567959
+      fph-dust-tan-48_32: -426108714480845661
+      fph-dust-tan-48_33: -870216001399094670
+      fph-dust-tan-48_34: 9116739453796981797
+      fph-dust-tan-48_35: 563977763351339689
+      fph-dust-tan-48_36: -2221499808959398586
+      fph-dust-tan-48_37: 4551064533017901425
+      fph-dust-tan-48_38: 7771976620970200758
+      fph-dust-tan-48_39: 7124696104681625007
+      fph-dust-tan-48_4: 5618386952621344653
+      fph-dust-tan-48_40: 9007196341563377582
+      fph-dust-tan-48_5: -8162466110793471273
+      fph-dust-tan-48_6: 3018693336964973618
+      fph-dust-tan-48_7: 774160754725396821
+      fph-dust-tan-48_8: 1474721208622323310
+      fph-dust-tan-48_9: -1004522053610794258
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
