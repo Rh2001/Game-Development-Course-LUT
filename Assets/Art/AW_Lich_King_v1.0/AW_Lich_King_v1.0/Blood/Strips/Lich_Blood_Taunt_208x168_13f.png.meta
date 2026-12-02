@@ -1,0 +1,479 @@
+fileFormatVersion: 2
+guid: 0037d20a212b0b042afd6f96e660c7ae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2790598034468042018
+    second: Lich_Blood_Taunt_208x168_13f_0
+  - first:
+      213: 5115440136958805511
+    second: Lich_Blood_Taunt_208x168_13f_1
+  - first:
+      213: -8910071760901936166
+    second: Lich_Blood_Taunt_208x168_13f_2
+  - first:
+      213: 1429381538530406662
+    second: Lich_Blood_Taunt_208x168_13f_3
+  - first:
+      213: -918517032042567306
+    second: Lich_Blood_Taunt_208x168_13f_4
+  - first:
+      213: -4174291140930092832
+    second: Lich_Blood_Taunt_208x168_13f_5
+  - first:
+      213: 7324366328430592160
+    second: Lich_Blood_Taunt_208x168_13f_6
+  - first:
+      213: -686475386475137865
+    second: Lich_Blood_Taunt_208x168_13f_7
+  - first:
+      213: -6022691262854498389
+    second: Lich_Blood_Taunt_208x168_13f_8
+  - first:
+      213: -6423012128381520310
+    second: Lich_Blood_Taunt_208x168_13f_9
+  - first:
+      213: 131002700546248705
+    second: Lich_Blood_Taunt_208x168_13f_10
+  - first:
+      213: -242350459587043112
+    second: Lich_Blood_Taunt_208x168_13f_11
+  - first:
+      213: -1686172198212010485
+    second: Lich_Blood_Taunt_208x168_13f_12
+  - first:
+      213: -4636347638700071489
+    second: Lich_Blood_Taunt_208x168_13f_13
+  - first:
+      213: -4619127404396857791
+    second: Lich_Blood_Taunt_208x168_13f_14
+  - first:
+      213: -6286979420788889421
+    second: Lich_Blood_Taunt_208x168_13f_15
+  - first:
+      213: 1316888688780697725
+    second: Lich_Blood_Taunt_208x168_13f_16
+  - first:
+      213: 5501566911228521917
+    second: Lich_Blood_Taunt_208x168_13f_17
+  - first:
+      213: 1469498755114467690
+    second: Lich_Blood_Taunt_208x168_13f_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Blood_Taunt_208x168_13f_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46153846, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda01a47fddc549d0800000000000000
+      internalID: -2790598034468042018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Taunt_208x168_13f_1
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 208
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46153846, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7068439a3b1bdf640800000000000000
+      internalID: 5115440136958805511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Taunt_208x168_13f_2
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 208
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46153846, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb6338e0f0195480800000000000000
+      internalID: -8910071760901936166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Taunt_208x168_13f_3
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 208
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46153846, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6013b94afee26d310800000000000000
+      internalID: 1429381538530406662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Taunt_208x168_13f_4
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 0
+        width: 208
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46153846, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679e4f830a5c043f0800000000000000
+      internalID: -918517032042567306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Taunt_208x168_13f_5
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 0
+        width: 208
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46153846, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e04dcbd250f116c0800000000000000
+      internalID: -4174291140930092832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Taunt_208x168_13f_6
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 0
+        width: 208
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46153846, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a000fa9e5065a560800000000000000
+      internalID: 7324366328430592160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Taunt_208x168_13f_7
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 0
+        width: 208
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46153846, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b4b91ae5462976f0800000000000000
+      internalID: -686475386475137865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Taunt_208x168_13f_8
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 0
+        width: 208
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46153846, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba775bdb43a1b6ca0800000000000000
+      internalID: -6022691262854498389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Taunt_208x168_13f_9
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 0
+        width: 208
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46153846, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a463bc3ff70ecd6a0800000000000000
+      internalID: -6423012128381520310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Taunt_208x168_13f_10
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 0
+        width: 208
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46153846, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1001da6134a61d100800000000000000
+      internalID: 131002700546248705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Taunt_208x168_13f_11
+      rect:
+        serializedVersion: 2
+        x: 2288
+        y: 0
+        width: 208
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46153846, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d069218a8ff2acf0800000000000000
+      internalID: -242350459587043112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Taunt_208x168_13f_12
+      rect:
+        serializedVersion: 2
+        x: 2496
+        y: 0
+        width: 208
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46153846, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0efe67c1538998e0800000000000000
+      internalID: -1686172198212010485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b99b3ff3a18e52d478cd095e5945081e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Blood_Taunt_208x168_13f_0: -2790598034468042018
+      Lich_Blood_Taunt_208x168_13f_1: 5115440136958805511
+      Lich_Blood_Taunt_208x168_13f_10: 131002700546248705
+      Lich_Blood_Taunt_208x168_13f_11: -242350459587043112
+      Lich_Blood_Taunt_208x168_13f_12: -1686172198212010485
+      Lich_Blood_Taunt_208x168_13f_13: -4636347638700071489
+      Lich_Blood_Taunt_208x168_13f_14: -4619127404396857791
+      Lich_Blood_Taunt_208x168_13f_15: -6286979420788889421
+      Lich_Blood_Taunt_208x168_13f_16: 1316888688780697725
+      Lich_Blood_Taunt_208x168_13f_17: 5501566911228521917
+      Lich_Blood_Taunt_208x168_13f_18: 1469498755114467690
+      Lich_Blood_Taunt_208x168_13f_2: -8910071760901936166
+      Lich_Blood_Taunt_208x168_13f_3: 1429381538530406662
+      Lich_Blood_Taunt_208x168_13f_4: -918517032042567306
+      Lich_Blood_Taunt_208x168_13f_5: -4174291140930092832
+      Lich_Blood_Taunt_208x168_13f_6: 7324366328430592160
+      Lich_Blood_Taunt_208x168_13f_7: -686475386475137865
+      Lich_Blood_Taunt_208x168_13f_8: -6022691262854498389
+      Lich_Blood_Taunt_208x168_13f_9: -6423012128381520310
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

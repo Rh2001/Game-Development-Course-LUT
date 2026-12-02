@@ -11,7 +11,7 @@ public class IntroSequence : MonoBehaviour
     [System.Serializable]
     private class Chapter
     {
-        [Tooltip("Name a scene transition uses to pick this text, in its Interlude Chapter field, e.g. Level 01 Tower.")]
+        [Tooltip("Name a scene transition uses to pick this text, in its Interlude Chapter field.")]
         public string id = "";
 
         [Tooltip("The paragraphs shown for this chapter, one at a time.")]
@@ -23,11 +23,14 @@ public class IntroSequence : MonoBehaviour
     [Tooltip("Shown when the scene is played on its own, and for interludes whose chapter isn't in Chapters.")]
     [SerializeField, TextArea(3, 10)] private string[] paragraphs;
 
-    [Tooltip("Text for each place the hero can arrive from as an interlude. The scene transition names the chapter to show.")]
+    [Tooltip("Text for each place the hero can arrive from as an interlude.")]
     [SerializeField] private Chapter[] chapters = new Chapter[0];
 
-    [Tooltip("Scene loaded afterwards when this isn't playing as an interlude. As an interlude, the hero goes on to the transition's target scene instead.")]
+    [Tooltip("Scene loaded afterwards when this isn't playing as an interlude.")]
     [SerializeField] private string nextScene = "Hub";
+
+    [Tooltip("World flag set as the story hands over to Next Scene, e.g. so the town knows to play its opening.")]
+    [SerializeField] private string flagWhenDone = "hub_opening_pending";
 
     [Header("Timing")]
     [SerializeField] private float startDelay = 0.5f;
@@ -185,7 +188,11 @@ public class IntroSequence : MonoBehaviour
         SetPromptVisible(false);
         yield return FadeText(0f);
         if (SceneTravel.InInterlude) SceneTravel.ContinueJourney();
-        else ScreenFader.LoadScene(nextScene);
+        else
+        {
+            if (!string.IsNullOrEmpty(flagWhenDone)) WorldState.Set(flagWhenDone);
+            ScreenFader.LoadScene(nextScene);
+        }
     }
 
     private void SetPromptVisible(bool visible)

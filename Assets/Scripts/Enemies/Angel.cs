@@ -9,33 +9,33 @@ public class Angel : Enemy
     private enum State { Hover, Lock, Dive, Recover }
 
     [Header("Hovering")]
-    [Tooltip("How far the angel drifts from where it was placed while hovering, in units. X is side to side, Y is up and down. Shown as a cyan box when selected.")]
+    [Tooltip("How far the angel drifts from where it was placed while hovering, in units.")]
     [SerializeField] private Vector2 hoverRange = new Vector2(2.5f, 1f);
 
-    [Tooltip("How quickly it drifts around while hovering. Higher is faster.")]
+    [Tooltip("How quickly it drifts around while hovering.")]
     [SerializeField, Min(0f)] private float hoverSpeed = 0.3f;
 
     [Header("Sight")]
-    [Tooltip("How close the hero has to be for the angel to notice them, in units. Yellow circle when selected.")]
+    [Tooltip("How close the hero has to be for the angel to notice them, in units.")]
     [SerializeField, Min(0f)] private float sightRange = 9f;
 
     [Tooltip("Only notice the hero when no wall or floor is between them.")]
     [SerializeField] private bool needsLineOfSight = true;
 
     [Header("Dive")]
-    [Tooltip("Seconds the angel hangs in the air, locked on and rising slightly, before it dives. This is the player's warning.")]
+    [Tooltip("Seconds the angel hangs in the air, locked on and rising slightly, before it dives.")]
     [SerializeField, Min(0f)] private float lockTime = 0.6f;
 
     [Tooltip("How far it rises while locking on, in units.")]
     [SerializeField, Min(0f)] private float lockRise = 0.6f;
 
-    [Tooltip("Speed of the dive, in units per second. The hero runs at about 9.")]
+    [Tooltip("Speed of the dive, in units per second.")]
     [SerializeField, Min(0.1f)] private float diveSpeed = 13f;
 
-    [Tooltip("How far past the hero the dive carries on, in units. It never goes below the floor the hero was standing on.")]
+    [Tooltip("How far past the hero the dive carries on, in units.")]
     [SerializeField, Min(0f)] private float diveOvershoot = 2.5f;
 
-    [Tooltip("Height above the hero's feet the dive aims at, in units. The hero is about 2.6 units tall.")]
+    [Tooltip("Height above the hero's feet the dive aims at, in units.")]
     [SerializeField] private float aimHeight = 1.3f;
 
     [Header("Recovery")]
@@ -45,7 +45,7 @@ public class Angel : Enemy
     [Tooltip("Seconds it waits after getting back before it can lock on again.")]
     [SerializeField, Min(0f)] private float cooldown = 1f;
 
-    [Tooltip("Speed the angel is knocked back with when hit while hovering or gliding back, in units per second. Hits during a lock-on or dive don't knock it back or stop it.")]
+    [Tooltip("Speed the angel is knocked back with when hit while hovering or gliding back, in units per second.")]
     [SerializeField, Min(0f)] private float hitRecoil = 5f;
 
     private const float FloorClearance = 0.5f;

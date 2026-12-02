@@ -20,10 +20,10 @@ public class ItemPickupPopup : MonoBehaviour
     [Tooltip("Gap between stacked names, in HUD pixels.")]
     [SerializeField] private float spacing = 2f;
 
-    [Tooltip("Most names shown at once. Another pickup pushes the oldest one out.")]
+    [Tooltip("Most names shown at once.")]
     [SerializeField, Min(1)] private int maxShown = 4;
 
-    [Tooltip("Draw order against other screen UI. The HUD uses 10.")]
+    [Tooltip("Draw order against other screen UI.")]
     [SerializeField] private int sortingOrder = 11;
 
     [Header("Timing")]
@@ -36,7 +36,7 @@ public class ItemPickupPopup : MonoBehaviour
     [Tooltip("Seconds a name takes to fade out.")]
     [SerializeField] private float fadeOutTime = 0.35f;
 
-    [Tooltip("How quickly older names slide out of the way when a new one arrives. Higher is snappier.")]
+    [Tooltip("How quickly older names slide out of the way when a new one arrives.")]
     [SerializeField] private float slideSpeed = 14f;
 
     private class Entry
@@ -74,7 +74,7 @@ public class ItemPickupPopup : MonoBehaviour
 
     private void OnCollected(HeroController collector, ItemDefinition item, int amount)
     {
-        if (collector != hero || item == null) return;
+        if (collector != hero || item == null || ItemPickup.Celebrating) return;
         Show(amount > 1 ? $"{item.DisplayName} x{amount}" : item.DisplayName);
     }
 

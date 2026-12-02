@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: 6d6c0912b321e0f4ab4bdd1c155ee7f4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7157232717535024754
+    second: Lich_Ember_Idle_192x168_15f_0
+  - first:
+      213: -6115760676437132284
+    second: Lich_Ember_Idle_192x168_15f_1
+  - first:
+      213: 8099857198206052838
+    second: Lich_Ember_Idle_192x168_15f_2
+  - first:
+      213: -3689637266844160777
+    second: Lich_Ember_Idle_192x168_15f_3
+  - first:
+      213: -5532291556389729279
+    second: Lich_Ember_Idle_192x168_15f_4
+  - first:
+      213: 5387139892089755496
+    second: Lich_Ember_Idle_192x168_15f_5
+  - first:
+      213: 5573401243326139983
+    second: Lich_Ember_Idle_192x168_15f_6
+  - first:
+      213: 3277516721556846909
+    second: Lich_Ember_Idle_192x168_15f_7
+  - first:
+      213: 6257280292300194084
+    second: Lich_Ember_Idle_192x168_15f_8
+  - first:
+      213: 3564549826994340944
+    second: Lich_Ember_Idle_192x168_15f_9
+  - first:
+      213: -461941569790191802
+    second: Lich_Ember_Idle_192x168_15f_10
+  - first:
+      213: -3371795205478931480
+    second: Lich_Ember_Idle_192x168_15f_11
+  - first:
+      213: 7574136194280894262
+    second: Lich_Ember_Idle_192x168_15f_12
+  - first:
+      213: 2053839823340022647
+    second: Lich_Ember_Idle_192x168_15f_13
+  - first:
+      213: 6343303544685630855
+    second: Lich_Ember_Idle_192x168_15f_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Ember_Idle_192x168_15f_0
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 8
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2769a776c39935360800000000000000
+      internalID: 7157232717535024754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Idle_192x168_15f_1
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 8
+        width: 109
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c79a54114702ba0800000000000000
+      internalID: -6115760676437132284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Idle_192x168_15f_2
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 7
+        width: 111
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e96676f439786070800000000000000
+      internalID: 8099857198206052838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Idle_192x168_15f_3
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 7
+        width: 112
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fce5bf4476cbccc0800000000000000
+      internalID: -3689637266844160777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Idle_192x168_15f_4
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 7
+        width: 114
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c4f7b042a5933b0800000000000000
+      internalID: -5532291556389729279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Idle_192x168_15f_5
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 7
+        width: 115
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86798578037f2ca40800000000000000
+      internalID: 5387139892089755496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Idle_192x168_15f_6
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 7
+        width: 117
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ecc23d6e2b85d40800000000000000
+      internalID: 5573401243326139983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Idle_192x168_15f_7
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 7
+        width: 120
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d397ccdd7141c7d20800000000000000
+      internalID: 3277516721556846909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Idle_192x168_15f_8
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 7
+        width: 120
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4210b9af54356d650800000000000000
+      internalID: 6257280292300194084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Idle_192x168_15f_9
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 7
+        width: 119
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0548d2e8e23d77130800000000000000
+      internalID: 3564549826994340944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Idle_192x168_15f_10
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 8
+        width: 118
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6475ba9f69ad699f0800000000000000
+      internalID: -461941569790191802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Idle_192x168_15f_11
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 7
+        width: 117
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3201a002af431d0800000000000000
+      internalID: -3371795205478931480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Idle_192x168_15f_12
+      rect:
+        serializedVersion: 2
+        x: 2344
+        y: 7
+        width: 116
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63faa8c3dbcbc1960800000000000000
+      internalID: 7574136194280894262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Idle_192x168_15f_13
+      rect:
+        serializedVersion: 2
+        x: 2538
+        y: 7
+        width: 114
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77babb70074b08c10800000000000000
+      internalID: 2053839823340022647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Idle_192x168_15f_14
+      rect:
+        serializedVersion: 2
+        x: 2732
+        y: 8
+        width: 111
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 785967337f0f70850800000000000000
+      internalID: 6343303544685630855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Ember_Idle_192x168_15f_0: 7157232717535024754
+      Lich_Ember_Idle_192x168_15f_1: -6115760676437132284
+      Lich_Ember_Idle_192x168_15f_10: -461941569790191802
+      Lich_Ember_Idle_192x168_15f_11: -3371795205478931480
+      Lich_Ember_Idle_192x168_15f_12: 7574136194280894262
+      Lich_Ember_Idle_192x168_15f_13: 2053839823340022647
+      Lich_Ember_Idle_192x168_15f_14: 6343303544685630855
+      Lich_Ember_Idle_192x168_15f_2: 8099857198206052838
+      Lich_Ember_Idle_192x168_15f_3: -3689637266844160777
+      Lich_Ember_Idle_192x168_15f_4: -5532291556389729279
+      Lich_Ember_Idle_192x168_15f_5: 5387139892089755496
+      Lich_Ember_Idle_192x168_15f_6: 5573401243326139983
+      Lich_Ember_Idle_192x168_15f_7: 3277516721556846909
+      Lich_Ember_Idle_192x168_15f_8: 6257280292300194084
+      Lich_Ember_Idle_192x168_15f_9: 3564549826994340944
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

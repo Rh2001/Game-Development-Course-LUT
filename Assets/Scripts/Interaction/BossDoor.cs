@@ -7,7 +7,7 @@ using UnityEngine.Audio;
 [RequireComponent(typeof(SpriteRenderer))]
 public class BossDoor : MonoBehaviour
 {
-    [Tooltip("The boss that keeps this door shut. The door opens once the boss is beaten and its body has gone.")]
+    [Tooltip("The boss that keeps this door shut.")]
     [SerializeField] private GameObject boss;
 
     [Tooltip("Seconds to wait after the boss has gone before the door starts to rise.")]
@@ -23,7 +23,7 @@ public class BossDoor : MonoBehaviour
     [SerializeField, Min(1f)] private float shakeRate = 24f;
 
     [Header("Sound")]
-    [Tooltip("Mixer group the door's sounds play through, so the SFX volume setting controls them. Left empty, the SFX group is used.")]
+    [Tooltip("Mixer group the door's sounds play through.")]
     [SerializeField] private AudioMixerGroup output;
 
     [Tooltip("Looped while the door rises.")]

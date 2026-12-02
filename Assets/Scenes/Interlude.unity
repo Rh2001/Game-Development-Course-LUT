@@ -311,10 +311,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.39011702
-    y: 0
-    width: 0.43153685
-    height: 0.50246745
+    x: 0
+    y: 0.1076716
+    width: 0.55387276
+    height: 0.6460296
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -633,14 +633,28 @@ MonoBehaviour:
   chapters:
   - id: Level 01 Tower
     paragraphs:
-    - 'The demon proved no match for your mighty strength.  '
-    - "With his death, the seal to Dr\u0103gul's castle has been broken. As you take
-      steps into the castle however, you begin to think to yourself....."
-    - Whether you're making the right decision, whether you will survive your journey,
-      whether you can go back to the town with good news...
-    - "You take a deep breathe and not let these thoughts distract you. Whatever
-      awaits inside Dr\u0103gul's, has heard you enter and is prepared."
-    - You need to do this... for them....
+    - "Tarnonowice was bathed in blood, yet the forces of hell itself proved to be
+      no match for your prowess... The guardian of Dr\u0103gul's castle has felled
+      to your hands. "
+    - The seal to the castle is now broken. As you take steps into the castle however,
+      you smell the evil coming from the castle... Thoughts begin to shroud your
+      judgement....
+    - "Your mind goes to the people whom you promised to protect, to the countless
+      families slaugheter by Dr\u0103gul's hubris and arrogance... To how you could
+      have avoided this tragedy.... "
+    - "You took an oath, but you failed once before. Not this time... Whatever awaits
+      inside Dr\u0103gul's castle, has heard you... and is prepared to host you."
+    - 'What a terrible night for a banquet...... '
+  - id: Ending
+    paragraphs:
+    - "You have successfully managed to stop Dr\u0103gul..."
+    - As the castle around you begins to shake and crumble, you narrowly escape the
+      crumbling castle.
+    - You can't help but feel like a tragedy has befallen the kingdom. With its ruler
+      gone, and with so many civilian lives lost, it almost seems impossible to rebuild
+    - "But you are hopeful. You once were on Dr\u0103gul's side, now you stood against
+      him and fulfilled the duty you swore to."
+    - Protecting people....
   nextScene: Hub
   startDelay: 0.5
   charactersPerSecond: 35

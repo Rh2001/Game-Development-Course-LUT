@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e32dbf1ba92631d44a5f354492c9c14d, type: 3}
+  m_Name: Dagger
+  m_EditorClassIdentifier: Assembly-CSharp::SubWeapon
+  id: dagger
+  displayName: Dagger
+  icon: {fileID: 21300000, guid: c73e822475ce68246987e862bf165691, type: 3}
+  projectile: {fileID: 510281315728996320, guid: 81c676b06978f474591c7467ceca4de7, type: 3}
+  damage: 3.5
+  heartCost: 2
+  speed: 18
+  cooldown: 0.12
+  throwSounds:
+  - {fileID: 8300000, guid: 537d50a8959ffc1498a00f53540a47c0, type: 3}

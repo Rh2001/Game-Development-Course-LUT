@@ -1,0 +1,1209 @@
+fileFormatVersion: 2
+guid: 51f06e5f679d0cf4c899124baa5a046a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4807361628988994577
+    second: Lich_Frost_Death_256x168_23f_0
+  - first:
+      213: 7709598507444848456
+    second: Lich_Frost_Death_256x168_23f_1
+  - first:
+      213: 1501054609798045614
+    second: Lich_Frost_Death_256x168_23f_2
+  - first:
+      213: 6722684311498698647
+    second: Lich_Frost_Death_256x168_23f_3
+  - first:
+      213: -2060922398685925779
+    second: Lich_Frost_Death_256x168_23f_4
+  - first:
+      213: 8851657227019403617
+    second: Lich_Frost_Death_256x168_23f_5
+  - first:
+      213: 8966589405050475736
+    second: Lich_Frost_Death_256x168_23f_6
+  - first:
+      213: -497757255137526147
+    second: Lich_Frost_Death_256x168_23f_7
+  - first:
+      213: -2057874838750901947
+    second: Lich_Frost_Death_256x168_23f_8
+  - first:
+      213: 7877285225182137503
+    second: Lich_Frost_Death_256x168_23f_9
+  - first:
+      213: -4198024694018911755
+    second: Lich_Frost_Death_256x168_23f_10
+  - first:
+      213: -4121559938896887856
+    second: Lich_Frost_Death_256x168_23f_11
+  - first:
+      213: -2853141256141560381
+    second: Lich_Frost_Death_256x168_23f_12
+  - first:
+      213: -6483122601933283474
+    second: Lich_Frost_Death_256x168_23f_13
+  - first:
+      213: 7200406630666225004
+    second: Lich_Frost_Death_256x168_23f_14
+  - first:
+      213: -1027681690010174918
+    second: Lich_Frost_Death_256x168_23f_15
+  - first:
+      213: -5624800463213475274
+    second: Lich_Frost_Death_256x168_23f_16
+  - first:
+      213: -1132961957769656139
+    second: Lich_Frost_Death_256x168_23f_17
+  - first:
+      213: -2532837401947008464
+    second: Lich_Frost_Death_256x168_23f_18
+  - first:
+      213: 8303571480838005508
+    second: Lich_Frost_Death_256x168_23f_19
+  - first:
+      213: 1481506705334080465
+    second: Lich_Frost_Death_256x168_23f_20
+  - first:
+      213: -885313321167504024
+    second: Lich_Frost_Death_256x168_23f_21
+  - first:
+      213: -5463348903931055645
+    second: Lich_Frost_Death_256x168_23f_22
+  - first:
+      213: -5470770332632681594
+    second: Lich_Frost_Death_256x168_23f_23
+  - first:
+      213: -7774223415516286275
+    second: Lich_Frost_Death_256x168_23f_24
+  - first:
+      213: 7358333442846975266
+    second: Lich_Frost_Death_256x168_23f_25
+  - first:
+      213: 4247299478054457954
+    second: Lich_Frost_Death_256x168_23f_26
+  - first:
+      213: -8229833834275856050
+    second: Lich_Frost_Death_256x168_23f_27
+  - first:
+      213: -2716681331439188445
+    second: Lich_Frost_Death_256x168_23f_28
+  - first:
+      213: -4110473686754350527
+    second: Lich_Frost_Death_256x168_23f_29
+  - first:
+      213: 2379800558669754957
+    second: Lich_Frost_Death_256x168_23f_30
+  - first:
+      213: 3974049395544913870
+    second: Lich_Frost_Death_256x168_23f_31
+  - first:
+      213: -7666244152998848519
+    second: Lich_Frost_Death_256x168_23f_32
+  - first:
+      213: -7500881562770512484
+    second: Lich_Frost_Death_256x168_23f_33
+  - first:
+      213: -3163821356279538313
+    second: Lich_Frost_Death_256x168_23f_34
+  - first:
+      213: 6555099861156545062
+    second: Lich_Frost_Death_256x168_23f_35
+  - first:
+      213: 2271403124518716391
+    second: Lich_Frost_Death_256x168_23f_36
+  - first:
+      213: -7979736923441132877
+    second: Lich_Frost_Death_256x168_23f_37
+  - first:
+      213: -467356349576414287
+    second: Lich_Frost_Death_256x168_23f_38
+  - first:
+      213: 6283562782918025489
+    second: Lich_Frost_Death_256x168_23f_39
+  - first:
+      213: -8124350965240028834
+    second: Lich_Frost_Death_256x168_23f_40
+  - first:
+      213: 1863744826543800759
+    second: Lich_Frost_Death_256x168_23f_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 8
+        width: 126
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1147bba5eed27b240800000000000000
+      internalID: 4807361628988994577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_1
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 8
+        width: 127
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847c12dcefefdfa60800000000000000
+      internalID: 7709598507444848456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_2
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 9
+        width: 128
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf9975f631d4d410800000000000000
+      internalID: 1501054609798045614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_3
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 6
+        width: 103
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79fa8f353c5cb4d50800000000000000
+      internalID: 6722684311498698647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_4
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 5
+        width: 122
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6eeda46ff12663e0800000000000000
+      internalID: -2060922398685925779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_5
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 5
+        width: 124
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161c202995767da70800000000000000
+      internalID: 8851657227019403617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_6
+      rect:
+        serializedVersion: 2
+        x: 2092
+        y: 5
+        width: 123
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d490de8e89bf6c70800000000000000
+      internalID: 8966589405050475736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_7
+      rect:
+        serializedVersion: 2
+        x: 2141
+        y: 124
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e7727e96c9719f0800000000000000
+      internalID: -497757255137526147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_8
+      rect:
+        serializedVersion: 2
+        x: 2162
+        y: 116
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549c90cbcb5f073e0800000000000000
+      internalID: -2057874838750901947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_9
+      rect:
+        serializedVersion: 2
+        x: 2407
+        y: 128
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c0a693d2db15d60800000000000000
+      internalID: 7877285225182137503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_10
+      rect:
+        serializedVersion: 2
+        x: 2417
+        y: 117
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f15faa68ce9db5c0800000000000000
+      internalID: -4198024694018911755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_11
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 5
+        width: 119
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dff19192174dc6c0800000000000000
+      internalID: -4121559938896887856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_12
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 3
+        width: 120
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5aba5e42b9768d0800000000000000
+      internalID: -2853141256141560381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_13
+      rect:
+        serializedVersion: 2
+        x: 2349
+        y: 5
+        width: 122
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fd574b7525706a0800000000000000
+      internalID: -6483122601933283474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_14
+      rect:
+        serializedVersion: 2
+        x: 2605
+        y: 7
+        width: 129
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c654a336eabfce360800000000000000
+      internalID: 7200406630666225004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_15
+      rect:
+        serializedVersion: 2
+        x: 2861
+        y: 3
+        width: 129
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a35c4a2f0fcb1f0800000000000000
+      internalID: -1027681690010174918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_16
+      rect:
+        serializedVersion: 2
+        x: 3115
+        y: 1
+        width: 131
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a45b9b7c1b0f1b0800000000000000
+      internalID: -5624800463213475274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_17
+      rect:
+        serializedVersion: 2
+        x: 4936
+        y: 64
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8cb132a19e640f0800000000000000
+      internalID: -1132961957769656139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_18
+      rect:
+        serializedVersion: 2
+        x: 5195
+        y: 71
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032102f6dcd89dcd0800000000000000
+      internalID: -2532837401947008464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_19
+      rect:
+        serializedVersion: 2
+        x: 5206
+        y: 65
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403e96284463c3370800000000000000
+      internalID: 8303571480838005508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_20
+      rect:
+        serializedVersion: 2
+        x: 5453
+        y: 78
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d31cc7cf7e5f8410800000000000000
+      internalID: 1481506705334080465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_21
+      rect:
+        serializedVersion: 2
+        x: 5464
+        y: 72
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86db3e8993cb6b3f0800000000000000
+      internalID: -885313321167504024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_22
+      rect:
+        serializedVersion: 2
+        x: 3368
+        y: 4
+        width: 127
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e17b213e194e24b0800000000000000
+      internalID: -5463348903931055645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_23
+      rect:
+        serializedVersion: 2
+        x: 3876
+        y: 3
+        width: 128
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683feab2e5be314b0800000000000000
+      internalID: -5470770332632681594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_24
+      rect:
+        serializedVersion: 2
+        x: 4171
+        y: 37
+        width: 49
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2b0a14ef86c1490800000000000000
+      internalID: -7774223415516286275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_25
+      rect:
+        serializedVersion: 2
+        x: 4426
+        y: 50
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22565c7b74d0e1660800000000000000
+      internalID: 7358333442846975266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_26
+      rect:
+        serializedVersion: 2
+        x: 4437
+        y: 44
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26253244f5071fa30800000000000000
+      internalID: 4247299478054457954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_27
+      rect:
+        serializedVersion: 2
+        x: 4460
+        y: 50
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e412f733bb1c9cd80800000000000000
+      internalID: -8229833834275856050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_28
+      rect:
+        serializedVersion: 2
+        x: 4680
+        y: 57
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326c1aff8b86c4ad0800000000000000
+      internalID: -2716681331439188445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_29
+      rect:
+        serializedVersion: 2
+        x: 4692
+        y: 51
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14aaa6ac5f9a4f6c0800000000000000
+      internalID: -4110473686754350527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_30
+      rect:
+        serializedVersion: 2
+        x: 4709
+        y: 53
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4279c7dfffb60120800000000000000
+      internalID: 2379800558669754957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_31
+      rect:
+        serializedVersion: 2
+        x: 4718
+        y: 57
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec77f4daed8a62730800000000000000
+      internalID: 3974049395544913870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_32
+      rect:
+        serializedVersion: 2
+        x: 4947
+        y: 58
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f796137f870c9590800000000000000
+      internalID: -7666244152998848519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_33
+      rect:
+        serializedVersion: 2
+        x: 3608
+        y: 3
+        width: 159
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9569c4c5f387e790800000000000000
+      internalID: -7500881562770512484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_34
+      rect:
+        serializedVersion: 2
+        x: 3698
+        y: 34
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77dd9263d39d714d0800000000000000
+      internalID: -3163821356279538313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_35
+      rect:
+        serializedVersion: 2
+        x: 4132
+        y: 3
+        width: 128
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622c273e79468fa50800000000000000
+      internalID: 6555099861156545062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_36
+      rect:
+        serializedVersion: 2
+        x: 4388
+        y: 3
+        width: 128
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e386aa7b15a58f10800000000000000
+      internalID: 2271403124518716391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_37
+      rect:
+        serializedVersion: 2
+        x: 4644
+        y: 3
+        width: 128
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba093deb87424190800000000000000
+      internalID: -7979736923441132877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_38
+      rect:
+        serializedVersion: 2
+        x: 4900
+        y: 3
+        width: 128
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb79ff40ed9389f0800000000000000
+      internalID: -467356349576414287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_39
+      rect:
+        serializedVersion: 2
+        x: 5156
+        y: 3
+        width: 128
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111a1bf2f03b33750800000000000000
+      internalID: 6283562782918025489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_40
+      rect:
+        serializedVersion: 2
+        x: 5412
+        y: 3
+        width: 128
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51244e77d1804f80800000000000000
+      internalID: -8124350965240028834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Death_256x168_23f_41
+      rect:
+        serializedVersion: 2
+        x: 5668
+        y: 3
+        width: 128
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b18d129b0a5dd910800000000000000
+      internalID: 1863744826543800759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Frost_Death_256x168_23f_0: 4807361628988994577
+      Lich_Frost_Death_256x168_23f_1: 7709598507444848456
+      Lich_Frost_Death_256x168_23f_10: -4198024694018911755
+      Lich_Frost_Death_256x168_23f_11: -4121559938896887856
+      Lich_Frost_Death_256x168_23f_12: -2853141256141560381
+      Lich_Frost_Death_256x168_23f_13: -6483122601933283474
+      Lich_Frost_Death_256x168_23f_14: 7200406630666225004
+      Lich_Frost_Death_256x168_23f_15: -1027681690010174918
+      Lich_Frost_Death_256x168_23f_16: -5624800463213475274
+      Lich_Frost_Death_256x168_23f_17: -1132961957769656139
+      Lich_Frost_Death_256x168_23f_18: -2532837401947008464
+      Lich_Frost_Death_256x168_23f_19: 8303571480838005508
+      Lich_Frost_Death_256x168_23f_2: 1501054609798045614
+      Lich_Frost_Death_256x168_23f_20: 1481506705334080465
+      Lich_Frost_Death_256x168_23f_21: -885313321167504024
+      Lich_Frost_Death_256x168_23f_22: -5463348903931055645
+      Lich_Frost_Death_256x168_23f_23: -5470770332632681594
+      Lich_Frost_Death_256x168_23f_24: -7774223415516286275
+      Lich_Frost_Death_256x168_23f_25: 7358333442846975266
+      Lich_Frost_Death_256x168_23f_26: 4247299478054457954
+      Lich_Frost_Death_256x168_23f_27: -8229833834275856050
+      Lich_Frost_Death_256x168_23f_28: -2716681331439188445
+      Lich_Frost_Death_256x168_23f_29: -4110473686754350527
+      Lich_Frost_Death_256x168_23f_3: 6722684311498698647
+      Lich_Frost_Death_256x168_23f_30: 2379800558669754957
+      Lich_Frost_Death_256x168_23f_31: 3974049395544913870
+      Lich_Frost_Death_256x168_23f_32: -7666244152998848519
+      Lich_Frost_Death_256x168_23f_33: -7500881562770512484
+      Lich_Frost_Death_256x168_23f_34: -3163821356279538313
+      Lich_Frost_Death_256x168_23f_35: 6555099861156545062
+      Lich_Frost_Death_256x168_23f_36: 2271403124518716391
+      Lich_Frost_Death_256x168_23f_37: -7979736923441132877
+      Lich_Frost_Death_256x168_23f_38: -467356349576414287
+      Lich_Frost_Death_256x168_23f_39: 6283562782918025489
+      Lich_Frost_Death_256x168_23f_4: -2060922398685925779
+      Lich_Frost_Death_256x168_23f_40: -8124350965240028834
+      Lich_Frost_Death_256x168_23f_41: 1863744826543800759
+      Lich_Frost_Death_256x168_23f_5: 8851657227019403617
+      Lich_Frost_Death_256x168_23f_6: 8966589405050475736
+      Lich_Frost_Death_256x168_23f_7: -497757255137526147
+      Lich_Frost_Death_256x168_23f_8: -2057874838750901947
+      Lich_Frost_Death_256x168_23f_9: 7877285225182137503
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

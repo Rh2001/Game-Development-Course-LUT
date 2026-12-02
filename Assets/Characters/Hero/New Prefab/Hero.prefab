@@ -236,6 +236,8 @@ MonoBehaviour:
   maxFallSpeed: 20
   coyoteTime: 0.1
   jumpBufferTime: 0.12
+  airJumps: 1
+  airJumpHeight: 3.5
   standingSize: {x: 1.2, y: 2.6}
   crouchingSize: {x: 1.2, y: 1.8}
   groundLayers:
@@ -299,8 +301,8 @@ MonoBehaviour:
   drinkDuration: 0.9
   upAttackUsesSpecial: 1
   knockback: {x: 4.5, y: 5}
-  knockbackScale: {x: 0.6, y: 1.6}
-  heavyHitShare: 0.4
+  heavyKnockback: {x: 7, y: 8}
+  heavyHitRange: {x: 0.1, y: 0.3}
   deathKnockback: {x: 10, y: 11}
   minHurtTime: 0.2
   flickerInterval: 0.08
@@ -311,8 +313,10 @@ MonoBehaviour:
   footstepSounds: []
   attackSounds:
   - {fileID: 8300000, guid: 537d50a8959ffc1498a00f53540a47c0, type: 3}
-  chargeAttackSounds: []
-  specialAttackSounds: []
+  chargeAttackSounds:
+  - {fileID: 0}
+  specialAttackSounds:
+  - {fileID: 8300000, guid: 14df7918731f5d749a7839495cea230c, type: 3}
   specialItemSounds: []
   drinkSounds: []
   hurtSounds:
@@ -335,18 +339,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HeroStats
   startingLevel: 1
   maxLevel: 99
-  baseExperience: 20
+  baseExperience: 45
   experienceGrowth: 1.5
-  baseHealth: 32
+  baseHealth: 35
   healthPerLevel: 4
   baseMana: 30
   manaPerLevel: 3
+  manaRegenPerSecond: 2
+  manaRegenDelay: 1
   baseAttack: 5
   attackPerLevel: 1
   baseDefense: 2
   defensePerLevel: 1
   startingHearts: 5
-  maxHearts: 99
+  maxHearts: 50
   startingAbilities: 
 --- !u!114 &9100832365024371699
 MonoBehaviour:

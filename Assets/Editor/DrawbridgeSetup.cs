@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
+using static SerializedArrays;
 
 public static class DrawbridgeSetup
 {
@@ -180,12 +181,5 @@ public static class DrawbridgeSetup
         renderer.sprite = sprite;
         renderer.sortingOrder = sortingOrder;
         return renderer;
-    }
-
-    private static void SetSprites(SerializedProperty list, Sprite[] sprites)
-    {
-        list.arraySize = sprites.Length;
-        for (int i = 0; i < sprites.Length; i++)
-            list.GetArrayElementAtIndex(i).objectReferenceValue = sprites[i];
     }
 }

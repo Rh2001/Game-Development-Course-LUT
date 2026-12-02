@@ -4,13 +4,17 @@ using UnityEngine;
 
 public class Inventory : MonoBehaviour
 {
-    [Tooltip("What the hero is carrying, by item Id and amount. Watch it here during play. Anything added in the editor is what a new game starts with; a loaded save replaces it.")]
+    [Tooltip("What the hero is carrying, by item Id and amount.")]
     [SerializeField] private List<ItemStack> items = new List<ItemStack>();
+
+    [Tooltip("Euros the hero has, earned by selling items at a shop and spent buying there.")]
+    [SerializeField, Min(0)] private int money;
 
     public event Action Changed;
     public event Action<ItemDefinition, int> ItemAdded;
 
     public IReadOnlyList<ItemStack> Items => items;
+    public int Money => money;
 
     public int TotalValue
     {
@@ -67,9 +71,26 @@ public class Inventory : MonoBehaviour
         return true;
     }
 
+    public void AddMoney(int amount)
+    {
+        if (amount <= 0) return;
+
+        money += amount;
+        Changed?.Invoke();
+    }
+
+    public bool TrySpendMoney(int amount)
+    {
+        if (amount < 0 || money < amount) return false;
+
+        money -= amount;
+        Changed?.Invoke();
+        return true;
+    }
+
     public InventorySaveData CaptureState()
     {
-        var data = new InventorySaveData();
+        var data = new InventorySaveData { money = money };
         foreach (ItemStack stack in items)
         {
             if (stack.count > 0) data.items.Add(new ItemStack { id = stack.id, count = stack.count });
@@ -81,6 +102,7 @@ public class Inventory : MonoBehaviour
     public void RestoreState(InventorySaveData data)
     {
         items.Clear();
+        money = Mathf.Max(0, data?.money ?? 0);
         if (data?.items != null)
         {
             foreach (ItemStack saved in data.items)

@@ -71,6 +71,72 @@ public static class GemSetup
         Debug.Log($"Gem assets built in {OutputFolder}. Drop chances are on {AssetDatabase.GetAssetPath(loot)}.", loot);
     }
 
+    // The quest gem Munshena asks for: the blue gem cluster (GEM 10). Not in the loot table, so enemies never drop
+    // it; it's worth nothing, so it can't be sold. The pickup is for a chest (or the level) to hand out.
+    private const string WaterGemFrames = ArtFolder + "/GEM 10/BLUE";
+    private const string WaterGemFolder = "Assets/Items/Quest";
+    private const int WaterGemSize = 44;
+
+    [MenuItem("Tools/Items/Build Water Gem")]
+    public static void BuildWaterGem()
+    {
+        SpriteSheetTools.EnsureFolder(WaterGemFolder);
+        SpriteSheetTools.EnsureFolder(AnimationFolder);
+
+        string[] paths = System.IO.Directory.GetFiles(WaterGemFrames, "*.png")
+            .Select(p => p.Replace('\\', '/'))
+            .OrderBy(p => p, System.StringComparer.Ordinal)
+            .ToArray();
+
+        // The cluster sits above the bottom of its 44 pixel frame, so the pivot goes to its lowest pixel to stand it on the ground.
+        var first = new Texture2D(2, 2);
+        first.LoadImage(System.IO.File.ReadAllBytes(paths[0]));
+        int bottom = 0;
+        while (bottom < first.height && Enumerable.Range(0, first.width).All(x => first.GetPixel(x, bottom).a <= 0f)) bottom++;
+        Object.DestroyImmediate(first);
+        var pivot = new Vector2(0.5f, (float)bottom / WaterGemSize);
+
+        Sprite[] frames = paths.Select(p => SpriteSheetTools.ImportSingleFrame(p, pivot)).ToArray();
+        AnimationClip clip = SpriteSheetTools.BuildClip(AnimationFolder, "Water Gem", frames, 16f, true);
+        AnimatorController shine = SpriteSheetTools.BuildController(
+            $"{AnimationFolder}/Water Gem.controller", new List<(string, AnimationClip)> { ("Shine", clip) }, "Shine");
+
+        string itemPath = $"{WaterGemFolder}/Water Gem.asset";
+        var item = AssetDatabase.LoadAssetAtPath<ItemDefinition>(itemPath);
+        if (item == null)
+        {
+            item = ScriptableObject.CreateInstance<ItemDefinition>();
+            AssetDatabase.CreateAsset(item, itemPath);
+        }
+        var data = new SerializedObject(item);
+        data.FindProperty("id").stringValue = "water_gem";
+        data.FindProperty("displayName").stringValue = "Water Gem";
+        data.FindProperty("value").intValue = 0;
+        data.FindProperty("icon").objectReferenceValue = frames[0];
+        data.ApplyModifiedPropertiesWithoutUndo();
+
+        // The pickup is rebuilt each time, so it always matches the art.
+        string pickupPath = $"{WaterGemFolder}/Water Gem.prefab";
+        AssetDatabase.DeleteAsset(pickupPath);
+        RuntimeAnimatorController spark = AssetDatabase.LoadAssetAtPath<RuntimeAnimatorController>($"{AnimationFolder}/Spark.controller");
+        if (spark == null) spark = BuildSpark();
+        ItemPickup pickup = CreatePickup("Water Gem", pickupPath, item, frames[0], shine, spark, frames[0].bounds.size, frames[0].bounds.center);
+
+        var databasePath = $"{ResourcesFolder}/{ItemDatabase.ResourcePath}.asset";
+        var database = AssetDatabase.LoadAssetAtPath<ItemDatabase>(databasePath);
+        if (database != null && !database.Items.Contains(item))
+        {
+            var list = new SerializedObject(database);
+            SerializedProperty items = list.FindProperty("items");
+            items.arraySize++;
+            items.GetArrayElementAtIndex(items.arraySize - 1).objectReferenceValue = item;
+            list.ApplyModifiedPropertiesWithoutUndo();
+        }
+
+        AssetDatabase.SaveAssets();
+        Debug.Log($"Water Gem built: {itemPath} and its pickup {pickupPath}. It isn't in the enemy loot table.", pickup);
+    }
+
     private static RuntimeAnimatorController BuildSpark()
     {
         SpriteSheetTools.SliceGrid(SparkSheet, SparkWidth, SparkHeight, new Vector2(0.5f, 0.5f));
@@ -109,9 +175,16 @@ public static class GemSetup
         var existing = AssetDatabase.LoadAssetAtPath<ItemPickup>(path);
         if (existing != null) return existing;
 
-        var root = new GameObject($"Gem {gemName}");
-        root.transform.localScale = new Vector3(GemScale, GemScale, 1f);
         Vector2 size = new Vector2(GemWidth, GemHeight) / SpriteSheetTools.PixelsPerUnit;
+        return CreatePickup($"Gem {gemName}", path, item, firstFrame, shine, spark, size, new Vector2(0f, size.y / 2f));
+    }
+
+    // size and center are the trigger's, in the sprite's own units (before the pickup's scale).
+    private static ItemPickup CreatePickup(string pickupName, string path, ItemDefinition item, Sprite firstFrame,
+        RuntimeAnimatorController shine, RuntimeAnimatorController spark, Vector2 size, Vector2 center)
+    {
+        var root = new GameObject(pickupName);
+        root.transform.localScale = new Vector3(GemScale, GemScale, 1f);
 
         var body = root.AddComponent<Rigidbody2D>();
         body.bodyType = RigidbodyType2D.Kinematic;
@@ -121,7 +194,7 @@ public static class GemSetup
         var trigger = root.AddComponent<BoxCollider2D>();
         trigger.isTrigger = true;
         trigger.size = size;
-        trigger.offset = new Vector2(0f, size.y / 2f);
+        trigger.offset = center;
 
         var pickup = new SerializedObject(root.AddComponent<ItemPickup>());
         pickup.FindProperty("item").objectReferenceValue = item;
@@ -143,7 +216,7 @@ public static class GemSetup
 
         var sparkle = new GameObject("Spark");
         sparkle.transform.SetParent(root.transform, false);
-        sparkle.transform.localPosition = new Vector3(0f, size.y / 2f, 0f);
+        sparkle.transform.localPosition = new Vector3(center.x, center.y, 0f);
         sparkle.transform.localScale = new Vector3(1f / GemScale, 1f / GemScale, 1f);
         sparkle.AddComponent<SpriteRenderer>().sortingOrder = GemSortingOrder + 1;
         sparkle.AddComponent<Animator>().runtimeAnimatorController = spark;

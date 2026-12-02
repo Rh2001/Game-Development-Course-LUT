@@ -8,7 +8,7 @@ using UnityEngine.UI;
 public class GameOver : MonoBehaviour
 {
     [Header("Slow Motion")]
-    [Tooltip("How fast the game runs while the character falls, e.g. 0.35 is about a third of normal speed. 1 turns the slow motion off.")]
+    [Tooltip("How fast the game runs while the character falls.35 is about a third of normal speed.")]
     [SerializeField, Range(0.05f, 1f)] private float slowMotionSpeed = 0.35f;
 
     [Tooltip("Real seconds the game stays at full slow motion.")]
@@ -18,17 +18,17 @@ public class GameOver : MonoBehaviour
     [SerializeField, Min(0f)] private float slowMotionRecover = 0.8f;
 
     [Header("Red Flash")]
-    [Tooltip("Colour of the single screen flash when the character dies. Its alpha is how strong the flash gets at its peak: keep it low so it stays gentle. Alpha 0 turns it off.")]
+    [Tooltip("Colour of the single screen flash when the character dies.")]
     [SerializeField] private Color flashColor = new Color(0.7f, 0f, 0f, 0.28f);
 
     [Tooltip("Real seconds the flash takes to come up.")]
     [SerializeField, Min(0f)] private float flashIn = 0.08f;
 
-    [Tooltip("Real seconds the flash takes to fade away. Keep it soft rather than snappy.")]
+    [Tooltip("Real seconds the flash takes to fade away.")]
     [SerializeField, Min(0.1f)] private float flashOut = 0.6f;
 
     [Header("Music And Restart")]
-    [Tooltip("Played once after the music has faded out. The game restarts when it ends.")]
+    [Tooltip("Played once after the music has faded out.")]
     [SerializeField] private AudioClip music;
 
     [Tooltip("Volume of the game over music.")]

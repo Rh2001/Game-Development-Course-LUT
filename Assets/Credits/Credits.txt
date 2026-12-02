@@ -1,0 +1,220 @@
+## Pixelvania
+
+# Game Designer, Programmer & Level Designer
+Roham Harandifasih
+
+
+## Art & Animation
+
+# Gothicvania Cemetery
+Ansimuz
+> ansimuz.itch.io/gothicvania-cemetery
+
+# Gothicvania Cemetery Expansion Pack
+Ansimuz
+> ansimuz.itch.io/gothicvania-cemetery-expansion-pack
+
+# Gothicvania Town
+Ansimuz
+> ansimuz.itch.io/gothicvania-town
+
+# Gothicvania Church Pack
+Ansimuz
+> ansimuz.itch.io/gothicvania-church-pack
+
+# Gothicvania Swamp
+Ansimuz
+> ansimuz.itch.io/gothicvania-swamp
+
+# Legacy Collection (Gothicvania Patreon Collection)
+Ansimuz
+> ansimuz.itch.io/gothicvania-patreon-collection
+
+# Mountain Dusk Parallax Background
+Ansimuz
+> ansimuz.itch.io/mountain-dusk-parallax-background
+
+# Hell Hound
+Ansimuz
+> ansimuz.itch.io/hell-hound-sprite-animation
+
+# Gothicvania Bridge Expansion Pack 1
+Ansimuz
+> opengameart.org/content/gothicvania-bridge-expansion-pack-1
+
+# Elementals: Water Priestess
+Chierit
+> chierit.itch.io/elementals-water-priestess
+
+# AW - Lich King
+artistworld
+> artistworld.itch.io/aw-lich-king
+
+# Scythes
+JecoPixel
+> jecopixel.itch.io/scythes
+
+# Cultist Priest
+rili-xl
+> rili-xl.itch.io/cultist-priest-pack
+
+# Necromancer
+CreativeKind
+> creativekind.itch.io/necromancer-free
+
+# NightBorne Warrior
+CreativeKind
+> creativekind.itch.io/nightborne-warrior
+
+# Death Character
+Alex Soto
+> alex-soto.itch.io/death-character
+
+# Heavy Knight
+Jahnu
+> jahnu.itch.io/heavy-knight-64-64
+
+# Simple Enemies: Bat
+ome6a1717
+> ome6a1717.itch.io/simple-enemies-bat
+
+# Pixel Traps: Axe Trap
+PixLeroy
+> pixleroy.itch.io/pixel-traps-axe-trap
+
+# 15 Ready-to-Use Chest Animations
+Crumpaloo
+> crumpaloo.itch.io/15-ready-to-use-chest-animations
+
+# Free Pixel Art Gem Pack
+Karsiori
+> karsiori.itch.io/free-pixel-art-gem-pack
+
+# Free Pixel Hit Effects
+cs5475
+> cs5475.itch.io/free-pixel-hit-effects
+
+# Flying Obelisk
+CreativeKind
+> creativekind.itch.io/flying-obelisk
+
+# Dark Ages UI
+Hypnobius
+> hypnobius.itch.io/dark-ages-ui
+
+
+## Music
+
+# Belmont Chronicles: Metroidvania Music Pack
+DavidKBD
+> davidkbd.itch.io/belmont-chronicles-metroidvania-music-pack
+
+# Chronicles of Midnight: Halloween 2025 Music Pack
+DavidKBD
+> davidkbd.itch.io/chronicles-of-midnight-halloween-2025-music-pack
+
+# Whispers of Macabre
+maxstack
+> maxstack.itch.io/whispers-of-macabre
+
+# Gallery of the Damned
+Dakoda Composer
+> dakodacomposer.itch.io/gallery-of-the-damned
+
+# Gothic Dark
+PeriTune
+> soundcloud.com/sei_peridot/gothic-dark
+
+# Heavy Metal Instrumental with Orchestral Intro
+Nick Panek
+> pixabay.com
+
+# Ghostly Echoes
+adiiswanto
+> pixabay.com
+
+# Organ Church Music
+Tunetank
+> pixabay.com
+
+# In Darkness
+Of Far Different Nature (CC BY)
+> fardifferent.itch.io
+
+
+## Sound Effects
+
+# RPG Essentials SFX
+Leohpaz
+> leohpaz.itch.io/rpg-essentials-sfx-free
+
+# Creepy Ghost Sound, Terrifying Scream, Wolf Howl, Wolf Howl 1, Hyena Laugh 1, Epic Dragon Roar, Dragon Flapping Wings
+Dragon Studio
+> pixabay.com
+
+# Siren Evil Laugh, Creepy Girl Thank You Laugh, Female Horror Pain Sound Vol. 003
+alesiadavina
+> pixabay.com
+
+# Angry Grunt, Grunting in Gas Mask, Mechanical1, Medium Explosion, Dramatic Synth Echo
+freesound_community
+> pixabay.com
+
+# Earth Magic 5, Giant Axe Impact Striking into Dirt 1
+yodguard
+> pixabay.com
+
+# Swing Whoosh Weapon 1, Arcade UI 26
+floraphonic
+> pixabay.com
+
+# Big Fire Blast Whoosh
+biww
+> pixabay.com
+
+# Bone Break Sound
+freeeverythingxx
+> pixabay.com
+
+# UI Modal Open Chime
+chisper
+> pixabay.com
+
+# Level Completed
+Ribhav Agrawal
+> pixabay.com/users/ribhavagrawal-39286533
+
+# Ghost Woo
+shut_up_ghost
+> pixabay.com
+
+# Scary Laugh, Scary Laugh 2, Scary Laugh 3
+sergequadrado
+> pixabay.com
+
+# Sword Air Swing 2
+u_xg7ssi08yr
+> pixabay.com
+
+# Cat Meow
+u_6ekfl947a2
+> pixabay.com
+
+
+## Fonts
+
+# UnifrakturCook
+j. 'mach' wust
+> SIL Open Font License
+
+# Fette UNZ Fraktur
+Peter Wiegel
+
+
+## Engine
+
+# Made with Unity
+
+
+## Thanks for playing.
+May the moonlight guide you in your next journey :)

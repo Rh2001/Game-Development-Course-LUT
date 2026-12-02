@@ -4,14 +4,14 @@ using UnityEngine;
 public class SaveObelisk : MonoBehaviour
 {
     [Header("Parts")]
-    [Tooltip("Renderer for the obelisk itself. It is moved up and down, so keep it on its own child object.")]
+    [Tooltip("Renderer for the obelisk itself.")]
     [SerializeField] private SpriteRenderer body;
 
-    [Tooltip("Renderer for the shadow on the ground. It narrows while the obelisk floats.")]
+    [Tooltip("Renderer for the shadow on the ground.")]
     [SerializeField] private SpriteRenderer shadow;
 
     [Header("Animation")]
-    [Tooltip("The obelisk's bob loop. The first frame is the lowest point and doubles as its resting pose.")]
+    [Tooltip("The obelisk's bob loop.")]
     [SerializeField] private Sprite[] bodyFrames;
 
     [Tooltip("Shadow frames matching the bob loop frame for frame.")]
@@ -21,19 +21,19 @@ public class SaveObelisk : MonoBehaviour
     [SerializeField] private float framesPerSecond = 10f;
 
     [Header("Waking")]
-    [Tooltip("How close (in units) the hero has to come before the obelisk starts to float. Shown as a cyan circle when selected.")]
+    [Tooltip("How close the hero has to come before the obelisk starts to float, in units.")]
     [SerializeField] private float wakeDistance = 4f;
 
     [Tooltip("Seconds it takes to rise to full height, and to settle back down once the hero leaves.")]
     [SerializeField] private float riseTime = 0.8f;
 
-    [Tooltip("How far (in units) the obelisk lifts above its resting spot while floating, on top of the bob.")]
+    [Tooltip("How far the obelisk lifts above its resting spot while floating, on top of the bob, in units.")]
     [SerializeField] private float floatHeight = 0.5f;
 
     [Tooltip("Width of the shadow while floating, as a fraction of its resting width.")]
     [SerializeField, Range(0f, 1f)] private float floatingShadowWidth = 0.75f;
 
-    [Tooltip("Tint while resting. Darker makes the runes look unlit.")]
+    [Tooltip("Tint while resting.")]
     [SerializeField] private Color restingColor = new Color(0.55f, 0.55f, 0.65f);
 
     [Tooltip("Tint while floating.")]

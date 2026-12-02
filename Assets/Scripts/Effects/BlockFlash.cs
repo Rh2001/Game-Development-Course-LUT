@@ -23,7 +23,7 @@ public class BlockFlash : MonoBehaviour
     [Tooltip("How bright the flash is at its peak, 0 to 1.")]
     [SerializeField, Range(0f, 1f)] private float strength = 0.9f;
 
-    [Tooltip("Material that draws a sprite as a solid glowing colour. Leave empty to use SpriteGlow from Resources.")]
+    [Tooltip("Material that draws a sprite as a solid glowing colour.")]
     [SerializeField] private Material glowMaterial;
 
     private Health health;

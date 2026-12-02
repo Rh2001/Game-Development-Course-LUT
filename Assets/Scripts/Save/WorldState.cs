@@ -34,6 +34,11 @@ public static class WorldState
         if (!string.IsNullOrEmpty(id)) flags.Add(id);
     }
 
+    public static void Unset(string id)
+    {
+        if (!string.IsNullOrEmpty(id)) flags.Remove(id);
+    }
+
     public static void Clear()
     {
         flags.Clear();

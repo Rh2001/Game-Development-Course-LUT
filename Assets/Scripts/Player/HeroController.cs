@@ -15,7 +15,7 @@ public class HeroController : MonoBehaviour
     [Serializable]
     private class AttackSettings
     {
-        [Tooltip("Seconds the attack lasts, from starting until the hero can act again. Should match the animation's length.")]
+        [Tooltip("Seconds the attack lasts, from starting until the hero can act again.")]
         public float duration = 0.4f;
 
         [Tooltip("Seconds into the attack when the hitbox starts dealing damage.")]
@@ -24,7 +24,7 @@ public class HeroController : MonoBehaviour
         [Tooltip("Seconds into the attack when the hitbox stops dealing damage.")]
         public float hitEnd = 0.3f;
 
-        [Tooltip("Where the hitbox sits relative to the hero's feet, in units. X is how far in front, Y is how high.")]
+        [Tooltip("Where the hitbox sits relative to the hero's feet, in units.")]
         public Vector2 hitboxOffset = new Vector2(2f, 1.5f);
 
         [Tooltip("Width and height of the hitbox, in units.")]
@@ -54,72 +54,72 @@ public class HeroController : MonoBehaviour
         [Tooltip("Name of the Animator state played for this hit.")]
         public string animation = "Attack2";
 
-        [Tooltip("Timing, hitbox and damage of this hit. Shown as a dark red box when the hero is selected.")]
+        [Tooltip("Timing, hitbox and damage of this hit.")]
         public AttackSettings attack = new AttackSettings();
 
-        [Tooltip("Seconds into this hit when the next one can start, if Attack was pressed again before then (or during the recovery after). Usually the end of the strike, before the recovery frames. Unused on the last hit.")]
+        [Tooltip("Seconds into this hit when the next one can start, if Attack was pressed again before then.")]
         public float chainTime = 0.3f;
 
-        [Tooltip("Played when this hit starts, or Sound Delay later. Leave empty to use Attack Sounds.")]
+        [Tooltip("Played when this hit starts, or Sound Delay later.")]
         public AudioClip sound = null;
 
-        [Tooltip("Seconds into this hit before its sound plays, so it lines up with the actual strike rather than the wind-up. 0 plays it straight away.")]
+        [Tooltip("Seconds into this hit before its sound plays.")]
         public float soundDelay = 0f;
     }
 
     [Serializable]
     private class ArcHitbox
     {
-        [Tooltip("Centre of the swing relative to the hero's feet, in units. X is forward, Y is up. Usually around the hero's shoulders.")]
+        [Tooltip("Centre of the swing relative to the hero's feet, in units.")]
         public Vector2 center = new Vector2(0.3f, 1.4f);
 
         [Tooltip("How far the swing reaches from its centre, in units.")]
         public float radius = 2.8f;
 
-        [Tooltip("Targets closer to the centre than this aren't hit. 0 hits right up to the hero.")]
+        [Tooltip("Targets closer to the centre than this aren't hit.")]
         public float innerRadius = 0.3f;
 
-        [Tooltip("Angle the swing starts at, in degrees. 0 is straight ahead, 90 straight up, -90 straight down.")]
+        [Tooltip("Angle the swing starts at, in degrees.")]
         public float startAngle = 100f;
 
-        [Tooltip("Angle the swing ends at, in degrees. 0 is straight ahead, 90 straight up, -90 straight down.")]
+        [Tooltip("Angle the swing ends at, in degrees.")]
         public float endAngle = -80f;
 
-        [Tooltip("Grow the arc from Start Angle to End Angle during the attack's hit window, following the spear. Off makes the whole arc active for the entire hit window.")]
+        [Tooltip("Grow the arc from Start Angle to End Angle during the attack's hit window, following the spear.")]
         public bool sweep = true;
     }
 
     [Header("Character")]
-    [Tooltip("Name save files use to remember which character the player is. Each playable character needs its own, matching its entry in Resources/Characters.")]
+    [Tooltip("Name save files use to remember which character the player is.")]
     [SerializeField] private string characterId = "hero";
 
     [Header("Running")]
     [Tooltip("Top running speed, in units per second.")]
     [SerializeField] private float maxSpeed = 7f;
 
-    [Tooltip("How quickly the hero speeds up to Max Speed on the ground. Higher feels snappier, lower feels heavier.")]
+    [Tooltip("How quickly the hero speeds up to Max Speed on the ground.")]
     [SerializeField] private float groundAcceleration = 70f;
 
-    [Tooltip("How quickly the hero slows down on the ground when you let go or turn around. Higher stops sharper, lower slides more.")]
+    [Tooltip("How quickly the hero slows down on the ground when you let go or turn around.")]
     [SerializeField] private float groundDeceleration = 90f;
 
-    [Tooltip("How quickly the hero speeds up while in the air. Lower values give less air control.")]
+    [Tooltip("How quickly the hero speeds up while in the air.")]
     [SerializeField] private float airAcceleration = 55f;
 
-    [Tooltip("How quickly the hero slows down in the air when you let go or turn around. Lower values keep more momentum mid-jump.")]
+    [Tooltip("How quickly the hero slows down in the air when you let go or turn around.")]
     [SerializeField] private float airDeceleration = 45f;
 
     [Header("Jumping")]
-    [Tooltip("Height of a full jump (holding the button), in units. The hero is about 2.6 units tall.")]
+    [Tooltip("Height of a full jump, in units.")]
     [SerializeField] private float jumpHeight = 4f;
 
-    [Tooltip("How much upward speed is kept when you let go of Jump early. Lower makes short taps give smaller hops. 1 turns variable jump height off.")]
+    [Tooltip("How much upward speed is kept when you let go of Jump early.")]
     [SerializeField] private float jumpCutMultiplier = 0.5f;
 
-    [Tooltip("How strongly gravity pulls the hero while rising. Higher makes jumps quicker and less floaty.")]
+    [Tooltip("How strongly gravity pulls the hero while rising.")]
     [SerializeField] private float gravityScale = 3f;
 
-    [Tooltip("Gravity Scale is multiplied by this while falling. Above 1 makes the hero drop faster than they rise, which feels snappier. 1 makes rising and falling equal.")]
+    [Tooltip("Gravity Scale is multiplied by this while falling.")]
     [SerializeField] private float fallGravityMultiplier = 1.6f;
 
     [Tooltip("The fastest the hero can fall, in units per second.")]
@@ -131,25 +131,31 @@ public class HeroController : MonoBehaviour
     [Tooltip("Seconds before landing during which a Jump press is remembered and used as soon as you touch the ground.")]
     [SerializeField] private float jumpBufferTime = 0.12f;
 
+    [Tooltip("Jumps the hero can make in mid-air once Double Jump is unlocked.")]
+    [SerializeField, Min(0)] private int airJumps = 1;
+
+    [Tooltip("Height of a mid-air jump, in units.")]
+    [SerializeField] private float airJumpHeight = 3.5f;
+
     [Header("Collision")]
-    [Tooltip("Width and height of the hero's hitbox while standing, in units. It sits on the hero's feet.")]
+    [Tooltip("Width and height of the hero's hitbox while standing, in units.")]
     [SerializeField] private Vector2 standingSize = new Vector2(1.2f, 2.6f);
 
-    [Tooltip("Width and height of the hero's hitbox while crouching, in units. Lower than standing so the hero fits under low ceilings.")]
+    [Tooltip("Width and height of the hero's hitbox while crouching, in units.")]
     [SerializeField] private Vector2 crouchingSize = new Vector2(1.2f, 1.8f);
 
     [Tooltip("Which physics layers count as ground and ceilings for the hero.")]
     [SerializeField] private LayerMask groundLayers = ~0;
 
     [Header("Slopes")]
-    [Tooltip("Steepest slope, in degrees, the hero can stand and walk on. Anything steeper acts like a wall.")]
+    [Tooltip("Steepest slope, in degrees, the hero can stand and walk on.")]
     [SerializeField, Range(0f, 80f)] private float maxSlopeAngle = 50f;
 
-    [Tooltip("How far down (in units) the hero is pulled to stay on the ground when walking down slopes or stairs. Raise it if the hero hops off steep slopes.")]
+    [Tooltip("How far down the hero is pulled to stay on the ground when walking down slopes or stairs, in units.")]
     [SerializeField] private float groundSnapDistance = 0.3f;
 
     [Header("Attack")]
-    [Tooltip("Seconds an attack lasts, from the swing starting until the hero can act again. Should match the attack animation's length.")]
+    [Tooltip("Seconds an attack lasts, from the swing starting until the hero can act again.")]
     [SerializeField] private float attackDuration = 0.42f;
 
     [Tooltip("Seconds into the attack when the hitbox starts dealing damage.")]
@@ -158,7 +164,7 @@ public class HeroController : MonoBehaviour
     [Tooltip("Seconds into the attack when the hitbox stops dealing damage.")]
     [SerializeField] private float hitEnd = 0.35f;
 
-    [Tooltip("Where the attack hitbox sits relative to the hero's feet, in units. X is how far in front, Y is how high. Shown as a red box when the hero is selected.")]
+    [Tooltip("Where the attack hitbox sits relative to the hero's feet, in units.")]
     [SerializeField] private Vector2 hitboxOffset = new Vector2(2f, 1.7f);
 
     [Tooltip("Width and height of the attack hitbox, in units.")]
@@ -168,121 +174,121 @@ public class HeroController : MonoBehaviour
     [SerializeField] private LayerMask hittableLayers = ~0;
 
     [Header("Ground Combo")]
-    [Tooltip("Seconds into the ground attack above when the first combo hit can start, if Attack was pressed again before then (or during the recovery after). Only used when Combo Follow Ups has entries.")]
+    [Tooltip("Seconds into the ground attack above when the first combo hit can start, if Attack was pressed again before then.")]
     [SerializeField] private float attackChainTime = 0.25f;
 
-    [Tooltip("Extra hits that follow the ground attack when Attack is pressed again during it, in order. Leave empty for a single attack.")]
+    [Tooltip("Extra hits that follow the ground attack when Attack is pressed again during it, in order.")]
     [SerializeField] private ComboStep[] comboFollowUps = Array.Empty<ComboStep>();
 
-    [Tooltip("Played when the first ground hit starts. With the follow-ups' own sounds, each hit of the combo has its own sound in order. Leave empty to use Attack Sounds.")]
+    [Tooltip("Played when the first ground hit starts.")]
     [SerializeField] private AudioClip firstHitSound;
 
     [Header("Air Attack")]
-    [Tooltip("The downward stab used when attacking in the air. Ends early if the hero lands. Its timing and damage are used with the arc below; the box offset and size only apply if Air Attack Uses Arc is off.")]
+    [Tooltip("The downward stab used when attacking in the air.")]
     [SerializeField] private AttackSettings airAttack = new AttackSettings(0.43f, 0.2f, 0.43f, new Vector2(1f, 0.5f), new Vector2(2.4f, 1.8f), 1f);
 
-    [Tooltip("Use the arc below as the air attack's hitbox instead of a box. Shown as an orange arc when the hero is selected.")]
+    [Tooltip("Use the arc below as the air attack's hitbox instead of a box.")]
     [SerializeField] private bool airAttackUsesArc = true;
 
     [Tooltip("The swing shape of the air attack: from the spear raised overhead, forward, down to the stab.")]
     [SerializeField] private ArcHitbox airAttackArc = new ArcHitbox();
 
     [Header("Crouch Attack")]
-    [Tooltip("The low thrust used when attacking while crouched. The hero stays crouched. Shown as a yellow box when the hero is selected.")]
+    [Tooltip("The low thrust used when attacking while crouched.")]
     [SerializeField] private AttackSettings crouchAttack = new AttackSettings(0.33f, 0.08f, 0.33f, new Vector2(2f, 0.8f), new Vector2(3f, 0.8f), 1f);
 
-    [Tooltip("The crouch attack also blocks: from the moment it starts until it ends, hits from the front do nothing while it still deals its damage. Hits from behind still land.")]
+    [Tooltip("The crouch attack also blocks: from the moment it starts until it ends, hits from the front do nothing while it still deals its damage.")]
     [SerializeField] private bool crouchAttackBlocks;
 
     [Header("Charge Attack (ability)")]
-    [Tooltip("Seconds Attack must be held before releasing it does a charge attack. Needs the Charge Attack ability.")]
+    [Tooltip("Seconds Attack must be held before releasing it does a charge attack.")]
     [SerializeField] private float chargeTime = 0.8f;
 
     [Tooltip("Colour the hero pulses while fully charged.")]
     [SerializeField] private Color chargeColor = new Color(0.75f, 0.6f, 1f);
 
-    [Tooltip("Speed of the charge lunge, in units per second. Max Speed is 7 for comparison.")]
+    [Tooltip("Speed of the charge lunge, in units per second.")]
     [SerializeField] private float chargeDashSpeed = 14f;
 
-    [Tooltip("The lunge itself. Duration is how long the dash lasts. Shown as a magenta box when the hero is selected.")]
+    [Tooltip("The charged lunge attack.")]
     [SerializeField] private AttackSettings chargeAttack = new AttackSettings(0.35f, 0f, 0.35f, new Vector2(1.6f, 1.3f), new Vector2(2.6f, 1.2f), 2f);
 
     [Header("Special Attack (ability)")]
-    [Tooltip("The ability that has to be unlocked before this character can use their special attack. Characters with different specials should use different abilities.")]
+    [Tooltip("The ability that has to be unlocked before this character can use their special attack.")]
     [SerializeField] private HeroAbility specialAbility = HeroAbility.SpecialAttack;
 
-    [Tooltip("Mana spent on each special attack. Needs the Special Ability above.")]
+    [Tooltip("Mana spent on each special attack.")]
     [SerializeField] private int specialManaCost = 10;
 
-    [Tooltip("The spirit storm. The hero can't be hurt while it plays. Shown as a blue box when the hero is selected.")]
+    [Tooltip("The spirit storm special attack.")]
     [SerializeField] private AttackSettings specialAttack = new AttackSettings(1.25f, 0.75f, 1.17f, new Vector2(0.8f, 2f), new Vector2(7.5f, 4.5f), 3f);
 
     [Header("Drink")]
-    [Tooltip("Seconds the drinking animation takes. A potion's effect happens when it finishes.")]
+    [Tooltip("Seconds the drinking animation takes.")]
     [SerializeField] private float drinkDuration = 0.9f;
 
-    [Header("Special Item")]
-    [Tooltip("Holding Look Up while pressing Attack uses the special item, as well as the Special Item button.")]
+    [Header("Sub Weapon")]
+    [Tooltip("Holding Look Up while pressing Attack throws the equipped sub weapon.")]
     [SerializeField] private bool upAttackUsesSpecial = true;
 
     [Header("Hurt")]
-    [Tooltip("Speed a normal hit knocks the hero back with, in units per second: a short, low hop away from the enemy, in the style of Symphony of the Night. X pushes away, Y lifts. The hero keeps this speed through the air and gets control back on landing.")]
+    [Tooltip("Speed a normal hit knocks the hero back with, in units per second: a short, low hop away from the enemy, in the style of Symphony of the Night.")]
     [SerializeField] private Vector2 knockback = new Vector2(4.5f, 5f);
 
     [Tooltip("Speed a heavy hit flings the hero back with, in units per second: further and higher than a normal hit.")]
     [SerializeField] private Vector2 heavyKnockback = new Vector2(7f, 8f);
 
-    [Tooltip("Share of max health a hit has to take before it starts pushing harder than a normal hit (X), and the share where it counts as fully heavy (Y). In between, the knockback blends from normal to heavy.")]
+    [Tooltip("Share of max health a hit has to take before it starts pushing harder than a normal hit, and the share where it counts as fully heavy.")]
     [SerializeField] private Vector2 heavyHitRange = new Vector2(0.1f, 0.3f);
 
-    [Tooltip("Speed the killing blow knocks the hero back with, in units per second. Much harder than a normal hit so the final strike lands with weight.")]
+    [Tooltip("Speed the killing blow knocks the hero back with, in units per second.")]
     [SerializeField] private Vector2 deathKnockback = new Vector2(10f, 11f);
 
-    [Tooltip("Minimum seconds the hero stays stunned after a hit. They also stay stunned until they land.")]
+    [Tooltip("Minimum seconds the hero stays stunned after a hit.")]
     [SerializeField] private float minHurtTime = 0.2f;
 
     [Tooltip("Seconds between each blink while the hero is invincible after being hit.")]
     [SerializeField] private float flickerInterval = 0.08f;
 
     [Header("Interact")]
-    [Tooltip("How far (in units) from the hero's middle signs, save points and wagons can be reached with Interact. Shown as a cyan circle when the hero is selected.")]
+    [Tooltip("How far from the hero's middle signs, save points and wagons can be reached with Interact, in units.")]
     [SerializeField] private float interactRadius = 1f;
 
     [Header("Sound Effects")]
-    [Tooltip("Played when the hero jumps. One clip is picked at random.")]
+    [Tooltip("Played when the hero jumps.")]
     [SerializeField] private AudioClip[] jumpSounds;
 
-    [Tooltip("Played when the hero lands after being in the air. One clip is picked at random.")]
+    [Tooltip("Played when the hero lands after being in the air.")]
     [SerializeField] private AudioClip[] landSounds;
 
-    [Tooltip("Played repeatedly while running on the ground, every Footstep Interval. One clip is picked at random each step.")]
+    [Tooltip("Played repeatedly while running on the ground, every Footstep Interval.")]
     [SerializeField] private AudioClip[] footstepSounds;
 
-    [Tooltip("Played when the hero swings, including air and crouch attacks. One clip is picked at random.")]
+    [Tooltip("Played when the hero swings, including air and crouch attacks.")]
     [SerializeField] private AudioClip[] attackSounds;
 
-    [Tooltip("Played when the hero does a charge attack. One clip is picked at random.")]
+    [Tooltip("Played when the hero does a charge attack.")]
     [SerializeField] private AudioClip[] chargeAttackSounds;
 
-    [Tooltip("Played when the hero does a special attack. One clip is picked at random.")]
+    [Tooltip("Played when the hero does a special attack.")]
     [SerializeField] private AudioClip[] specialAttackSounds;
 
-    [Tooltip("Played when the hero uses a special item. One clip is picked at random.")]
+    [Tooltip("Played when the hero throws a sub weapon that has no throw sounds of its own.")]
     [SerializeField] private AudioClip[] specialItemSounds;
 
-    [Tooltip("Played when the hero starts drinking a potion. One clip is picked at random.")]
+    [Tooltip("Played when the hero starts drinking a potion.")]
     [SerializeField] private AudioClip[] drinkSounds;
 
-    [Tooltip("Played when the hero is hit but survives. One clip is picked at random.")]
+    [Tooltip("Played when the hero is hit but survives.")]
     [SerializeField] private AudioClip[] hurtSounds;
 
-    [Tooltip("Played when the hero dies. One clip is picked at random.")]
+    [Tooltip("Played when the hero dies.")]
     [SerializeField] private AudioClip[] deathSounds;
 
     [Tooltip("Seconds between footstep sounds while running.")]
     [SerializeField] private float footstepInterval = 0.3f;
 
-    [Tooltip("Random pitch change on each sound so repeats don't sound identical. 0.08 means up to 8% higher or lower.")]
+    [Tooltip("Random pitch change on each sound so repeats don't sound identical.")]
     [SerializeField, Range(0f, 0.3f)] private float pitchVariation = 0.08f;
 
     public string CharacterId => characterId;
@@ -297,6 +303,9 @@ public class HeroController : MonoBehaviour
     public Inventory Inventory => inventory;
     public bool InputEnabled => inputEnabled;
     public bool IsDrinking => state == State.Drinking;
+    public bool IsAttacking => state == State.Attacking;
+    // True while a crouching attack is under way, e.g. for floors that only break to blows struck from a crouch.
+    public bool IsCrouchAttacking => state == State.Attacking && currentKind == AttackKind.Crouch;
 
     // Every surface under the hero's feet at the last ground check, not just the nearest, so standing across
     // two platforms counts as both. It isn't cleared by jumping until the next check, so a jump made the instant
@@ -337,6 +346,7 @@ public class HeroController : MonoBehaviour
     private float lastGroundedTime = float.NegativeInfinity;
     private float lastJumpPressedTime = float.NegativeInfinity;
     private float lastJumpTime = float.NegativeInfinity;
+    private int airJumpsUsed;
     private Vector2 groundNormal = Vector2.up;
     private readonly List<RaycastHit2D> groundHits = new List<RaycastHit2D>();
     private readonly List<Collider2D> standingOn = new List<Collider2D>();
@@ -361,6 +371,7 @@ public class HeroController : MonoBehaviour
     private bool chargeHeld;
     private float chargeStartTime;
     private Action pendingDrinkEffect;
+    private float nextSubWeaponTime;
     private int comboIndex;
     private bool comboQueued;
     private int[] comboAnimations;
@@ -418,6 +429,14 @@ public class HeroController : MonoBehaviour
         }
     }
 
+    // Walks the hero while the player has no control, e.g. in a cutscene: -1 left, 1 right (or anything between
+    // for slower), 0 to stop.
+    public void WalkScripted(float direction)
+    {
+        moveInput = Mathf.Clamp(direction, -1f, 1f);
+        if (moveInput != 0f) Facing = moveInput > 0f ? 1 : -1;
+    }
+
     public void PlaceAt(Vector2 position, int facing, bool keepVelocity = false)
     {
         transform.position = position;
@@ -460,6 +479,7 @@ public class HeroController : MonoBehaviour
     {
         if (IsGrounded && !wasGrounded && state != State.Dead) PlaySound(landSounds);
         wasGrounded = IsGrounded;
+        if (IsGrounded && Time.time - lastJumpTime > 0.1f) airJumpsUsed = 0;
 
         if (!inputEnabled)
         {
@@ -616,10 +636,8 @@ public class HeroController : MonoBehaviour
 
         if (attack.WasPressedThisFrame())
             AttackOrSpecial();
-        else if (specialAttackInput != null && specialAttackInput.WasPressedThisFrame())
+        else if ((specialAttackInput != null && specialAttackInput.WasPressedThisFrame()) || specialItem.WasPressedThisFrame())
             TrySpecialAttack();
-        else if (specialItem.WasPressedThisFrame())
-            UseSpecialItem();
         else if (interact.WasPressedThisFrame() && IsGrounded)
             TryInteract();
     }
@@ -644,8 +662,12 @@ public class HeroController : MonoBehaviour
             if (crouchAttackBlocks) health.BlockFacing = Facing;
             StartAttack(crouchAttack, CrouchAttackAnim, AttackKind.Crouch, attackSounds);
         }
-        else if (specialItem.WasPressedThisFrame())
-            UseSpecialItem();
+        else if (specialItem.WasPressedThisFrame() && CanSpecialAttack() && CanStand())
+        {
+            // The power attack is done standing, so the hero rises into it.
+            ExitCrouch();
+            TrySpecialAttack();
+        }
     }
 
     private void UpdateAttacking()
@@ -727,8 +749,31 @@ public class HeroController : MonoBehaviour
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, velocity);
             PlaySound(jumpSounds);
         }
+        else if (jump.WasPressedThisFrame() && !canJump && CanAirJump())
+        {
+            AirJump();
+        }
 
         TryJumpCut();
+    }
+
+    private bool CanAirJump()
+    {
+        return airJumpsUsed < airJumps && stats.HasAbility(HeroAbility.DoubleJump) && Time.time - lastJumpTime > 0.1f;
+    }
+
+    // The same jump again from mid-air: its rising animation starts over and the afterimage trail shows.
+    private void AirJump()
+    {
+        airJumpsUsed++;
+        lastJumpPressedTime = float.NegativeInfinity;
+        lastJumpTime = Time.time;
+
+        float velocity = Mathf.Sqrt(2f * Mathf.Abs(Physics2D.gravity.y) * gravityScale * airJumpHeight);
+        rb.linearVelocity = new Vector2(rb.linearVelocity.x, velocity);
+        PlaySound(jumpSounds);
+        PlayAnimation(JumpRiseAnim, true);
+        if (TryGetComponent(out AfterimageTrail trail)) trail.Trigger();
     }
 
     private void TryJumpCut()
@@ -836,7 +881,8 @@ public class HeroController : MonoBehaviour
 
     private void AttackOrSpecial()
     {
-        if (upAttackUsesSpecial && IsLookingUp)
+        // Up + Attack throws the sub weapon. With none equipped or too few hearts, it's an ordinary attack instead.
+        if (upAttackUsesSpecial && IsLookingUp && CanThrowSubWeapon())
         {
             UseSpecialItem();
             return;
@@ -848,9 +894,15 @@ public class HeroController : MonoBehaviour
             StartAttack(airAttack, AirAttackAnim, AttackKind.Air, attackSounds);
     }
 
+    private bool CanSpecialAttack()
+    {
+        return stats.HasAbility(specialAbility) && IsGrounded && stats.Mana >= specialManaCost;
+    }
+
+    // The power attack: Special Attack button or Special Item button, once its ability is unlocked (bought at a shop).
     private void TrySpecialAttack()
     {
-        if (!stats.HasAbility(specialAbility) || !IsGrounded) return;
+        if (!CanSpecialAttack()) return;
         if (!stats.TrySpendMana(specialManaCost)) return;
 
         health.Invulnerable = true;
@@ -999,17 +1051,16 @@ public class HeroController : MonoBehaviour
             var target = other.GetComponentInParent<IDamageable>();
             if (target == null || !hitThisAttack.Add(target)) continue;
 
+            Vector2 impact = useArc
+                ? other.ClosestPoint(arcCenter)
+                : Health.OverlapCenter(new Bounds(HitboxCenter(currentAttack, Facing), currentAttack.hitboxSize), other.bounds);
+
             if (target is Health health)
-            {
-                Vector2 impact = useArc
-                    ? other.ClosestPoint(arcCenter)
-                    : Health.OverlapCenter(new Bounds(HitboxCenter(currentAttack, Facing), currentAttack.hitboxSize), other.bounds);
                 health.TakeDamage(damage, transform.position, impact);
-            }
+            else if (target is IDamageableAt precise)
+                precise.TakeDamage(damage, transform.position, impact);
             else
-            {
                 target.TakeDamage(damage, transform.position);
-            }
         }
     }
 
@@ -1044,9 +1095,24 @@ public class HeroController : MonoBehaviour
         return (Vector2)transform.position + new Vector2(settings.hitboxOffset.x * facing, settings.hitboxOffset.y);
     }
 
+    private bool CanThrowSubWeapon()
+    {
+        SubWeapon weapon = stats.EquippedSubWeapon;
+        return weapon != null && stats.Hearts >= weapon.HeartCost;
+    }
+
+    // Throws the equipped sub weapon, if there are hearts enough. No animation, so it can be thrown standing,
+    // jumping or crouching, as fast as the sub weapon's cooldown allows.
     private void UseSpecialItem()
     {
-        PlaySound(specialItemSounds);
+        SubWeapon weapon = stats.EquippedSubWeapon;
+        if (weapon == null || Time.time < nextSubWeaponTime) return;
+        if (!stats.TrySpendHearts(weapon.HeartCost)) return;
+
+        nextSubWeaponTime = Time.time + weapon.Cooldown;
+        Vector2 hand = new Vector2(box.bounds.center.x + Facing * box.bounds.extents.x, box.bounds.center.y + box.bounds.extents.y * 0.25f);
+        ThrownWeapon.Throw(weapon, hand, Facing, this);
+        PlaySound(weapon.ThrowSounds != null && weapon.ThrowSounds.Length > 0 ? weapon.ThrowSounds : specialItemSounds);
     }
 
     private void TryInteract()
@@ -1125,9 +1191,7 @@ public class HeroController : MonoBehaviour
 
     private void PlaySound(AudioClip[] clips)
     {
-        if (clips == null || clips.Length == 0) return;
-
-        AudioClip clip = clips[Random.Range(0, clips.Length)];
+        AudioClip clip = Sfx.Pick(clips);
         if (clip == null) return;
 
         sfxSource.pitch = 1f + Random.Range(-pitchVariation, pitchVariation);

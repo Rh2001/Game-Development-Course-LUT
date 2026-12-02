@@ -39,6 +39,9 @@ public static class GameSettings
     {
         Load();
 
+        // In a browser the page sets the size, and fullscreen can only start from a click.
+        if (Application.platform == RuntimePlatform.WebGLPlayer) return;
+
         if (data.resolutionWidth > 0 && data.resolutionHeight > 0)
         {
             FullScreenMode mode = data.fullscreen ? FullScreenMode.FullScreenWindow : FullScreenMode.Windowed;

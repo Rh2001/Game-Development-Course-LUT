@@ -285,7 +285,8 @@ MonoBehaviour:
   detectRadius: 7
   loseRadius: 12
   walkSpeed: 1.6
-  attackRange: 2.4
+  walkAnimationSpeed: 0.5
+  attackRange: 3.2
   attackDamage: 12
   attackDuration: 0.67
   attackHitWindow: {x: 0.25, y: 0.42}

@@ -5,22 +5,22 @@ using UnityEngine;
 [RequireComponent(typeof(SpriteRenderer))]
 public class ParallaxLayer : MonoBehaviour
 {
-    [Tooltip("How much this layer follows the camera, per axis. 0 = moves with the level (no parallax). 1 = stays fixed on screen (infinitely far, like a sky). 0.5 = half way. Negative values move faster than the level, for foreground layers in front of the hero. Keep Y lower than X so jumping doesn't make the background bob.")]
+    [Tooltip("How much this layer follows the camera, per axis.")]
     [SerializeField] private Vector2 parallax = new Vector2(0.5f, 0.2f);
 
-    [Tooltip("Repeat this layer's art endlessly to the left and right so it never runs out while scrolling. The art is this object's sprite, or, if it has none, all the sprites under it taken together.")]
+    [Tooltip("Repeat this layer's art endlessly to the left and right so it never runs out while scrolling.")]
     [SerializeField] private bool repeatHorizontally = true;
 
-    [Tooltip("Art pixels each repeated copy overlaps the one next to it. Raise it if a thin gap or line shows where the layer repeats, e.g. sprites cut from a sheet with a transparent column at their edges.")]
+    [Tooltip("Art pixels each repeated copy overlaps the one next to it.")]
     [SerializeField, Min(0)] private int repeatOverlap;
 
-    [Tooltip("Scale this layer at runtime so it always covers the camera view, whatever the screen size. Its art (this object's sprite, or all the sprites under it if it has none) is centred on the camera when the camera is at the room's centre. With parallax below 1, it is made just big enough that its edges never show anywhere inside the room's camera bounds. The layer's own X/Y position and scale are ignored while this is on (Z is kept for draw order).")]
+    [Tooltip("Scale this layer at runtime so it always covers the camera view, whatever the screen size.")]
     [SerializeField] private bool fitToCamera;
 
-    [Tooltip("Snap the layer to whole screen pixels relative to the camera, keeping the pixel art crisp while it scrolls. With Fit To Camera on, also rounds the scale up so every art pixel covers a whole number of screen pixels.")]
+    [Tooltip("Snap the layer to whole screen pixels relative to the camera, keeping the pixel art crisp while it scrolls.")]
     [SerializeField] private bool snapToPixels = true;
 
-    [Tooltip("Line the layer up at its own art instead of at the room's centre: when the camera is centred on the art, the art sits exactly where you placed it in the Scene view, so you can place it by eye. Off, the layer sits where you placed it when the camera is at the room's centre. Ignored while Fit To Camera is on.")]
+    [Tooltip("Line the layer up at its own art instead of at the room's centre: when the camera is centred on the art, the art sits exactly where you placed it in the Scene view.")]
     [SerializeField] private bool anchorAtArt;
 
     private SpriteRenderer source;

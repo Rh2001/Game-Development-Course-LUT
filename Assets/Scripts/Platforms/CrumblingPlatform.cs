@@ -16,14 +16,14 @@ public class CrumblingPlatform : MonoBehaviour
     }
 
     [Header("Timing")]
-    [Tooltip("Seconds the platform shakes after the hero steps on it before it breaks. Stepping off doesn't stop it.")]
+    [Tooltip("Seconds the platform shakes after the hero steps on it before it breaks.")]
     [SerializeField, Min(0f)] private float shakeTime = 0.8f;
 
-    [Tooltip("Seconds after breaking before the platform comes back on its own. 0 means it only comes back when the hero leaves the room, which it always does.")]
+    [Tooltip("Seconds after breaking before the platform comes back on its own.")]
     [SerializeField, Min(0f)] private float respawnTime = 4f;
 
     [Header("Shaking")]
-    [Tooltip("How far the platform jitters while shaking, in pixels. X is left and right, Y is up and down.")]
+    [Tooltip("How far the platform jitters while shaking, in pixels.")]
     [SerializeField] private Vector2Int shakePixels = new Vector2Int(1, 0);
 
     [Tooltip("How many times per second the platform jitters to a new spot while shaking.")]
@@ -33,10 +33,10 @@ public class CrumblingPlatform : MonoBehaviour
     [Tooltip("Size of the pieces the platform breaks into, in pixels.")]
     [SerializeField, Min(2)] private int pieceSize = 8;
 
-    [Tooltip("Most pieces the platform breaks into. Big platforms use bigger pieces to stay under this.")]
+    [Tooltip("Most pieces the platform breaks into.")]
     [SerializeField, Min(1)] private int maxPieces = 40;
 
-    [Tooltip("Fastest sideways speed the pieces fly apart with, in units per second. Pieces near the ends fly out the most.")]
+    [Tooltip("Fastest sideways speed the pieces fly apart with, in units per second.")]
     [SerializeField, Min(0f)] private float pieceSpread = 2f;
 
     [Tooltip("Fastest upward speed the pieces pop up with, in units per second.")]
@@ -55,26 +55,26 @@ public class CrumblingPlatform : MonoBehaviour
     [Tooltip("Seconds each piece takes to fly back into place when the platform comes back.")]
     [SerializeField, Min(0.05f)] private float rebuildTime = 0.35f;
 
-    [Tooltip("Seconds over which the pieces set off, so they arrive one after another instead of all at once.")]
+    [Tooltip("Seconds over which the pieces set off.")]
     [SerializeField, Min(0f)] private float rebuildStagger = 0.3f;
 
-    [Tooltip("How far out to the sides the pieces fly back from, in units. Pieces near the ends come from furthest out.")]
+    [Tooltip("How far out to the sides the pieces fly back from, in units.")]
     [SerializeField, Min(0f)] private float rebuildSpread = 1f;
 
-    [Tooltip("How far below the platform the pieces fly back from, in units. They never start below the floor underneath.")]
+    [Tooltip("How far below the platform the pieces fly back from, in units.")]
     [SerializeField, Min(0f)] private float rebuildDrop = 1.5f;
 
     [Header("Sound")]
-    [Tooltip("Mixer group the platform's sounds play through, so the SFX volume setting controls them. Left empty, the SFX group is used.")]
+    [Tooltip("Mixer group the platform's sounds play through.")]
     [SerializeField] private AudioMixerGroup output;
 
-    [Tooltip("Looped while the platform shakes, and while its pieces fly back together. The rebuild is only heard if the hero is in the platform's room.")]
+    [Tooltip("Looped while the platform shakes, and while its pieces fly back together.")]
     [SerializeField] private AudioClip shakeSound;
 
     [Tooltip("Volume of the shaking loop.")]
     [SerializeField, Range(0f, 1f)] private float shakeVolume = 0.7f;
 
-    [Tooltip("Played when the platform breaks. One is picked at random.")]
+    [Tooltip("Played when the platform breaks.")]
     [SerializeField] private AudioClip[] breakSounds;
 
     [Tooltip("Volume of the breaking sound.")]
@@ -379,8 +379,7 @@ public class CrumblingPlatform : MonoBehaviour
         audioSource.Stop();
         audioSource.loop = false;
         audioSource.volume = 1f;
-        if (breakSounds == null || breakSounds.Length == 0) return;
-        AudioClip clip = breakSounds[Random.Range(0, breakSounds.Length)];
+        AudioClip clip = Sfx.Pick(breakSounds);
         if (clip != null) audioSource.PlayOneShot(clip, breakVolume);
     }
 

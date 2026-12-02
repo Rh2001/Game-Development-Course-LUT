@@ -276,7 +276,8 @@ MonoBehaviour:
   deathEffectLifetime: 0.5
   corpseTime: 0.9
   wakeUpSounds: []
-  deathSounds: []
+  deathSounds:
+  - {fileID: 8300000, guid: e120ef73b1ad7ce438375d9382888dff, type: 3}
   soundVolume: 1
   dropChance: 35
   lootTable: {fileID: 0}
@@ -285,10 +286,12 @@ MonoBehaviour:
   sightRange: 12
   needsLineOfSight: 1
   fireballPrefab: {fileID: 6726033402093720278, guid: e93350ebd7029e6499174467572b7dad, type: 3}
-  castSound: {fileID: 8300000, guid: 867c22f316a55e74bb92192598da63cc, type: 3}
   castTime: 1
   releaseTime: 0.6
   castInterval: 1.6
   fireballSpeed: 14
   handOffset: {x: 1.1, y: 2}
   aimHeight: 1.2
+  castSound: {fileID: 8300000, guid: 867c22f316a55e74bb92192598da63cc, type: 3}
+  castVolume: 0.8
+  castSoundDelay: 0

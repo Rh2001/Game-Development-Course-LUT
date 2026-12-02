@@ -1,0 +1,377 @@
+fileFormatVersion: 2
+guid: 82cf3cc5b94d3a546bdedce38fc71b82
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1581531430269316108
+    second: Lich_Soul_TeleportOut_192x168_9f_0
+  - first:
+      213: -6415118289461450889
+    second: Lich_Soul_TeleportOut_192x168_9f_1
+  - first:
+      213: -8005375376467499291
+    second: Lich_Soul_TeleportOut_192x168_9f_2
+  - first:
+      213: -4962652775984061326
+    second: Lich_Soul_TeleportOut_192x168_9f_3
+  - first:
+      213: -8729738127403169302
+    second: Lich_Soul_TeleportOut_192x168_9f_4
+  - first:
+      213: 4674079260896773864
+    second: Lich_Soul_TeleportOut_192x168_9f_5
+  - first:
+      213: 6896833796879799752
+    second: Lich_Soul_TeleportOut_192x168_9f_6
+  - first:
+      213: -6177791760147740850
+    second: Lich_Soul_TeleportOut_192x168_9f_7
+  - first:
+      213: -8187350863043582548
+    second: Lich_Soul_TeleportOut_192x168_9f_8
+  - first:
+      213: 9134383965686784728
+    second: Lich_Soul_TeleportOut_192x168_9f_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Soul_TeleportOut_192x168_9f_0
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 8
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c615ed47ab2f510800000000000000
+      internalID: 1581531430269316108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_TeleportOut_192x168_9f_1
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 12
+        width: 108
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777e98c87ebe8f6a0800000000000000
+      internalID: -6415118289461450889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_TeleportOut_192x168_9f_2
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 26
+        width: 108
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6eef7628137e090800000000000000
+      internalID: -8005375376467499291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_TeleportOut_192x168_9f_3
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 44
+        width: 107
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2742ddfe79d112bb0800000000000000
+      internalID: -4962652775984061326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_TeleportOut_192x168_9f_4
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 62
+        width: 105
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae943fddc6db9d680800000000000000
+      internalID: -8729738127403169302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_TeleportOut_192x168_9f_5
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 68
+        width: 105
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6c5cdc25aadd040800000000000000
+      internalID: 4674079260896773864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_TeleportOut_192x168_9f_6
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 88
+        width: 93
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5dde91cc976bf50800000000000000
+      internalID: 6896833796879799752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_TeleportOut_192x168_9f_7
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 106
+        width: 78
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e470f002023144aa0800000000000000
+      internalID: -6177791760147740850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_TeleportOut_192x168_9f_8
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 111
+        width: 55
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5acccb4cfa06e80800000000000000
+      internalID: -8187350863043582548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_TeleportOut_192x168_9f_9
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 129
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2e8cc12d9d3ce70800000000000000
+      internalID: 9134383965686784728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Soul_TeleportOut_192x168_9f_0: 1581531430269316108
+      Lich_Soul_TeleportOut_192x168_9f_1: -6415118289461450889
+      Lich_Soul_TeleportOut_192x168_9f_2: -8005375376467499291
+      Lich_Soul_TeleportOut_192x168_9f_3: -4962652775984061326
+      Lich_Soul_TeleportOut_192x168_9f_4: -8729738127403169302
+      Lich_Soul_TeleportOut_192x168_9f_5: 4674079260896773864
+      Lich_Soul_TeleportOut_192x168_9f_6: 6896833796879799752
+      Lich_Soul_TeleportOut_192x168_9f_7: -6177791760147740850
+      Lich_Soul_TeleportOut_192x168_9f_8: -8187350863043582548
+      Lich_Soul_TeleportOut_192x168_9f_9: 9134383965686784728
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

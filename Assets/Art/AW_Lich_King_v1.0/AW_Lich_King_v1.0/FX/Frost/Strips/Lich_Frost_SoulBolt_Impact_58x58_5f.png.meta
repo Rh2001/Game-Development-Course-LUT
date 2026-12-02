@@ -1,0 +1,481 @@
+fileFormatVersion: 2
+guid: 20d4ce57eb394ac4391d86e9c2ccc738
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1771492402720349473
+    second: Lich_Frost_SoulBolt_Impact_58x58_5f_0
+  - first:
+      213: 8361866423047509562
+    second: Lich_Frost_SoulBolt_Impact_58x58_5f_1
+  - first:
+      213: -8644736966839638352
+    second: Lich_Frost_SoulBolt_Impact_58x58_5f_2
+  - first:
+      213: 4114862782065169097
+    second: Lich_Frost_SoulBolt_Impact_58x58_5f_3
+  - first:
+      213: 3594117375518148426
+    second: Lich_Frost_SoulBolt_Impact_58x58_5f_4
+  - first:
+      213: -979251993608321209
+    second: Lich_Frost_SoulBolt_Impact_58x58_5f_5
+  - first:
+      213: 6379923826560658700
+    second: Lich_Frost_SoulBolt_Impact_58x58_5f_6
+  - first:
+      213: 6990822344504225607
+    second: Lich_Frost_SoulBolt_Impact_58x58_5f_7
+  - first:
+      213: 1730736067412385577
+    second: Lich_Frost_SoulBolt_Impact_58x58_5f_8
+  - first:
+      213: 4838763065103943743
+    second: Lich_Frost_SoulBolt_Impact_58x58_5f_9
+  - first:
+      213: 1632486333435790759
+    second: Lich_Frost_SoulBolt_Impact_58x58_5f_10
+  - first:
+      213: 7366326652534228246
+    second: Lich_Frost_SoulBolt_Impact_58x58_5f_11
+  - first:
+      213: -6285828976952367261
+    second: Lich_Frost_SoulBolt_Impact_58x58_5f_12
+  - first:
+      213: -7567370850348226558
+    second: Lich_Frost_SoulBolt_Impact_58x58_5f_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Frost_SoulBolt_Impact_58x58_5f_0
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 13
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d137a54fa959810800000000000000
+      internalID: 1771492402720349473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SoulBolt_Impact_58x58_5f_1
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 10
+        width: 50
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36530d65315b0470800000000000000
+      internalID: 8361866423047509562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SoulBolt_Impact_58x58_5f_2
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 5
+        width: 54
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6e5dac789b70880800000000000000
+      internalID: -8644736966839638352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SoulBolt_Impact_58x58_5f_3
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 32
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2587816edea1930800000000000000
+      internalID: 4114862782065169097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SoulBolt_Impact_58x58_5f_4
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 41
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4781d8e5bed0e130800000000000000
+      internalID: 3594117375518148426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SoulBolt_Impact_58x58_5f_5
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 17
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7470267008ff862f0800000000000000
+      internalID: -979251993608321209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SoulBolt_Impact_58x58_5f_6
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 18
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0de2300bea0a8850800000000000000
+      internalID: 6379923826560658700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SoulBolt_Impact_58x58_5f_7
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 29
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fa90422e3640160800000000000000
+      internalID: 6990822344504225607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SoulBolt_Impact_58x58_5f_8
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 24
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f5212984fc40810800000000000000
+      internalID: 1730736067412385577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SoulBolt_Impact_58x58_5f_9
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 9
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f380dcfee5db62340800000000000000
+      internalID: 4838763065103943743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SoulBolt_Impact_58x58_5f_10
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 20
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5ce15cba1c7a610800000000000000
+      internalID: 1632486333435790759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SoulBolt_Impact_58x58_5f_11
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 13
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6158bcfdf037a3660800000000000000
+      internalID: 7366326652534228246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SoulBolt_Impact_58x58_5f_12
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 6
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367a5e569df34c8a0800000000000000
+      internalID: -6285828976952367261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SoulBolt_Impact_58x58_5f_13
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 10
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20829552e4c4bf690800000000000000
+      internalID: -7567370850348226558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Frost_SoulBolt_Impact_58x58_5f_0: 1771492402720349473
+      Lich_Frost_SoulBolt_Impact_58x58_5f_1: 8361866423047509562
+      Lich_Frost_SoulBolt_Impact_58x58_5f_10: 1632486333435790759
+      Lich_Frost_SoulBolt_Impact_58x58_5f_11: 7366326652534228246
+      Lich_Frost_SoulBolt_Impact_58x58_5f_12: -6285828976952367261
+      Lich_Frost_SoulBolt_Impact_58x58_5f_13: -7567370850348226558
+      Lich_Frost_SoulBolt_Impact_58x58_5f_2: -8644736966839638352
+      Lich_Frost_SoulBolt_Impact_58x58_5f_3: 4114862782065169097
+      Lich_Frost_SoulBolt_Impact_58x58_5f_4: 3594117375518148426
+      Lich_Frost_SoulBolt_Impact_58x58_5f_5: -979251993608321209
+      Lich_Frost_SoulBolt_Impact_58x58_5f_6: 6379923826560658700
+      Lich_Frost_SoulBolt_Impact_58x58_5f_7: 6990822344504225607
+      Lich_Frost_SoulBolt_Impact_58x58_5f_8: 1730736067412385577
+      Lich_Frost_SoulBolt_Impact_58x58_5f_9: 4838763065103943743
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

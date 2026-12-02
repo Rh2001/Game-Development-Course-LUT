@@ -14,11 +14,11 @@ public class LootTable : ScriptableObject
         [Tooltip("The pickup that drops.")]
         public ItemPickup pickup;
 
-        [Tooltip("Chance this is the pickup that drops, once the enemy's own Drop Chance has passed, in percent. If the chances don't add up to 100 they're scaled to fit, so a drop always gives exactly one pickup.")]
+        [Tooltip("Chance this is the pickup that drops, once the enemy's own Drop Chance has passed, in percent.")]
         [Range(0f, 100f)] public float chance;
     }
 
-    [Tooltip("What drops once an enemy's Drop Chance passes. Exactly one of these is picked, using the chances below.")]
+    [Tooltip("What drops once an enemy's Drop Chance passes.")]
     [SerializeField] private List<Drop> drops = new List<Drop>();
 
     private static LootTable defaultTable;

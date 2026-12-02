@@ -63,3 +63,10 @@ MonoBehaviour:
   framesPerSecond: 50
   heavyHitShare: 0.25
   sortingOrder: 50
+  enemyHitSounds:
+  - {fileID: 8300000, guid: e461efcacc1c9b74abbc6fd70ac6f3af, type: 3}
+  heroHitSounds:
+  - {fileID: 8300000, guid: bdfcb6c6a2a0bff40a401c5e4b731330, type: 3}
+  soundVolume: 0.8
+  pitchVariation: 0.08
+  heavyPitch: 0.85

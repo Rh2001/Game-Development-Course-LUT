@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: 880fa1ad98129264fa0f3e6c398203d6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8388838186106610475
+    second: Lich_Frost_Summon_208x168_13f_0
+  - first:
+      213: -5316805601800378521
+    second: Lich_Frost_Summon_208x168_13f_1
+  - first:
+      213: 479672686448806290
+    second: Lich_Frost_Summon_208x168_13f_2
+  - first:
+      213: -2458913466325819255
+    second: Lich_Frost_Summon_208x168_13f_3
+  - first:
+      213: 6063485641766135378
+    second: Lich_Frost_Summon_208x168_13f_4
+  - first:
+      213: 7028234984816183385
+    second: Lich_Frost_Summon_208x168_13f_5
+  - first:
+      213: -5106957085738494237
+    second: Lich_Frost_Summon_208x168_13f_6
+  - first:
+      213: -3189044197878181397
+    second: Lich_Frost_Summon_208x168_13f_7
+  - first:
+      213: -1212101075471137880
+    second: Lich_Frost_Summon_208x168_13f_8
+  - first:
+      213: -4442597088848274021
+    second: Lich_Frost_Summon_208x168_13f_9
+  - first:
+      213: 7551926863332129797
+    second: Lich_Frost_Summon_208x168_13f_10
+  - first:
+      213: 7322972478396385886
+    second: Lich_Frost_Summon_208x168_13f_11
+  - first:
+      213: -6570292157817157797
+    second: Lich_Frost_Summon_208x168_13f_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Frost_Summon_208x168_13f_0
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 8
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dc12ee9d1cd49b80800000000000000
+      internalID: -8388838186106610475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Summon_208x168_13f_1
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 8
+        width: 105
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767a1ec8979e636b0800000000000000
+      internalID: -5316805601800378521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Summon_208x168_13f_2
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 8
+        width: 99
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2990d3454c328a600800000000000000
+      internalID: 479672686448806290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Summon_208x168_13f_3
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 9
+        width: 99
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 980a932fa3f20edd0800000000000000
+      internalID: -2458913466325819255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Summon_208x168_13f_4
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 10
+        width: 99
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256e622c014d52450800000000000000
+      internalID: 6063485641766135378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Summon_208x168_13f_5
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 8
+        width: 107
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95801f34b7e498160800000000000000
+      internalID: 7028234984816183385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Summon_208x168_13f_6
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 5
+        width: 106
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6946d96917029b0800000000000000
+      internalID: -5106957085738494237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Summon_208x168_13f_7
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 4
+        width: 106
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be15374c23d3eb3d0800000000000000
+      internalID: -3189044197878181397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Summon_208x168_13f_8
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 5
+        width: 106
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a38cac6e70cd2fe0800000000000000
+      internalID: -1212101075471137880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Summon_208x168_13f_9
+      rect:
+        serializedVersion: 2
+        x: 1919
+        y: 8
+        width: 107
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d930f4c79b852c0800000000000000
+      internalID: -4442597088848274021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Summon_208x168_13f_10
+      rect:
+        serializedVersion: 2
+        x: 2127
+        y: 9
+        width: 107
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c34aa6875ddc860800000000000000
+      internalID: 7551926863332129797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Summon_208x168_13f_11
+      rect:
+        serializedVersion: 2
+        x: 2332
+        y: 9
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a47ca9bac60a560800000000000000
+      internalID: 7322972478396385886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Summon_208x168_13f_12
+      rect:
+        serializedVersion: 2
+        x: 2541
+        y: 8
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5706c6e712a1d4a0800000000000000
+      internalID: -6570292157817157797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Frost_Summon_208x168_13f_0: -8388838186106610475
+      Lich_Frost_Summon_208x168_13f_1: -5316805601800378521
+      Lich_Frost_Summon_208x168_13f_10: 7551926863332129797
+      Lich_Frost_Summon_208x168_13f_11: 7322972478396385886
+      Lich_Frost_Summon_208x168_13f_12: -6570292157817157797
+      Lich_Frost_Summon_208x168_13f_2: 479672686448806290
+      Lich_Frost_Summon_208x168_13f_3: -2458913466325819255
+      Lich_Frost_Summon_208x168_13f_4: 6063485641766135378
+      Lich_Frost_Summon_208x168_13f_5: 7028234984816183385
+      Lich_Frost_Summon_208x168_13f_6: -5106957085738494237
+      Lich_Frost_Summon_208x168_13f_7: -3189044197878181397
+      Lich_Frost_Summon_208x168_13f_8: -1212101075471137880
+      Lich_Frost_Summon_208x168_13f_9: -4442597088848274021
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: 0ef4e10acb782f14986cbabaa8584a08
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8042445431081077330
+    second: Lich_Shadow_StaffSweep_272x168_15f_0
+  - first:
+      213: 2171364462789867614
+    second: Lich_Shadow_StaffSweep_272x168_15f_1
+  - first:
+      213: -8483318406214314287
+    second: Lich_Shadow_StaffSweep_272x168_15f_2
+  - first:
+      213: 7230264470097305571
+    second: Lich_Shadow_StaffSweep_272x168_15f_3
+  - first:
+      213: -635205339371916482
+    second: Lich_Shadow_StaffSweep_272x168_15f_4
+  - first:
+      213: -1759004719204995631
+    second: Lich_Shadow_StaffSweep_272x168_15f_5
+  - first:
+      213: -3593354399104219431
+    second: Lich_Shadow_StaffSweep_272x168_15f_6
+  - first:
+      213: 2890399423507341237
+    second: Lich_Shadow_StaffSweep_272x168_15f_7
+  - first:
+      213: 8279343643391828115
+    second: Lich_Shadow_StaffSweep_272x168_15f_8
+  - first:
+      213: -1696473533478176010
+    second: Lich_Shadow_StaffSweep_272x168_15f_9
+  - first:
+      213: -6198637400283381260
+    second: Lich_Shadow_StaffSweep_272x168_15f_10
+  - first:
+      213: 8547997672079995797
+    second: Lich_Shadow_StaffSweep_272x168_15f_11
+  - first:
+      213: -6569605501461608424
+    second: Lich_Shadow_StaffSweep_272x168_15f_12
+  - first:
+      213: 2709667840727098999
+    second: Lich_Shadow_StaffSweep_272x168_15f_13
+  - first:
+      213: -433800297934592727
+    second: Lich_Shadow_StaffSweep_272x168_15f_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Shadow_StaffSweep_272x168_15f_0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 63
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a0d0542818c9f60800000000000000
+      internalID: 8042445431081077330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_StaffSweep_272x168_15f_1
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 0
+        width: 46
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e583f7a797c322e10800000000000000
+      internalID: 2171364462789867614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_StaffSweep_272x168_15f_2
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 0
+        width: 46
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d610192bd2354a80800000000000000
+      internalID: -8483318406214314287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_StaffSweep_272x168_15f_3
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 0
+        width: 49
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef174c5a3f075460800000000000000
+      internalID: 7230264470097305571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_StaffSweep_272x168_15f_4
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 0
+        width: 49
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e333e4bfb1c4f27f0800000000000000
+      internalID: -635205339371916482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_StaffSweep_272x168_15f_5
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 0
+        width: 49
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddec890782c697e0800000000000000
+      internalID: -1759004719204995631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_StaffSweep_272x168_15f_6
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 0
+        width: 48
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d64e416637d12ec0800000000000000
+      internalID: -3593354399104219431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_StaffSweep_272x168_15f_7
+      rect:
+        serializedVersion: 2
+        x: 1965
+        y: 0
+        width: 48
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf162136f2cc1820800000000000000
+      internalID: 2890399423507341237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_StaffSweep_272x168_15f_8
+      rect:
+        serializedVersion: 2
+        x: 2242
+        y: 0
+        width: 48
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39022c58d2326e270800000000000000
+      internalID: 8279343643391828115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_StaffSweep_272x168_15f_9
+      rect:
+        serializedVersion: 2
+        x: 2513
+        y: 0
+        width: 48
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa7e224f4ae478e0800000000000000
+      internalID: -1696473533478176010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_StaffSweep_272x168_15f_10
+      rect:
+        serializedVersion: 2
+        x: 2790
+        y: 0
+        width: 61
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f188a050240af9a0800000000000000
+      internalID: -6198637400283381260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_StaffSweep_272x168_15f_11
+      rect:
+        serializedVersion: 2
+        x: 3061
+        y: 0
+        width: 61
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593b131f79690a670800000000000000
+      internalID: 8547997672079995797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_StaffSweep_272x168_15f_12
+      rect:
+        serializedVersion: 2
+        x: 3331
+        y: 0
+        width: 59
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818cdea8a9214d4a0800000000000000
+      internalID: -6569605501461608424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_StaffSweep_272x168_15f_13
+      rect:
+        serializedVersion: 2
+        x: 3601
+        y: 0
+        width: 61
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776a6d17b8caa9520800000000000000
+      internalID: 2709667840727098999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_StaffSweep_272x168_15f_14
+      rect:
+        serializedVersion: 2
+        x: 3872
+        y: 0
+        width: 63
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 925662a6de4daf9f0800000000000000
+      internalID: -433800297934592727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Shadow_StaffSweep_272x168_15f_0: 8042445431081077330
+      Lich_Shadow_StaffSweep_272x168_15f_1: 2171364462789867614
+      Lich_Shadow_StaffSweep_272x168_15f_10: -6198637400283381260
+      Lich_Shadow_StaffSweep_272x168_15f_11: 8547997672079995797
+      Lich_Shadow_StaffSweep_272x168_15f_12: -6569605501461608424
+      Lich_Shadow_StaffSweep_272x168_15f_13: 2709667840727098999
+      Lich_Shadow_StaffSweep_272x168_15f_14: -433800297934592727
+      Lich_Shadow_StaffSweep_272x168_15f_2: -8483318406214314287
+      Lich_Shadow_StaffSweep_272x168_15f_3: 7230264470097305571
+      Lich_Shadow_StaffSweep_272x168_15f_4: -635205339371916482
+      Lich_Shadow_StaffSweep_272x168_15f_5: -1759004719204995631
+      Lich_Shadow_StaffSweep_272x168_15f_6: -3593354399104219431
+      Lich_Shadow_StaffSweep_272x168_15f_7: 2890399423507341237
+      Lich_Shadow_StaffSweep_272x168_15f_8: 8279343643391828115
+      Lich_Shadow_StaffSweep_272x168_15f_9: -1696473533478176010
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

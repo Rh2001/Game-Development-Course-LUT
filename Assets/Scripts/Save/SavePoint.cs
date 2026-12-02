@@ -6,12 +6,12 @@ public class SavePoint : MonoBehaviour, IInteractable
 {
     [SerializeField] private int slot;
 
-    [Tooltip("The room this save point is in. Continuing from this save puts the hero back in it. Leave empty to use whichever room the hero is in when saving.")]
+    [Tooltip("The room this save point is in.")]
     [SerializeField] private Room room;
 
     [SerializeField] private bool restoreHero = true;
 
-    [Tooltip("Ask the player to confirm before saving. When off, interacting saves straight away.")]
+    [Tooltip("Ask the player to confirm before saving.")]
     [SerializeField] private bool askFirst = true;
 
     [Tooltip("Question shown in the save prompt.")]
@@ -23,7 +23,7 @@ public class SavePoint : MonoBehaviour, IInteractable
     [Tooltip("Shown in the item pickup popup if the save file couldn't be written.")]
     [SerializeField] private string failedMessage = "Save failed";
 
-    [Tooltip("Played when progress is saved. One is picked at random if there are several.")]
+    [Tooltip("Played when progress is saved.")]
     [SerializeField] private AudioClip[] saveSounds;
 
     [Tooltip("Volume of the save sound.")]
@@ -83,9 +83,7 @@ public class SavePoint : MonoBehaviour, IInteractable
 
     private void PlaySaveSound()
     {
-        if (saveSounds == null || saveSounds.Length == 0) return;
-
-        AudioClip clip = saveSounds[Random.Range(0, saveSounds.Length)];
+        AudioClip clip = Sfx.Pick(saveSounds);
         if (clip == null) return;
 
         if (audioSource == null)

@@ -44,6 +44,9 @@ public class Health : MonoBehaviour, IDamageable
 
     private float invincibleUntil;
 
+    // The part of fixed damage below a whole point, kept until it adds up to one, e.g. 3.5 per hit deals 3, 4, 3, 4.
+    private float fixedDamageCarry;
+
     private void Awake()
     {
         Current = maxHealth;
@@ -78,6 +81,32 @@ public class Health : MonoBehaviour, IDamageable
         LastDamage = damage;
         Current = Mathf.Max(Current - damage, 0);
         invincibleUntil = Time.time + invincibilityTime;
+
+        Changed?.Invoke(Current, maxHealth);
+        AnyHit?.Invoke(this, impactPoint ?? NearestPoint(sourcePosition));
+        Damaged?.Invoke(sourcePosition);
+        if (IsDead) Died?.Invoke();
+    }
+
+    // A hit that always does this much, e.g. a sub weapon: defense doesn't reduce it, and it lands even during the
+    // short invincibility after another hit, so rapid throws all count. Fractions carry over to the next hit.
+    public void TakeFixedDamage(float amount, Vector2 sourcePosition, Vector2? impactPoint)
+    {
+        if (amount <= 0f || IsDead || Invulnerable) return;
+        if (BlockFacing != 0 && (sourcePosition.x - transform.position.x) * BlockFacing >= 0f)
+        {
+            Blocked?.Invoke(sourcePosition);
+            return;
+        }
+
+        float total = amount + fixedDamageCarry;
+        int damage = Mathf.FloorToInt(total + 0.0001f);
+        fixedDamageCarry = total - damage;
+        if (damage <= 0) return;
+
+        LastDamage = damage;
+        Current = Mathf.Max(Current - damage, 0);
+        invincibleUntil = Mathf.Max(invincibleUntil, Time.time + invincibilityTime);
 
         Changed?.Invoke(Current, maxHealth);
         AnyHit?.Invoke(this, impactPoint ?? NearestPoint(sourcePosition));

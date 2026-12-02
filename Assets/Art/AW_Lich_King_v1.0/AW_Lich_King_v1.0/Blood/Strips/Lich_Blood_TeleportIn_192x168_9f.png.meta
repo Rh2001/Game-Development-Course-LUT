@@ -1,0 +1,387 @@
+fileFormatVersion: 2
+guid: f5e13e86231a5f743a458973cddc1b54
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8481085165569193035
+    second: Lich_Blood_TeleportIn_192x168_9f_0
+  - first:
+      213: -6512744917767508231
+    second: Lich_Blood_TeleportIn_192x168_9f_1
+  - first:
+      213: 593017870109249396
+    second: Lich_Blood_TeleportIn_192x168_9f_2
+  - first:
+      213: -5374996870243454052
+    second: Lich_Blood_TeleportIn_192x168_9f_3
+  - first:
+      213: 210076423010402713
+    second: Lich_Blood_TeleportIn_192x168_9f_4
+  - first:
+      213: -8633527193546787917
+    second: Lich_Blood_TeleportIn_192x168_9f_5
+  - first:
+      213: -590429497103542884
+    second: Lich_Blood_TeleportIn_192x168_9f_6
+  - first:
+      213: -2423140431021893348
+    second: Lich_Blood_TeleportIn_192x168_9f_7
+  - first:
+      213: -7135428477705953896
+    second: Lich_Blood_TeleportIn_192x168_9f_8
+  - first:
+      213: -2212420436193090116
+    second: Lich_Blood_TeleportIn_192x168_9f_9
+  - first:
+      213: 5130290333333391280
+    second: Lich_Blood_TeleportIn_192x168_9f_10
+  - first:
+      213: -3883065628579880419
+    second: Lich_Blood_TeleportIn_192x168_9f_11
+  - first:
+      213: 3563678043983816824
+    second: Lich_Blood_TeleportIn_192x168_9f_12
+  - first:
+      213: 136897802076591365
+    second: Lich_Blood_TeleportIn_192x168_9f_13
+  - first:
+      213: 680847454019860609
+    second: Lich_Blood_TeleportIn_192x168_9f_14
+  - first:
+      213: 7150768702118158034
+    second: Lich_Blood_TeleportIn_192x168_9f_15
+  - first:
+      213: 1104517986585367578
+    second: Lich_Blood_TeleportIn_192x168_9f_16
+  - first:
+      213: 1973232659620265894
+    second: Lich_Blood_TeleportIn_192x168_9f_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Blood_TeleportIn_192x168_9f_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbc9640af12d4a80800000000000000
+      internalID: -8481085165569193035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_TeleportIn_192x168_9f_5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9feacb7d0051e95a0800000000000000
+      internalID: -6512744917767508231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_TeleportIn_192x168_9f_8
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f02556c92da3800800000000000000
+      internalID: 593017870109249396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_TeleportIn_192x168_9f_4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878a381cc4ab47130800000000000000
+      internalID: 3563678043983816824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_TeleportIn_192x168_9f_6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5059e4f53db56e100800000000000000
+      internalID: 136897802076591365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_TeleportIn_192x168_9f_7
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1883513f62bd27900800000000000000
+      internalID: 680847454019860609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_TeleportIn_192x168_9f_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dedbb88f32ac3360800000000000000
+      internalID: 7150768702118158034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_TeleportIn_192x168_9f_2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14537eb149045f00800000000000000
+      internalID: 1104517986585367578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_TeleportIn_192x168_9f_3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af7dd736a4526b10800000000000000
+      internalID: 1973232659620265894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bf93d5063d8583b4a92fe71a79d7c194
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Blood_TeleportIn_192x168_9f_0: -8481085165569193035
+      Lich_Blood_TeleportIn_192x168_9f_1: -6512744917767508231
+      Lich_Blood_TeleportIn_192x168_9f_10: 5130290333333391280
+      Lich_Blood_TeleportIn_192x168_9f_11: -3883065628579880419
+      Lich_Blood_TeleportIn_192x168_9f_12: 3563678043983816824
+      Lich_Blood_TeleportIn_192x168_9f_13: 136897802076591365
+      Lich_Blood_TeleportIn_192x168_9f_14: 680847454019860609
+      Lich_Blood_TeleportIn_192x168_9f_15: 7150768702118158034
+      Lich_Blood_TeleportIn_192x168_9f_16: 1104517986585367578
+      Lich_Blood_TeleportIn_192x168_9f_17: 1973232659620265894
+      Lich_Blood_TeleportIn_192x168_9f_2: 593017870109249396
+      Lich_Blood_TeleportIn_192x168_9f_3: -5374996870243454052
+      Lich_Blood_TeleportIn_192x168_9f_4: 210076423010402713
+      Lich_Blood_TeleportIn_192x168_9f_5: -8633527193546787917
+      Lich_Blood_TeleportIn_192x168_9f_6: -590429497103542884
+      Lich_Blood_TeleportIn_192x168_9f_7: -2423140431021893348
+      Lich_Blood_TeleportIn_192x168_9f_8: -7135428477705953896
+      Lich_Blood_TeleportIn_192x168_9f_9: -2212420436193090116
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

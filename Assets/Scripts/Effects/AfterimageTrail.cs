@@ -3,19 +3,19 @@ using UnityEngine;
 public class AfterimageTrail : MonoBehaviour
 {
     [Header("Ghosts")]
-    [Tooltip("How many ghost copies follow the character. More ghosts make a longer trail.")]
+    [Tooltip("How many ghost copies follow the character.")]
     [SerializeField, Range(1, 12)] private int ghostCount = 5;
 
-    [Tooltip("Seconds between each ghost. Each ghost shows where the character was this much earlier than the one in front of it. Higher values stretch the trail out.")]
+    [Tooltip("Seconds between each ghost.")]
     [SerializeField] private float ghostSpacing = 0.04f;
 
-    [Tooltip("Colour the ghosts are tinted. Alpha is ignored; use Start Alpha instead.")]
+    [Tooltip("Colour the ghosts are tinted.")]
     [SerializeField] private Color tint = new Color(0.55f, 0.35f, 1f, 1f);
 
-    [Tooltip("Opacity of the ghost closest to the character. Ghosts further back fade out evenly from this value.")]
+    [Tooltip("Opacity of the ghost closest to the character.")]
     [SerializeField, Range(0f, 1f)] private float startAlpha = 0.6f;
 
-    [Tooltip("Optional material for the ghosts, for example an additive material for a glow. Leave empty to use the character's own material.")]
+    [Tooltip("Optional material for the ghosts, for example an additive material for a glow.")]
     [SerializeField] private Material ghostMaterial;
 
     [Header("Trigger")]
@@ -28,31 +28,31 @@ public class AfterimageTrail : MonoBehaviour
     [Tooltip("Show the trail when the character leaves the ground going up.")]
     [SerializeField] private bool triggerOnJump = true;
 
-    [Tooltip("Show the trail once the character has been falling for at least Min Fall Distance. It stays on for the rest of the fall.")]
+    [Tooltip("Show the trail once the character has been falling for at least Min Fall Distance.")]
     [SerializeField] private bool triggerOnFall = true;
 
-    [Tooltip("Keep the trail on for as long as the character runs at top speed during one of the Top Speed States, e.g. the water priestess surfing.")]
+    [Tooltip("Keep the trail on for as long as the character runs at top speed during one of the Top Speed States.")]
     [SerializeField] private bool triggerOnTopSpeed;
 
-    [Tooltip("How close to the character's top running speed counts as top speed. 0.95 means 95% of it.")]
+    [Tooltip("How close to the character's top running speed counts as top speed.")]
     [SerializeField, Range(0.5f, 1f)] private float topSpeedFraction = 0.95f;
 
-    [Tooltip("Animator states in which top speed shows the trail. Leave empty for any state.")]
+    [Tooltip("Animator states in which top speed shows the trail.")]
     [SerializeField] private string[] topSpeedStates = { "Surf" };
 
-    [Tooltip("Seconds the trail stays fully visible after a trigger. Triggering again restarts this timer.")]
+    [Tooltip("Seconds the trail stays fully visible after a trigger.")]
     [SerializeField] private float activeTime = 0.35f;
 
     [Tooltip("Seconds the trail takes to fade away after Active Time runs out.")]
     [SerializeField] private float fadeTime = 0.2f;
 
-    [Tooltip("Horizontal speed (units per second) that counts as moving, for the Move trigger.")]
+    [Tooltip("Horizontal speed that counts as moving, for the Move trigger.")]
     [SerializeField] private float moveThreshold = 0.5f;
 
-    [Tooltip("Vertical speed (units per second) that counts as rising or falling, for the Jump and Fall triggers. Raise it to ignore small hops.")]
+    [Tooltip("Vertical speed that counts as rising or falling, for the Jump and Fall triggers.")]
     [SerializeField] private float verticalThreshold = 1f;
 
-    [Tooltip("How far (in units) the character must fall before the Fall trigger shows the trail. A normal jump falls about 4 units.")]
+    [Tooltip("How far the character must fall before the Fall trigger shows the trail, in units.")]
     [SerializeField] private float minFallDistance = 5f;
 
     private struct Sample
@@ -94,6 +94,12 @@ public class AfterimageTrail : MonoBehaviour
         for (int i = 0; i < topSpeedStates.Length; i++) topSpeedHashes[i] = Animator.StringToHash(topSpeedStates[i]);
         lastFlip = source.flipX;
         CreateGhosts();
+    }
+
+    // Shows the trail now, for Active Time, whatever the triggers below say. E.g. a double jump.
+    public void Trigger()
+    {
+        activeUntil = Time.time + activeTime;
     }
 
     public void Clear()

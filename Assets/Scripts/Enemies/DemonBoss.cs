@@ -9,17 +9,17 @@ public class DemonBoss : Enemy
     private enum Attack { Claw, Breath, Charge }
 
     [Header("Waking")]
-    [Tooltip("How close (in units) the hero has to come before the demon wakes up. Yellow circle when selected.")]
+    [Tooltip("How close the hero has to come before the demon wakes up, in units.")]
     [SerializeField] private float wakeRadius = 11f;
 
-    [Tooltip("How far (in units) the demon bobs up and down while dormant.")]
+    [Tooltip("How far the demon bobs up and down while dormant, in units.")]
     [SerializeField] private float dormantBob = 0.3f;
 
     [Header("Circling")]
-    [Tooltip("Closest and furthest (in units) the demon circles from the hero. Cyan circles when selected.")]
+    [Tooltip("Closest and furthest the demon circles from the hero, in units.")]
     [SerializeField] private Vector2 orbitRadius = new Vector2(4f, 7f);
 
-    [Tooltip("How fast it circles, in degrees per second. A new speed in this range is picked every few moments.")]
+    [Tooltip("How fast it circles, in degrees per second.")]
     [SerializeField] private Vector2 orbitSpeed = new Vector2(50f, 130f);
 
     [Tooltip("Chance, each time it changes speed, that it also reverses direction.")]
@@ -28,10 +28,10 @@ public class DemonBoss : Enemy
     [Tooltip("Seconds between speed and distance changes.")]
     [SerializeField] private Vector2 changeInterval = new Vector2(0.6f, 1.6f);
 
-    [Tooltip("How far (in units) random wobble pushes it off the circle.")]
+    [Tooltip("How far random wobble pushes it off the circle, in units.")]
     [SerializeField] private float wobble = 1.2f;
 
-    [Tooltip("Lowest the demon goes, in units above the hero's middle, so it doesn't sink into the floor.")]
+    [Tooltip("Lowest the demon goes, in units above the hero's middle.")]
     [SerializeField] private float minHeightAboveHero = 1f;
 
     [Tooltip("Top flying speed, in units per second.")]
@@ -40,13 +40,13 @@ public class DemonBoss : Enemy
     [Tooltip("How quickly it changes speed and direction, in units per second squared.")]
     [SerializeField] private float acceleration = 18f;
 
-    [Tooltip("Seconds it circles before attacking. A new value in this range is picked each time.")]
+    [Tooltip("Seconds it circles before attacking.")]
     [SerializeField] private Vector2 circleTime = new Vector2(2.5f, 5f);
 
     [Tooltip("Chance the next attack is the fire breath instead of the claw lunge.")]
     [SerializeField, Range(0f, 1f)] private float breathChance = 0.35f;
 
-    [Tooltip("Chance the next attack is the low ground charge. Whatever is left after the breath and charge chances goes to the claw lunge.")]
+    [Tooltip("Chance the next attack is the low ground charge.")]
     [SerializeField, Range(0f, 1f)] private float chargeChance = 0.3f;
 
     [Header("Approach")]
@@ -57,7 +57,7 @@ public class DemonBoss : Enemy
     [SerializeField] private float approachTimeout = 2f;
 
     [Header("Claw Lunge")]
-    [Tooltip("Where it starts the lunge from, in units from the hero's middle (x away from the hero, y above).")]
+    [Tooltip("Where it starts the lunge from, in units from the hero's middle.")]
     [SerializeField] private Vector2 clawStart = new Vector2(3f, 1f);
 
     [Tooltip("Damage the claws deal.")]
@@ -72,17 +72,17 @@ public class DemonBoss : Enemy
     [Tooltip("Seconds into the claw animation when it lunges and its claws hurt.")]
     [SerializeField] private Vector2 clawWindow = new Vector2(0.17f, 0.5f);
 
-    [Tooltip("Centre of the claws' reach, in units from the demon's middle, for a demon facing right. Red box when selected.")]
+    [Tooltip("Centre of the claws' reach, in units from the demon's middle, for a demon facing right.")]
     [SerializeField] private Vector2 clawOffset = new Vector2(1.5f, -0.5f);
 
     [Tooltip("Size of the claws' reach, in units.")]
     [SerializeField] private Vector2 clawSize = new Vector2(4f, 4.5f);
 
     [Header("Fire Breath")]
-    [Tooltip("Where it breathes from, in units from the hero's middle (x away from the hero, y above).")]
+    [Tooltip("Where it breathes from, in units from the hero's middle.")]
     [SerializeField] private Vector2 breathStart = new Vector2(5f, 2.5f);
 
-    [Tooltip("Damage each time the fire catches the hero. The hero's own invincibility after a hit spaces these out.")]
+    [Tooltip("Damage each time the fire catches the hero.")]
     [SerializeField] private int breathDamage = 8;
 
     [Tooltip("Length of the whole breath animation, in seconds.")]
@@ -91,33 +91,33 @@ public class DemonBoss : Enemy
     [Tooltip("Seconds into the breath animation when the fire starts and stops.")]
     [SerializeField] private Vector2 breathWindow = new Vector2(0.7f, 1.7f);
 
-    [Tooltip("Centre of the fire's area, in units from the demon's middle, for a demon facing right. Orange box when selected.")]
+    [Tooltip("Centre of the fire's area, in units from the demon's middle, for a demon facing right.")]
     [SerializeField] private Vector2 breathOffset = new Vector2(4.8f, -0.6f);
 
-    [Tooltip("Size of the fire's area, in units. This is the large area of effect: bigger than the drawn flames.")]
+    [Tooltip("Size of the fire's area, in units.")]
     [SerializeField] private Vector2 breathSize = new Vector2(8.5f, 6f);
 
     [Header("Boss Sounds")]
-    [Tooltip("Looped for as long as the demon is alive, e.g. wings flapping. Leave empty for silence.")]
+    [Tooltip("Looped for as long as the demon is alive.")]
     [SerializeField] private AudioClip wingFlapSound;
 
     [Tooltip("Volume of the wing flap loop.")]
     [SerializeField, Range(0f, 1f)] private float wingFlapVolume = 0.6f;
 
-    [Tooltip("Played when the fire starts coming out. One is picked at random if there are several.")]
+    [Tooltip("Played when the fire starts coming out.")]
     [SerializeField] private AudioClip[] fireBreathSounds;
 
     [Tooltip("Volume of the fire breath sound.")]
     [SerializeField, Range(0f, 1f)] private float fireBreathVolume = 1f;
 
     [Header("Ground Charge")]
-    [Tooltip("How far to the side of the hero (in units) it lines up before charging.")]
+    [Tooltip("How far to the side of the hero it lines up before charging, in units.")]
     [SerializeField] private float chargeDistance = 9f;
 
-    [Tooltip("Height of the demon's middle above the floor while it hovers low and charges, in units. Its cloak should just clear the ground.")]
+    [Tooltip("Height of the demon's middle above the floor while it hovers low and charges, in units.")]
     [SerializeField] private float chargeHoverHeight = 2.6f;
 
-    [Tooltip("Seconds it hovers in place, flashing, before it charges. This is the player's warning.")]
+    [Tooltip("Seconds it hovers in place, flashing, before it charges.")]
     [SerializeField] private float chargeWindup = 0.8f;
 
     [Tooltip("Colour it pulses while winding up the charge.")]
@@ -126,16 +126,16 @@ public class DemonBoss : Enemy
     [Tooltip("Speed of the charge, in units per second.")]
     [SerializeField] private float chargeSpeed = 14f;
 
-    [Tooltip("How far past its starting point the charge carries it, in units. Twice the line-up distance takes it out the other side of the hero.")]
+    [Tooltip("How far past its starting point the charge carries it, in units.")]
     [SerializeField] private float chargeTravel = 18f;
 
     [Tooltip("Damage the charge deals.")]
     [SerializeField] private int chargeDamage = 12;
 
-    [Tooltip("Centre of the area that hurts during the charge, in units from the demon's middle, for a demon facing right. Only its lower body hurts, so the hero can jump over it. Magenta box when selected.")]
+    [Tooltip("Centre of the area that hurts during the charge, in units from the demon's middle, for a demon facing right.")]
     [SerializeField] private Vector2 chargeOffset = new Vector2(0.5f, -1.6f);
 
-    [Tooltip("Size of the area that hurts during the charge, in units. Keep it low (about 2 tall) so a jump clears it.")]
+    [Tooltip("Size of the area that hurts during the charge, in units.")]
     [SerializeField] private Vector2 chargeSize = new Vector2(3f, 2f);
 
     [Header("Recover")]
@@ -143,16 +143,16 @@ public class DemonBoss : Enemy
     [SerializeField] private float recoverTime = 0.7f;
 
     [Header("Death")]
-    [Tooltip("Frames of the flame burst that engulfs the demon when it dies. Filled in by Tools > Enemies > Build Demon Boss Assets.")]
+    [Tooltip("Frames of the flame burst that engulfs the demon when it dies.")]
     [SerializeField] private Sprite[] deathFlameFrames;
 
     [Tooltip("Seconds the demon burns before it shatters.")]
     [SerializeField] private float burnTime = 1.4f;
 
-    [Tooltip("Seconds the music takes to fade away to silence once the demon is defeated. Walking into another room brings that room's music back. 0 leaves the music playing.")]
+    [Tooltip("Seconds the music takes to fade away to silence once the demon is defeated.")]
     [SerializeField, Min(0f)] private float musicFadeOnDefeat = 5f;
 
-    [Tooltip("How many flame bursts cover the demon while it burns. They come faster towards the end.")]
+    [Tooltip("How many flame bursts cover the demon while it burns.")]
     [SerializeField] private int flameBursts = 16;
 
     [Tooltip("Frames per second of each flame burst.")]
@@ -164,7 +164,7 @@ public class DemonBoss : Enemy
     [Tooltip("Colour the demon heats up to while burning, and the colour of its shards.")]
     [SerializeField] private Color burnColor = new Color(0.55f, 1f, 1f);
 
-    [Tooltip("How far (in units) the demon shakes while burning.")]
+    [Tooltip("How far the demon shakes while burning, in units.")]
     [SerializeField] private float burnShake = 0.12f;
 
     [Tooltip("How many columns and rows of shards it breaks into.")]
@@ -206,7 +206,6 @@ public class DemonBoss : Enemy
     private bool fireSoundPlayed;
     private AudioSource wingSource;
     private AudioSource effectSource;
-    private readonly Collider2D[] attackHits = new Collider2D[8];
 
     protected override bool Staggers => false;
 
@@ -302,9 +301,7 @@ public class DemonBoss : Enemy
 
     private void PlayFireBreathSound()
     {
-        if (fireBreathSounds == null || fireBreathSounds.Length == 0) return;
-
-        AudioClip clip = fireBreathSounds[Random.Range(0, fireBreathSounds.Length)];
+        AudioClip clip = Sfx.Pick(fireBreathSounds);
         if (clip != null) effectSource.PlayOneShot(clip, fireBreathVolume);
     }
 
@@ -567,20 +564,7 @@ public class DemonBoss : Enemy
 
     private bool HitHero(Vector2 offset, Vector2 size, int damage)
     {
-        if (!HeroAlive()) return false;
-
-        Vector2 center = rb.position + new Vector2(offset.x * facing, offset.y);
-        var filter = new ContactFilter2D { useTriggers = true };
-        int count = Physics2D.OverlapBox(center, size, 0f, filter, attackHits);
-        for (int i = 0; i < count; i++)
-        {
-            Rigidbody2D other = attackHits[i].attachedRigidbody;
-            if (other == null || other.gameObject != hero.gameObject) continue;
-
-            heroHealth.TakeDamage(damage, rb.position, Health.OverlapCenter(new Bounds(center, size), attackHits[i].bounds));
-            return true;
-        }
-        return false;
+        return HitHeroInBox(rb.position + new Vector2(offset.x * facing, offset.y), size, damage, rb.position);
     }
 
     private void OnDrawGizmosSelected()

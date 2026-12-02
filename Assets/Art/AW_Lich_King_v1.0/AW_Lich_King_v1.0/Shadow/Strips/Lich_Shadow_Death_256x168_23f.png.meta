@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: 3574abfb0ee043849b6be62315448f8f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2128499330078313384
+    second: Lich_Shadow_Death_256x168_23f_0
+  - first:
+      213: 4515459743548354563
+    second: Lich_Shadow_Death_256x168_23f_1
+  - first:
+      213: -2641327351707094581
+    second: Lich_Shadow_Death_256x168_23f_2
+  - first:
+      213: 117005482685160185
+    second: Lich_Shadow_Death_256x168_23f_3
+  - first:
+      213: -3749109908806658407
+    second: Lich_Shadow_Death_256x168_23f_4
+  - first:
+      213: -8241897473935875452
+    second: Lich_Shadow_Death_256x168_23f_5
+  - first:
+      213: -2422416500148548143
+    second: Lich_Shadow_Death_256x168_23f_6
+  - first:
+      213: -5333913120479658027
+    second: Lich_Shadow_Death_256x168_23f_7
+  - first:
+      213: -895490756922521006
+    second: Lich_Shadow_Death_256x168_23f_8
+  - first:
+      213: -4899722970919794435
+    second: Lich_Shadow_Death_256x168_23f_9
+  - first:
+      213: -6188591625643822482
+    second: Lich_Shadow_Death_256x168_23f_10
+  - first:
+      213: 8407016887417835758
+    second: Lich_Shadow_Death_256x168_23f_11
+  - first:
+      213: -1862986710228165799
+    second: Lich_Shadow_Death_256x168_23f_12
+  - first:
+      213: 9018508333149193060
+    second: Lich_Shadow_Death_256x168_23f_13
+  - first:
+      213: 2689391115981188918
+    second: Lich_Shadow_Death_256x168_23f_14
+  - first:
+      213: -3086574736627099700
+    second: Lich_Shadow_Death_256x168_23f_15
+  - first:
+      213: 3416832482163937731
+    second: Lich_Shadow_Death_256x168_23f_16
+  - first:
+      213: -4203604614721847074
+    second: Lich_Shadow_Death_256x168_23f_17
+  - first:
+      213: 2270796940242025740
+    second: Lich_Shadow_Death_256x168_23f_18
+  - first:
+      213: 8125082638033117338
+    second: Lich_Shadow_Death_256x168_23f_19
+  - first:
+      213: 4847225390741284318
+    second: Lich_Shadow_Death_256x168_23f_20
+  - first:
+      213: -803832676306774540
+    second: Lich_Shadow_Death_256x168_23f_21
+  - first:
+      213: 3741300361925708380
+    second: Lich_Shadow_Death_256x168_23f_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_0
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 0
+        width: 56
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab89f90dd2f98d10800000000000000
+      internalID: 2128499330078313384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_1
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 0
+        width: 57
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300b6cb76b22aae30800000000000000
+      internalID: 4515459743548354563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_2
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 0
+        width: 56
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1b9f994ce185bd0800000000000000
+      internalID: -2641327351707094581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_3
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 0
+        width: 60
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fad838dddfaf9100800000000000000
+      internalID: 117005482685160185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_4
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 0
+        width: 51
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9969eadc66c78fbc0800000000000000
+      internalID: -3749109908806658407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_5
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 0
+        width: 51
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482ecd63ae5ee9d80800000000000000
+      internalID: -8241897473935875452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_6
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 0
+        width: 54
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddc9921709d16ed0800000000000000
+      internalID: -2422416500148548143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_7
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 0
+        width: 53
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dfb307f6422af5b0800000000000000
+      internalID: -5333913120479658027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_8
+      rect:
+        serializedVersion: 2
+        x: 2106
+        y: 0
+        width: 52
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25accfda6e39293f0800000000000000
+      internalID: -895490756922521006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_9
+      rect:
+        serializedVersion: 2
+        x: 2362
+        y: 0
+        width: 54
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df80184faefa00cb0800000000000000
+      internalID: -4899722970919794435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_10
+      rect:
+        serializedVersion: 2
+        x: 2632
+        y: 0
+        width: 57
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62fa8d74b4bd1aa0800000000000000
+      internalID: -6188591625643822482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_11
+      rect:
+        serializedVersion: 2
+        x: 2888
+        y: 0
+        width: 57
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0104b1159bba470800000000000000
+      internalID: 8407016887417835758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_12
+      rect:
+        serializedVersion: 2
+        x: 3142
+        y: 0
+        width: 57
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b939325775526e0800000000000000
+      internalID: -1862986710228165799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_13
+      rect:
+        serializedVersion: 2
+        x: 3402
+        y: 0
+        width: 53
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46302410c8d282d70800000000000000
+      internalID: 9018508333149193060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_14
+      rect:
+        serializedVersion: 2
+        x: 3665
+        y: 0
+        width: 45
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f662298f2a25520800000000000000
+      internalID: 2689391115981188918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_15
+      rect:
+        serializedVersion: 2
+        x: 3920
+        y: 0
+        width: 40
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc795a261a84a25d0800000000000000
+      internalID: -3086574736627099700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_16
+      rect:
+        serializedVersion: 2
+        x: 4176
+        y: 0
+        width: 40
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1d5641a070b6f20800000000000000
+      internalID: 3416832482163937731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_17
+      rect:
+        serializedVersion: 2
+        x: 4432
+        y: 0
+        width: 40
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0cf43efdbc9a5c0800000000000000
+      internalID: -4203604614721847074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_18
+      rect:
+        serializedVersion: 2
+        x: 4688
+        y: 0
+        width: 40
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d7b2439cd738f10800000000000000
+      internalID: 2270796940242025740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_19
+      rect:
+        serializedVersion: 2
+        x: 4944
+        y: 0
+        width: 40
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9068aa5c9712c070800000000000000
+      internalID: 8125082638033117338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_20
+      rect:
+        serializedVersion: 2
+        x: 5200
+        y: 0
+        width: 40
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed56369afcdc44340800000000000000
+      internalID: 4847225390741284318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_21
+      rect:
+        serializedVersion: 2
+        x: 5456
+        y: 0
+        width: 40
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f512e5907638d4f0800000000000000
+      internalID: -803832676306774540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Death_256x168_23f_22
+      rect:
+        serializedVersion: 2
+        x: 5712
+        y: 0
+        width: 40
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a4f9e5bd4cbe330800000000000000
+      internalID: 3741300361925708380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Shadow_Death_256x168_23f_0: 2128499330078313384
+      Lich_Shadow_Death_256x168_23f_1: 4515459743548354563
+      Lich_Shadow_Death_256x168_23f_10: -6188591625643822482
+      Lich_Shadow_Death_256x168_23f_11: 8407016887417835758
+      Lich_Shadow_Death_256x168_23f_12: -1862986710228165799
+      Lich_Shadow_Death_256x168_23f_13: 9018508333149193060
+      Lich_Shadow_Death_256x168_23f_14: 2689391115981188918
+      Lich_Shadow_Death_256x168_23f_15: -3086574736627099700
+      Lich_Shadow_Death_256x168_23f_16: 3416832482163937731
+      Lich_Shadow_Death_256x168_23f_17: -4203604614721847074
+      Lich_Shadow_Death_256x168_23f_18: 2270796940242025740
+      Lich_Shadow_Death_256x168_23f_19: 8125082638033117338
+      Lich_Shadow_Death_256x168_23f_2: -2641327351707094581
+      Lich_Shadow_Death_256x168_23f_20: 4847225390741284318
+      Lich_Shadow_Death_256x168_23f_21: -803832676306774540
+      Lich_Shadow_Death_256x168_23f_22: 3741300361925708380
+      Lich_Shadow_Death_256x168_23f_3: 117005482685160185
+      Lich_Shadow_Death_256x168_23f_4: -3749109908806658407
+      Lich_Shadow_Death_256x168_23f_5: -8241897473935875452
+      Lich_Shadow_Death_256x168_23f_6: -2422416500148548143
+      Lich_Shadow_Death_256x168_23f_7: -5333913120479658027
+      Lich_Shadow_Death_256x168_23f_8: -895490756922521006
+      Lich_Shadow_Death_256x168_23f_9: -4899722970919794435
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

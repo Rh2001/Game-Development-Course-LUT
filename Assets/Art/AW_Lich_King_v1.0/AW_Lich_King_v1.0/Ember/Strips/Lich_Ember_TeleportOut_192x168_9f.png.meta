@@ -1,0 +1,377 @@
+fileFormatVersion: 2
+guid: fef7c8047acbd5f498c128dbbd1554a9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2820248716610976965
+    second: Lich_Ember_TeleportOut_192x168_9f_0
+  - first:
+      213: -9072238798819685602
+    second: Lich_Ember_TeleportOut_192x168_9f_1
+  - first:
+      213: -6079652161343115362
+    second: Lich_Ember_TeleportOut_192x168_9f_2
+  - first:
+      213: 6179752151638870
+    second: Lich_Ember_TeleportOut_192x168_9f_3
+  - first:
+      213: -6089486422974945719
+    second: Lich_Ember_TeleportOut_192x168_9f_4
+  - first:
+      213: -6807315212801311499
+    second: Lich_Ember_TeleportOut_192x168_9f_5
+  - first:
+      213: -6977620359850489381
+    second: Lich_Ember_TeleportOut_192x168_9f_6
+  - first:
+      213: 4189376424579401588
+    second: Lich_Ember_TeleportOut_192x168_9f_7
+  - first:
+      213: 3977852818456485503
+    second: Lich_Ember_TeleportOut_192x168_9f_8
+  - first:
+      213: -5283133321440009124
+    second: Lich_Ember_TeleportOut_192x168_9f_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Ember_TeleportOut_192x168_9f_0
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 8
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc39d3f349832720800000000000000
+      internalID: 2820248716610976965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_TeleportOut_192x168_9f_1
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 12
+        width: 108
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b06d611eee81280800000000000000
+      internalID: -9072238798819685602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_TeleportOut_192x168_9f_2
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 26
+        width: 108
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f2535129cb0aba0800000000000000
+      internalID: -6079652161343115362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_TeleportOut_192x168_9f_3
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 44
+        width: 107
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6536ccba374f51000800000000000000
+      internalID: 6179752151638870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_TeleportOut_192x168_9f_4
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 62
+        width: 105
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946a30e9c5ccd7ba0800000000000000
+      internalID: -6089486422974945719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_TeleportOut_192x168_9f_5
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 68
+        width: 105
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc7dd271ee8781a0800000000000000
+      internalID: -6807315212801311499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_TeleportOut_192x168_9f_6
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 88
+        width: 93
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9049170438a2f90800000000000000
+      internalID: -6977620359850489381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_TeleportOut_192x168_9f_7
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 106
+        width: 78
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477837179a7a32a30800000000000000
+      internalID: 4189376424579401588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_TeleportOut_192x168_9f_8
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 111
+        width: 55
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e92e4101c243730800000000000000
+      internalID: 3977852818456485503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_TeleportOut_192x168_9f_9
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 129
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54e9824c3a8ea6b0800000000000000
+      internalID: -5283133321440009124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Ember_TeleportOut_192x168_9f_0: 2820248716610976965
+      Lich_Ember_TeleportOut_192x168_9f_1: -9072238798819685602
+      Lich_Ember_TeleportOut_192x168_9f_2: -6079652161343115362
+      Lich_Ember_TeleportOut_192x168_9f_3: 6179752151638870
+      Lich_Ember_TeleportOut_192x168_9f_4: -6089486422974945719
+      Lich_Ember_TeleportOut_192x168_9f_5: -6807315212801311499
+      Lich_Ember_TeleportOut_192x168_9f_6: -6977620359850489381
+      Lich_Ember_TeleportOut_192x168_9f_7: 4189376424579401588
+      Lich_Ember_TeleportOut_192x168_9f_8: 3977852818456485503
+      Lich_Ember_TeleportOut_192x168_9f_9: -5283133321440009124
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

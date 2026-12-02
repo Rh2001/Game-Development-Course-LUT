@@ -5,17 +5,17 @@ using UnityEngine.UI;
 public class PlayerHUD : MonoBehaviour
 {
     [Header("Hero")]
-    [Tooltip("The hero whose stats are shown. Leave empty to find the hero in the scene automatically.")]
+    [Tooltip("The hero whose stats are shown.")]
     [SerializeField] private HeroStats hero;
 
     [Header("Health")]
     [Tooltip("Text showing the hero's health as a number.")]
     [SerializeField] private TMP_Text healthText;
 
-    [Tooltip("How the health number is written. {0} is current health, {1} is max health. Examples: \"{0}\", \"HP {0}\", \"{0}/{1}\".")]
+    [Tooltip("How the health number is written. {0} is current health, {1} is max health.")]
     [SerializeField] private string healthFormat = "{0}";
 
-    [Tooltip("Optional health bar. Its Image Type must be Filled.")]
+    [Tooltip("Optional health bar.")]
     [SerializeField] private Image healthBar;
 
     [Tooltip("Colour of the health number normally.")]
@@ -24,7 +24,7 @@ public class PlayerHUD : MonoBehaviour
     [Tooltip("Colour of the health number when health is low.")]
     [SerializeField] private Color lowHealthColor = new Color(1f, 0.3f, 0.3f);
 
-    [Tooltip("Health counts as low at or below this share of max health. 0.25 means a quarter.")]
+    [Tooltip("Health counts as low at or below this share of max health.")]
     [SerializeField, Range(0f, 1f)] private float lowHealthThreshold = 0.25f;
 
     [Header("Mana")]
@@ -41,11 +41,21 @@ public class PlayerHUD : MonoBehaviour
     [Tooltip("Text showing how many hearts the hero has.")]
     [SerializeField] private TMP_Text heartsText;
 
-    [Tooltip("How the hearts count is written. {0} is the number of hearts. Example: \"{0:00}\" always shows two digits.")]
+    [Tooltip("How the hearts count is written. {0} is the number of hearts.")]
     [SerializeField] private string heartsFormat = "{0}";
 
-    [Tooltip("The heart icon image. It glows while hearts are at their maximum.")]
+    [Tooltip("The heart icon image.")]
     [SerializeField] private Image heartsIcon;
+
+    [Header("Sub Weapon")]
+    [Tooltip("Shows a small picture of the equipped sub weapon, hidden while none is equipped.")]
+    [SerializeField] private Image subWeaponIcon;
+
+    [Tooltip("Size of the sub weapon icon made next to the mana bar, in HUD pixels.")]
+    [SerializeField] private Vector2 subWeaponIconSize = new Vector2(14f, 14f);
+
+    [Tooltip("Gap between the mana bar and the sub weapon icon made next to it, in HUD pixels.")]
+    [SerializeField] private float subWeaponIconGap = 3f;
 
     [Header("Level")]
     [Tooltip("Optional text showing the hero's level.")]
@@ -55,10 +65,10 @@ public class PlayerHUD : MonoBehaviour
     [SerializeField] private string levelFormat = "LV {0}";
 
     [Header("Animation")]
-    [Tooltip("How fast the health and mana numbers count up or down to their new value, in points per second. 0 changes them instantly.")]
+    [Tooltip("How fast the health and mana numbers count up or down to their new value, in points per second.")]
     [SerializeField] private float countSpeed = 60f;
 
-    [Tooltip("How fast bars slide to their new fill, as a share of the full bar per second. 0 changes them instantly.")]
+    [Tooltip("How fast bars slide to their new fill, as a share of the full bar per second.")]
     [SerializeField] private float barSpeed = 1.5f;
 
     [Header("Full Glow")]
@@ -68,13 +78,13 @@ public class PlayerHUD : MonoBehaviour
     [Tooltip("Glow colour of the mana bar while mana is full.")]
     [SerializeField] private Color manaGlowColor = new Color(0.55f, 0.85f, 1f);
 
-    [Tooltip("How bright the glow gets at the top of each pulse. 0 turns the glow off.")]
+    [Tooltip("How bright the glow gets at the top of each pulse.")]
     [SerializeField, Range(0f, 1f)] private float glowStrength = 0.7f;
 
     [Tooltip("Glow pulses per second.")]
     [SerializeField] private float glowPulseSpeed = 1.5f;
 
-    [Tooltip("Material used for the glow. Leave empty to use the UIGlow material in Assets/Effects/Resources.")]
+    [Tooltip("Material used for the glow.")]
     [SerializeField] private Material glowMaterial;
 
     private const string GlowMaterialResource = "UIGlow";
@@ -189,6 +199,47 @@ public class PlayerHUD : MonoBehaviour
 
         if (heartsText != null) heartsText.text = string.Format(heartsFormat, hero.Hearts);
         if (levelText != null) levelText.text = string.Format(levelFormat, hero.Level);
+
+        if (subWeaponIcon == null) subWeaponIcon = CreateSubWeaponIcon();
+        if (subWeaponIcon != null)
+        {
+            SubWeapon weapon = hero.EquippedSubWeapon;
+            subWeaponIcon.sprite = weapon != null ? weapon.Icon : null;
+            subWeaponIcon.enabled = weapon != null && weapon.Icon != null;
+        }
+    }
+
+    // Next to the mana bar's frame (the bar's parent, when it has one), centred on it vertically.
+    private Image CreateSubWeaponIcon()
+    {
+        if (manaBar == null) return null;
+
+        RectTransform bar = manaBar.transform.parent is RectTransform frame && frame.GetComponent<Image>() != null
+            ? frame
+            : manaBar.rectTransform;
+        var parent = (RectTransform)bar.parent;
+        if (parent == null) return null;
+
+        var icon = new GameObject("Sub Weapon Icon", typeof(RectTransform)).AddComponent<Image>();
+        RectTransform rect = icon.rectTransform;
+        rect.SetParent(parent, false);
+
+        // Anchored the same way as the bar, so it stays beside it whatever the screen's shape, and placed from the
+        // bar's corners, so it works whatever the bar's pivot is.
+        var corners = new Vector3[4];
+        bar.GetWorldCorners(corners);
+        Vector2 rightMiddle = parent.InverseTransformPoint((corners[2] + corners[3]) / 2f);
+        Vector2 anchor = bar.anchorMin;
+        Vector2 anchorPoint = parent.rect.min + Vector2.Scale(parent.rect.size, anchor);
+        rect.anchorMin = rect.anchorMax = anchor;
+        rect.pivot = new Vector2(0f, 0.5f);
+        rect.sizeDelta = subWeaponIconSize;
+        rect.anchoredPosition = new Vector2(Mathf.Round(rightMiddle.x + subWeaponIconGap - anchorPoint.x), Mathf.Round(rightMiddle.y - anchorPoint.y));
+
+        icon.preserveAspect = true;
+        icon.raycastTarget = false;
+        icon.enabled = false;
+        return icon;
     }
 
     private void DrawHealth()

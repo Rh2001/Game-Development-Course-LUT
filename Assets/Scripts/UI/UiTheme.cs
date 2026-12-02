@@ -12,10 +12,13 @@ public class UiTheme : ScriptableObject
     public const float HudPixelsPerUnit = 16f;
     private const float FallbackHeight = 19f;
 
-    [Tooltip("Frame drawn behind HUD labels (item names, the save prompt) and every interaction bubble. Its border is set in the Sprite Editor so the ornamented ends keep their shape when it stretches to fit the text.")]
+    [Tooltip("Frame drawn behind HUD labels and every interaction bubble.")]
     [SerializeField] private Sprite frame;
 
-    [Tooltip("TextMeshPro font for HUD labels. Leave empty for the default TMP font.")]
+    [Tooltip("Ornate frame drawn behind bigger menus, like a shop.")]
+    [SerializeField] private Sprite panel;
+
+    [Tooltip("TextMeshPro font for HUD labels.")]
     [SerializeField] private TMP_FontAsset font;
 
     [Tooltip("Size of HUD label text, in pixels of the 384x216 screen the HUD is drawn at.")]
@@ -27,14 +30,16 @@ public class UiTheme : ScriptableObject
     [Tooltip("Space between the text and the frame's left and right ends, in HUD pixels.")]
     [SerializeField] private float padding = 12f;
 
-    [Tooltip("Narrowest a HUD label gets, in HUD pixels, so short text still shows the whole frame.")]
+    [Tooltip("Narrowest a HUD label gets, in HUD pixels.")]
     [SerializeField] private float minWidth = 64f;
 
     private static UiTheme current;
 
     public Sprite Frame => frame;
+    public Sprite Panel => panel;
     public Color TextColor => textColor;
     public TMP_FontAsset Font => font;
+    public float FontSize => fontSize;
     public float FrameHeight => frame != null ? frame.rect.height * HudPixelsPerUnit / frame.pixelsPerUnit : FallbackHeight;
 
     public static UiTheme Current
@@ -100,9 +105,10 @@ public class UiTheme : ScriptableObject
         text.alignment = TextAlignmentOptions.Center;
         text.textWrappingMode = TextWrappingModes.NoWrap;
         text.raycastTarget = false;
-        text.text = label;
+        string shown = AccentFallback.Compose(label, text.font);
+        text.text = shown;
 
-        float width = Mathf.Max(minWidth, Mathf.Ceil(text.GetPreferredValues(label).x) + padding * 2f);
+        float width = Mathf.Max(minWidth, Mathf.Ceil(text.GetPreferredValues(shown).x) + padding * 2f);
         rect.sizeDelta = new Vector2(Mathf.Round(width), FrameHeight);
         return rect;
     }
