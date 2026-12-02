@@ -7,6 +7,7 @@ public class MusicDirector : MonoBehaviour
 {
     private const float DefaultFadeTime = 1.5f;
     private const double ScheduleLead = 0.05;
+    private const float MinimumMusicLength = 30f;
 
     private class Track
     {
@@ -15,23 +16,20 @@ public class MusicDirector : MonoBehaviour
         public float target;
         public bool playing;
 
-        // Tracks with loop points play the intro once, then repeat loopStart..loopEnd (in samples) forever.
-        // Two sources take turns on the audio clock, each scheduled to start exactly as the other ends.
-        public AudioSource second;
-        public int loopStart;
-        public int loopEnd;
-        public AudioSource segmentPlayer;
-        public double segmentStart;
+        // Tracks with loop points play the intro once, then repeat their loop forever (see SeamlessLoop).
+        public SeamlessLoop loop;
 
-        public bool HasLoopPoints => second != null;
+        public bool HasLoopPoints => loop != null;
+        public int LoopStart => loop != null ? loop.LoopStart : 0;
+        public int LoopEnd => loop != null ? loop.LoopEnd : 0;
 
         public float Volume
         {
             get => source.volume;
             set
             {
-                source.volume = value;
-                if (second != null) second.volume = value;
+                if (loop != null) loop.Volume = value;
+                else source.volume = value;
             }
         }
     }
@@ -43,6 +41,16 @@ public class MusicDirector : MonoBehaviour
     private AudioClip current;
     private bool silenced;
     private float fadeTime = DefaultFadeTime;
+
+    private bool levelPaused;
+
+    // What was playing when Interrupt took over, for Resume to put back.
+    private bool interrupted;
+    private bool savedSilenced;
+    private AudioClip savedClip;
+    private float savedVolume;
+    private int savedLoopStart;
+    private int savedLoopEnd;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetInstance()
@@ -60,6 +68,40 @@ public class MusicDirector : MonoBehaviour
         if (instance == null) instance = new GameObject("Music Director").AddComponent<MusicDirector>();
 
         instance.Switch(clip, volume, fade, cutLevelMusic, loopStart, loopEnd);
+    }
+
+    // Plays a track over whatever is playing now, e.g. a shop's music while its menu is open, until Resume puts
+    // back what was playing before: the scene's music carries on from where it was paused, a room's track comes
+    // back, or the silence stays.
+    public static void Interrupt(AudioClip clip, float volume, float fade)
+    {
+        if (clip == null) return;
+        if (instance == null) instance = new GameObject("Music Director").AddComponent<MusicDirector>();
+
+        if (!instance.interrupted) instance.SaveBeforeInterrupt();
+        instance.interrupted = true;
+        instance.Switch(clip, volume, fade, false, 0, 0);
+    }
+
+    public static void Resume(float fade)
+    {
+        if (instance == null || !instance.interrupted) return;
+
+        instance.interrupted = false;
+        if (instance.savedSilenced)
+            instance.FadeToSilence(fade, false);
+        else
+            instance.Switch(instance.savedClip, instance.savedVolume, fade, false, instance.savedLoopStart, instance.savedLoopEnd);
+    }
+
+    private void SaveBeforeInterrupt()
+    {
+        savedSilenced = silenced;
+        savedClip = current;
+        Track playing = current != null ? roomTracks.Find(t => t.source.clip == current) : null;
+        savedVolume = playing != null ? playing.fullVolume : 0f;
+        savedLoopStart = playing != null ? playing.LoopStart : 0;
+        savedLoopEnd = playing != null ? playing.LoopEnd : 0;
     }
 
     // Fades every track out and keeps quiet until something asks for music again, e.g. a boss room waiting
@@ -85,6 +127,7 @@ public class MusicDirector : MonoBehaviour
         {
             level.source.volume = 0f;
             level.source.Pause();
+            levelPaused = true;
         }
     }
 
@@ -102,11 +145,18 @@ public class MusicDirector : MonoBehaviour
         if (instance == this) instance = null;
     }
 
+    // A looping Play On Awake source. Failing that, a Play On Awake source playing a music-length clip, e.g. a
+    // scene whose track was left to play once (the Hub's).
     private static AudioSource FindLevelMusic()
     {
-        foreach (AudioSource source in FindObjectsByType<AudioSource>(FindObjectsSortMode.None))
+        AudioSource[] sources = FindObjectsByType<AudioSource>(FindObjectsSortMode.None);
+        foreach (AudioSource source in sources)
         {
             if (source.loop && source.playOnAwake) return source;
+        }
+        foreach (AudioSource source in sources)
+        {
+            if (source.playOnAwake && source.clip != null && source.clip.length >= MinimumMusicLength) return source;
         }
         return null;
     }
@@ -123,7 +173,11 @@ public class MusicDirector : MonoBehaviour
 
         if (clip == null)
         {
-            if (level != null) level.source.UnPause();
+            if (level != null)
+            {
+                level.source.UnPause();
+                levelPaused = false;
+            }
             return;
         }
 
@@ -136,6 +190,7 @@ public class MusicDirector : MonoBehaviour
         {
             level.source.volume = 0f;
             level.source.Pause();
+            levelPaused = true;
         }
     }
 
@@ -147,14 +202,7 @@ public class MusicDirector : MonoBehaviour
         if (loopEnd > 0 && !validLoop)
             Debug.LogWarning($"Loop points {loopStart}-{loopEnd} don't fit '{clip.name}' ({clip.samples} samples), so it loops whole instead.");
 
-        if (validLoop)
-        {
-            track.source.loop = false;
-            track.second = CreateSource(clip);
-            track.second.loop = false;
-            track.loopStart = loopStart;
-            track.loopEnd = loopEnd;
-        }
+        if (validLoop) track.loop = new SeamlessLoop(track.source, CreateSource(clip), loopStart, loopEnd);
 
         roomTracks.Add(track);
         return track;
@@ -174,49 +222,15 @@ public class MusicDirector : MonoBehaviour
     private static void StartTrack(Track track)
     {
         track.playing = true;
-        if (!track.HasLoopPoints)
-        {
-            track.source.Play();
-            return;
-        }
-
-        // The first source plays from the very start (intro included) up to the loop end;
-        // from then on the two sources alternate playing just the loop.
-        double rate = track.source.clip.frequency;
-        double start = AudioSettings.dspTime + ScheduleLead;
-        double firstLoop = start + track.loopEnd / rate;
-
-        track.source.timeSamples = 0;
-        track.source.PlayScheduled(start);
-        track.source.SetScheduledEndTime(firstLoop);
-        ScheduleLoop(track, track.second, firstLoop);
-    }
-
-    private static void ScheduleLoop(Track track, AudioSource player, double at)
-    {
-        double length = (track.loopEnd - track.loopStart) / (double)track.source.clip.frequency;
-        player.timeSamples = track.loopStart;
-        player.PlayScheduled(at);
-        player.SetScheduledEndTime(at + length);
-        track.segmentPlayer = player;
-        track.segmentStart = at;
-    }
-
-    // Once the scheduled loop has started, the other source is free again: queue it for the following pass.
-    private static void KeepLooping(Track track)
-    {
-        if (!track.HasLoopPoints || !track.playing || AudioSettings.dspTime < track.segmentStart) return;
-
-        double length = (track.loopEnd - track.loopStart) / (double)track.source.clip.frequency;
-        AudioSource next = track.segmentPlayer == track.source ? track.second : track.source;
-        ScheduleLoop(track, next, track.segmentStart + length);
+        if (track.HasLoopPoints) track.loop.Play(ScheduleLead);
+        else track.source.Play();
     }
 
     private static void StopTrack(Track track)
     {
         track.playing = false;
         track.source.Stop();
-        if (track.second != null) track.second.Stop();
+        if (track.loop != null) track.loop.Stop();
     }
 
     // Unscaled time, so the music keeps fading while the game is paused.
@@ -224,12 +238,17 @@ public class MusicDirector : MonoBehaviour
     {
         float step = Time.unscaledDeltaTime / Mathf.Max(fadeTime, 0.01f);
 
-        if (level != null && Fade(level, step) && level.source.isPlaying)
+        // Paused once it's silent, so it carries on from the same spot when it comes back. Not checked with
+        // isPlaying, which reads false whenever the editor is paused, and would leave it running on silently.
+        if (level != null && Fade(level, step) && !levelPaused)
+        {
             level.source.Pause();
+            levelPaused = true;
+        }
 
         foreach (Track track in roomTracks)
         {
-            KeepLooping(track);
+            if (track.playing && track.loop != null) track.loop.Update();
             if (Fade(track, step) && track.playing)
                 StopTrack(track);
         }

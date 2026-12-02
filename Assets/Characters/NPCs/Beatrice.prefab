@@ -1,0 +1,481 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1190153480379628142
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9209143028419290328}
+  - component: {fileID: 8950566987863995170}
+  m_Layer: 0
+  m_Name: First Meeting
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9209143028419290328
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1190153480379628142}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8714976135671389948}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8950566987863995170
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1190153480379628142}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6eafcc5df3450fc4fa1812bb49346267, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  lines:
+  - speaker: {fileID: 0}
+    text: It's been a long time, Beatrice.
+  - speaker: {fileID: 8714976135671389948}
+    text: Oh.. It's you....
+  - speaker: {fileID: 0}
+    text: .....
+  - speaker: {fileID: 8714976135671389948}
+    text: I see you have taken the right side for once....
+  - speaker: {fileID: 0}
+    text: Maybe.
+  - speaker: {fileID: 8714976135671389948}
+    text: In that case, maybe I can help you in your quest. I have decided to reopen
+      the shop.
+  - speaker: {fileID: 0}
+    text: That would be appreciated.
+  autoAdvanceTime: 0
+  inputDelay: 0.2
+  bubbleGap: 0.6
+  pauseBetweenLines: 0.15
+--- !u!1 &5135538993628434863
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8978853772018092847}
+  - component: {fileID: 7797441612931615061}
+  m_Layer: 0
+  m_Name: Farewell
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8978853772018092847
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5135538993628434863}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8714976135671389948}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7797441612931615061
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5135538993628434863}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6eafcc5df3450fc4fa1812bb49346267, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  lines:
+  - speaker: {fileID: 8714976135671389948}
+    text: Safe travels.
+  autoAdvanceTime: 1.5
+  inputDelay: 0.2
+  bubbleGap: 0.6
+  pauseBetweenLines: 0.15
+--- !u!1 &5600175514279934015
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6514592915993764465}
+  - component: {fileID: 3845787383354512043}
+  m_Layer: 0
+  m_Name: Greeting
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6514592915993764465
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5600175514279934015}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8714976135671389948}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3845787383354512043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5600175514279934015}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6eafcc5df3450fc4fa1812bb49346267, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  lines:
+  - speaker: {fileID: 8714976135671389948}
+    text: Please, have a look.
+  autoAdvanceTime: 0
+  inputDelay: 0.2
+  bubbleGap: 0.6
+  pauseBetweenLines: 0.15
+--- !u!1 &6044334500600541460
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8714976135671389948}
+  - component: {fileID: 5034681011669362762}
+  - component: {fileID: 9221019921624006975}
+  - component: {fileID: 8278232250049725835}
+  - component: {fileID: 7713969122416987655}
+  - component: {fileID: 503481972379696806}
+  - component: {fileID: 8133773311920438039}
+  m_Layer: 0
+  m_Name: Beatrice
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8714976135671389948
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6044334500600541460}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 9209143028419290328}
+  - {fileID: 6514592915993764465}
+  - {fileID: 8978853772018092847}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &5034681011669362762
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6044334500600541460}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 9
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: 0a898712677ac5c4b90755c69cd93749, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 2.3125, y: 2.875}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+--- !u!95 &9221019921624006975
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6044334500600541460}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 161a5511abfc2394fac25e0ef1a64591, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!61 &8278232250049725835
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6044334500600541460}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.09375, y: 1.4375}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.45945945, y: 0}
+    oldSize: {x: 2.3125, y: 2.875}
+    newSize: {x: 2.3125, y: 2.875}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 3.0625, y: 2.875}
+  m_EdgeRadius: 0
+--- !u!114 &7713969122416987655
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6044334500600541460}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13270f6b18f3ad246850097524ef1539, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractionPrompt
+  heightAboveCollider: 0.6
+  fontSize: 3.5
+--- !u!114 &503481972379696806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6044334500600541460}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44e730c4f3600ee44bec6079526066a7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Shop
+  title: Beatrice's Magical Shop
+  firstMeeting: {fileID: 8950566987863995170}
+  greeting: {fileID: 3845787383354512043}
+  farewell: {fileID: 7797441612931615061}
+  metSaveId: met:beatrice
+  goods:
+  - id: health_upgrade
+    displayName: Health Upgrade
+    description: Raises your max health by {0} for good.
+    icon: {fileID: 21300000, guid: 392e9b7080602774c919f1ceb97544d9, type: 3}
+    price: 200
+    pricePerLevel: 100
+    effect: 0
+    subWeapon: {fileID: 0}
+    abilities: 0100000002000000
+    onlyForCharacter: 
+    levels: 3
+    amount: 5
+    amountPerLevel: 2
+  - id: hearts_upgrade
+    displayName: Hearts Upgrade
+    description: Lets you carry {0} more hearts.
+    icon: {fileID: 21300000, guid: 4637f95bc01a567429ff7d037b82ca89, type: 3}
+    price: 150
+    pricePerLevel: 75
+    effect: 1
+    subWeapon: {fileID: 0}
+    abilities: 0100000002000000
+    onlyForCharacter: 
+    levels: 3
+    amount: 15
+    amountPerLevel: 5
+  - id: heart_refill
+    displayName: Heart Refill
+    description: Currency for your sub-weapons! Fill your hearts to the brim.
+    icon: {fileID: 3108085877035706347, guid: 0e844d26c0dde0e42bfa7e64befb2e6e, type: 3}
+    price: 50
+    pricePerLevel: 0
+    effect: 2
+    subWeapon: {fileID: 0}
+    abilities: 0100000002000000
+    onlyForCharacter: 
+    levels: 1
+    amount: 1
+    amountPerLevel: 0
+  - id: power_attack
+    displayName: Power Attack
+    description: Unlock your character's special ability, dealing massive damage
+      but consuming mana instead.
+    icon: {fileID: 21300000, guid: 37e7e13f9eabbe441ad0450394fd382f, type: 3}
+    price: 400
+    pricePerLevel: 0
+    effect: 4
+    subWeapon: {fileID: 11400000, guid: 0fe70c7ee43f6c8499424db25d394608, type: 2}
+    abilities: 01000000
+    onlyForCharacter: hero
+    levels: 1
+    amount: 1
+    amountPerLevel: 0
+  - id: water_power_attack
+    displayName: Power Attack
+    description: Unlock your character's special ability, dealing massive damage
+      but consuming mana instead.
+    icon: {fileID: 21300000, guid: 37e7e13f9eabbe441ad0450394fd382f, type: 3}
+    price: 400
+    pricePerLevel: 0
+    effect: 4
+    subWeapon: {fileID: 11400000, guid: 0fe70c7ee43f6c8499424db25d394608, type: 2}
+    abilities: 02000000
+    onlyForCharacter: water_priestess
+    levels: 1
+    amount: 1
+    amountPerLevel: 0
+  - id: dagger
+    displayName: Dagger
+    description: A throwing dagger.
+    icon: {fileID: 21300000, guid: c73e822475ce68246987e862bf165691, type: 3}
+    price: 250
+    pricePerLevel: 0
+    effect: 3
+    subWeapon: {fileID: 11400000, guid: 0fe70c7ee43f6c8499424db25d394608, type: 2}
+    abilities: 0100000002000000
+    onlyForCharacter: 
+    levels: 1
+    amount: 1
+    amountPerLevel: 0
+  sellPercent: 100
+  music: {fileID: 8300000, guid: f32c34ba018e1394bac4e3434f839aa7, type: 3}
+  musicVolume: 0.5
+  musicFadeTime: 1
+  openSounds:
+  - {fileID: 8300000, guid: d99537798a2545e4cab9a7ef5df46761, type: 3}
+  moveSounds:
+  - {fileID: 8300000, guid: d60b3646acfcc974e976f906b227cee7, type: 3}
+  selectSounds:
+  - {fileID: 8300000, guid: d99537798a2545e4cab9a7ef5df46761, type: 3}
+  backSounds:
+  - {fileID: 8300000, guid: d60b3646acfcc974e976f906b227cee7, type: 3}
+  closeSounds:
+  - {fileID: 8300000, guid: d60b3646acfcc974e976f906b227cee7, type: 3}
+  menuVolume: 0.6
+  buySounds:
+  - {fileID: 8300000, guid: 1bb1c584ecfe40ba998a200a38669389, type: 3}
+  sellSounds:
+  - {fileID: 8300000, guid: 1bb1c584ecfe40ba998a200a38669389, type: 3}
+  deniedSounds: []
+  volume: 1
+--- !u!114 &8133773311920438039
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6044334500600541460}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28c4585fa8584374196f345eff26f2b6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpeechBubbleHeight
+  extraHeight: 0.75

@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 6977ad44be7052141a85048f7314e64a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4788399123931076008
+    second: Lich_Frost_Taunt_208x168_13f_0
+  - first:
+      213: -7343986460803066858
+    second: Lich_Frost_Taunt_208x168_13f_1
+  - first:
+      213: 4818370818193294915
+    second: Lich_Frost_Taunt_208x168_13f_2
+  - first:
+      213: 215057657232572158
+    second: Lich_Frost_Taunt_208x168_13f_3
+  - first:
+      213: 1663150209866272018
+    second: Lich_Frost_Taunt_208x168_13f_4
+  - first:
+      213: -2728228218883760595
+    second: Lich_Frost_Taunt_208x168_13f_5
+  - first:
+      213: 3518603797584359275
+    second: Lich_Frost_Taunt_208x168_13f_6
+  - first:
+      213: 2132019912051882508
+    second: Lich_Frost_Taunt_208x168_13f_7
+  - first:
+      213: 1635867239352131179
+    second: Lich_Frost_Taunt_208x168_13f_8
+  - first:
+      213: -3254696774217927427
+    second: Lich_Frost_Taunt_208x168_13f_9
+  - first:
+      213: -8000401867555780679
+    second: Lich_Frost_Taunt_208x168_13f_10
+  - first:
+      213: 8786554913945743496
+    second: Lich_Frost_Taunt_208x168_13f_11
+  - first:
+      213: -4740827956974306111
+    second: Lich_Frost_Taunt_208x168_13f_12
+  - first:
+      213: 2425191363029916576
+    second: Lich_Frost_Taunt_208x168_13f_13
+  - first:
+      213: -3852023428681284013
+    second: Lich_Frost_Taunt_208x168_13f_14
+  - first:
+      213: 1992135150224947696
+    second: Lich_Frost_Taunt_208x168_13f_15
+  - first:
+      213: -5464497433346152098
+    second: Lich_Frost_Taunt_208x168_13f_16
+  - first:
+      213: -5498052664232989051
+    second: Lich_Frost_Taunt_208x168_13f_17
+  - first:
+      213: 1867479516129415988
+    second: Lich_Frost_Taunt_208x168_13f_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_0
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 8
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a514b812afc37240800000000000000
+      internalID: 4788399123931076008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_1
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 10
+        width: 108
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6141e88593be41a90800000000000000
+      internalID: -7343986460803066858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_2
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 11
+        width: 105
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3460586faba4ed240800000000000000
+      internalID: 4818370818193294915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_3
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 12
+        width: 107
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe3391ccc90cf200800000000000000
+      internalID: 215057657232572158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_4
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 48
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d023bdd42b41710800000000000000
+      internalID: 1663150209866272018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_5
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 14
+        width: 103
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e9c33c3e2632ad0800000000000000
+      internalID: -2728228218883760595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_6
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 54
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f2b54f28794d030800000000000000
+      internalID: 3518603797584359275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_7
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 14
+        width: 128
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a79e760d4769d10800000000000000
+      internalID: 2132019912051882508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_8
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 59
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e58454694c3b610800000000000000
+      internalID: 1635867239352131179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_9
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 13
+        width: 103
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df47129278ef4d2d0800000000000000
+      internalID: -3254696774217927427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_10
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 63
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b747ffa3ecd8f090800000000000000
+      internalID: -8000401867555780679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_11
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 14
+        width: 103
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880f23d142d10f970800000000000000
+      internalID: 8786554913945743496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_12
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 65
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc3e435712353eb0800000000000000
+      internalID: -4740827956974306111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_13
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 13
+        width: 103
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab5eb902b208a120800000000000000
+      internalID: 2425191363029916576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_14
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 60
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35648fab91dda8ac0800000000000000
+      internalID: -3852023428681284013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_15
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 12
+        width: 107
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f93ab54d5c75ab10800000000000000
+      internalID: 1992135150224947696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_16
+      rect:
+        serializedVersion: 2
+        x: 2126
+        y: 11
+        width: 105
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e596e5959843a24b0800000000000000
+      internalID: -5464497433346152098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_17
+      rect:
+        serializedVersion: 2
+        x: 2333
+        y: 10
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ea0085b3ef2b3b0800000000000000
+      internalID: -5498052664232989051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_Taunt_208x168_13f_18
+      rect:
+        serializedVersion: 2
+        x: 2541
+        y: 8
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4335630c9be9ae910800000000000000
+      internalID: 1867479516129415988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Frost_Taunt_208x168_13f_0: 4788399123931076008
+      Lich_Frost_Taunt_208x168_13f_1: -7343986460803066858
+      Lich_Frost_Taunt_208x168_13f_10: -8000401867555780679
+      Lich_Frost_Taunt_208x168_13f_11: 8786554913945743496
+      Lich_Frost_Taunt_208x168_13f_12: -4740827956974306111
+      Lich_Frost_Taunt_208x168_13f_13: 2425191363029916576
+      Lich_Frost_Taunt_208x168_13f_14: -3852023428681284013
+      Lich_Frost_Taunt_208x168_13f_15: 1992135150224947696
+      Lich_Frost_Taunt_208x168_13f_16: -5464497433346152098
+      Lich_Frost_Taunt_208x168_13f_17: -5498052664232989051
+      Lich_Frost_Taunt_208x168_13f_18: 1867479516129415988
+      Lich_Frost_Taunt_208x168_13f_2: 4818370818193294915
+      Lich_Frost_Taunt_208x168_13f_3: 215057657232572158
+      Lich_Frost_Taunt_208x168_13f_4: 1663150209866272018
+      Lich_Frost_Taunt_208x168_13f_5: -2728228218883760595
+      Lich_Frost_Taunt_208x168_13f_6: 3518603797584359275
+      Lich_Frost_Taunt_208x168_13f_7: 2132019912051882508
+      Lich_Frost_Taunt_208x168_13f_8: 1635867239352131179
+      Lich_Frost_Taunt_208x168_13f_9: -3254696774217927427
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

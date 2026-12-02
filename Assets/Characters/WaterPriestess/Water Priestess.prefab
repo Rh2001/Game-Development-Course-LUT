@@ -444,8 +444,41 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1203118617450019519, guid: 9ae14dc192d9019488d30f49da8a5d98, type: 3}
       insertIndex: -1
       addedObject: {fileID: 4286370304098652748}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5045684625145030079, guid: 9ae14dc192d9019488d30f49da8a5d98, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5703292027742945191}
   m_SourcePrefab: {fileID: 100100000, guid: 9ae14dc192d9019488d30f49da8a5d98, type: 3}
+--- !u!1 &4537373357776195162 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5045684625145030079, guid: 9ae14dc192d9019488d30f49da8a5d98, type: 3}
+  m_PrefabInstance: {fileID: 8715066065731267557}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5703292027742945191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4537373357776195162}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7ef41eb41394464b8ef10b0706cd205, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FreezeShatterDeath
+  freezeAt: 0.6
+  iceColor: {r: 0.55, g: 0.85, b: 1, a: 1}
+  iceStrength: 0.65
+  freezeTime: 0.35
+  trembleTime: 0.45
+  trembleSize: 0.05
+  shards: {x: 7, y: 9}
+  shatterForce: 6
+  shardLifetime: 1.4
+  shardGravity: 12
+  freezeSound: {fileID: 0}
+  shatterSound: {fileID: 8300000, guid: 6159b29405504279a876ef5026bb8c6b, type: 3}
+  volume: 1
 --- !u!4 &7512132183616475482 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1203118617450019519, guid: 9ae14dc192d9019488d30f49da8a5d98, type: 3}

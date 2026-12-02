@@ -1,0 +1,283 @@
+fileFormatVersion: 2
+guid: 9ae6fe796636e42469d3e3ca62d19f07
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8893095142190945044
+    second: Lich_Blood_SoulBolt_Impact_58x58_5f_0
+  - first:
+      213: -7120092186891746378
+    second: Lich_Blood_SoulBolt_Impact_58x58_5f_1
+  - first:
+      213: 8516484108034604261
+    second: Lich_Blood_SoulBolt_Impact_58x58_5f_2
+  - first:
+      213: 8092988679325667892
+    second: Lich_Blood_SoulBolt_Impact_58x58_5f_3
+  - first:
+      213: 5697865358834011943
+    second: Lich_Blood_SoulBolt_Impact_58x58_5f_4
+  - first:
+      213: 1325677696169524825
+    second: Lich_Blood_SoulBolt_Impact_58x58_5f_5
+  - first:
+      213: -2896764956628251714
+    second: Lich_Blood_SoulBolt_Impact_58x58_5f_6
+  - first:
+      213: 6157161228256339038
+    second: Lich_Blood_SoulBolt_Impact_58x58_5f_7
+  - first:
+      213: 5135721418368370628
+    second: Lich_Blood_SoulBolt_Impact_58x58_5f_8
+  - first:
+      213: -8358997729429927956
+    second: Lich_Blood_SoulBolt_Impact_58x58_5f_9
+  - first:
+      213: -7479700637235415919
+    second: Lich_Blood_SoulBolt_Impact_58x58_5f_10
+  - first:
+      213: -537360770622650590
+    second: Lich_Blood_SoulBolt_Impact_58x58_5f_11
+  - first:
+      213: -8082610397158184185
+    second: Lich_Blood_SoulBolt_Impact_58x58_5f_12
+  - first:
+      213: 1473272431519852090
+    second: Lich_Blood_SoulBolt_Impact_58x58_5f_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Blood_SoulBolt_Impact_58x58_5f_1
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 0
+        width: 58
+        height: 58
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cece4f7f511659480800000000000000
+      internalID: -8893095142190945044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_SoulBolt_Impact_58x58_5f_2
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 0
+        width: 58
+        height: 58
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3884041e9503d90800000000000000
+      internalID: -7120092186891746378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_SoulBolt_Impact_58x58_5f_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 58
+        height: 58
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95eb7d647d0c56210800000000000000
+      internalID: 1325677696169524825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_SoulBolt_Impact_58x58_5f_3
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 0
+        width: 58
+        height: 58
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7480b5adfdefb80800000000000000
+      internalID: -8358997729429927956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_SoulBolt_Impact_58x58_5f_4
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 0
+        width: 58
+        height: 58
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70be183daacc4df80800000000000000
+      internalID: -8082610397158184185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: af19b5499451fd648bc740840ec0bbed
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Blood_SoulBolt_Impact_58x58_5f_0: -8893095142190945044
+      Lich_Blood_SoulBolt_Impact_58x58_5f_1: -7120092186891746378
+      Lich_Blood_SoulBolt_Impact_58x58_5f_10: -7479700637235415919
+      Lich_Blood_SoulBolt_Impact_58x58_5f_11: -537360770622650590
+      Lich_Blood_SoulBolt_Impact_58x58_5f_12: -8082610397158184185
+      Lich_Blood_SoulBolt_Impact_58x58_5f_13: 1473272431519852090
+      Lich_Blood_SoulBolt_Impact_58x58_5f_2: 8516484108034604261
+      Lich_Blood_SoulBolt_Impact_58x58_5f_3: 8092988679325667892
+      Lich_Blood_SoulBolt_Impact_58x58_5f_4: 5697865358834011943
+      Lich_Blood_SoulBolt_Impact_58x58_5f_5: 1325677696169524825
+      Lich_Blood_SoulBolt_Impact_58x58_5f_6: -2896764956628251714
+      Lich_Blood_SoulBolt_Impact_58x58_5f_7: 6157161228256339038
+      Lich_Blood_SoulBolt_Impact_58x58_5f_8: 5135721418368370628
+      Lich_Blood_SoulBolt_Impact_58x58_5f_9: -8358997729429927956
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

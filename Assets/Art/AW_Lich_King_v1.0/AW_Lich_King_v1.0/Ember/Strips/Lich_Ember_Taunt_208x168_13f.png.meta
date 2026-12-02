@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 7da9f49cc8f635f4f93143ca5e11b55e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6872689477121762376
+    second: Lich_Ember_Taunt_208x168_13f_0
+  - first:
+      213: -2396983777899777798
+    second: Lich_Ember_Taunt_208x168_13f_1
+  - first:
+      213: -6291558332859834782
+    second: Lich_Ember_Taunt_208x168_13f_2
+  - first:
+      213: 1414414203963911870
+    second: Lich_Ember_Taunt_208x168_13f_3
+  - first:
+      213: -929862530038371980
+    second: Lich_Ember_Taunt_208x168_13f_4
+  - first:
+      213: 1548165278342278780
+    second: Lich_Ember_Taunt_208x168_13f_5
+  - first:
+      213: 7751931921618527798
+    second: Lich_Ember_Taunt_208x168_13f_6
+  - first:
+      213: 2245923501608569798
+    second: Lich_Ember_Taunt_208x168_13f_7
+  - first:
+      213: -5369501796415037081
+    second: Lich_Ember_Taunt_208x168_13f_8
+  - first:
+      213: 7388583278344637734
+    second: Lich_Ember_Taunt_208x168_13f_9
+  - first:
+      213: 4530468754985370239
+    second: Lich_Ember_Taunt_208x168_13f_10
+  - first:
+      213: 6070543241430251380
+    second: Lich_Ember_Taunt_208x168_13f_11
+  - first:
+      213: -3926500459406151683
+    second: Lich_Ember_Taunt_208x168_13f_12
+  - first:
+      213: 2668384937140319766
+    second: Lich_Ember_Taunt_208x168_13f_13
+  - first:
+      213: -1857122897318919679
+    second: Lich_Ember_Taunt_208x168_13f_14
+  - first:
+      213: -725797872176227308
+    second: Lich_Ember_Taunt_208x168_13f_15
+  - first:
+      213: 5181401876845600367
+    second: Lich_Ember_Taunt_208x168_13f_16
+  - first:
+      213: -7434810505527271598
+    second: Lich_Ember_Taunt_208x168_13f_17
+  - first:
+      213: 5166883424415586132
+    second: Lich_Ember_Taunt_208x168_13f_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_0
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 8
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84468679aa2b06f50800000000000000
+      internalID: 6872689477121762376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_1
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 10
+        width: 108
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0f8e924f33cbed0800000000000000
+      internalID: -2396983777899777798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_2
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 11
+        width: 105
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e9d36c705efa8a0800000000000000
+      internalID: -6291558332859834782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_3
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 12
+        width: 107
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe2980893201a310800000000000000
+      internalID: 1414414203963911870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_4
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 48
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479ed1f94f67813f0800000000000000
+      internalID: -929862530038371980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_5
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 14
+        width: 103
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e6f2d3e103c7510800000000000000
+      internalID: 1548165278342278780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_6
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 54
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636651fd205649b60800000000000000
+      internalID: 7751931921618527798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_7
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 14
+        width: 128
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb841a768f1b2f10800000000000000
+      internalID: 2245923501608569798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_8
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 59
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7612cd3a092bb75b0800000000000000
+      internalID: -5369501796415037081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_9
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 13
+        width: 103
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d8f136855898660800000000000000
+      internalID: 7388583278344637734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_10
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 63
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72c8e644557fde30800000000000000
+      internalID: 4530468754985370239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_11
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 14
+        width: 103
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477391b3ae6ee3450800000000000000
+      internalID: 6070543241430251380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_12
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 65
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff20bab2a44289c0800000000000000
+      internalID: -3926500459406151683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_13
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 13
+        width: 103
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616704e66f1080520800000000000000
+      internalID: 2668384937140319766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_14
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 60
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102cf09709c2a36e0800000000000000
+      internalID: -1857122897318919679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_15
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 12
+        width: 107
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c93324ea27de5f0800000000000000
+      internalID: -725797872176227308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_16
+      rect:
+        serializedVersion: 2
+        x: 2126
+        y: 11
+        width: 105
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e9ce30e8908e740800000000000000
+      internalID: 5181401876845600367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_17
+      rect:
+        serializedVersion: 2
+        x: 2333
+        y: 10
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f54bd8c3f32d890800000000000000
+      internalID: -7434810505527271598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Ember_Taunt_208x168_13f_18
+      rect:
+        serializedVersion: 2
+        x: 2541
+        y: 8
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4571524691574b740800000000000000
+      internalID: 5166883424415586132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Ember_Taunt_208x168_13f_0: 6872689477121762376
+      Lich_Ember_Taunt_208x168_13f_1: -2396983777899777798
+      Lich_Ember_Taunt_208x168_13f_10: 4530468754985370239
+      Lich_Ember_Taunt_208x168_13f_11: 6070543241430251380
+      Lich_Ember_Taunt_208x168_13f_12: -3926500459406151683
+      Lich_Ember_Taunt_208x168_13f_13: 2668384937140319766
+      Lich_Ember_Taunt_208x168_13f_14: -1857122897318919679
+      Lich_Ember_Taunt_208x168_13f_15: -725797872176227308
+      Lich_Ember_Taunt_208x168_13f_16: 5181401876845600367
+      Lich_Ember_Taunt_208x168_13f_17: -7434810505527271598
+      Lich_Ember_Taunt_208x168_13f_18: 5166883424415586132
+      Lich_Ember_Taunt_208x168_13f_2: -6291558332859834782
+      Lich_Ember_Taunt_208x168_13f_3: 1414414203963911870
+      Lich_Ember_Taunt_208x168_13f_4: -929862530038371980
+      Lich_Ember_Taunt_208x168_13f_5: 1548165278342278780
+      Lich_Ember_Taunt_208x168_13f_6: 7751931921618527798
+      Lich_Ember_Taunt_208x168_13f_7: 2245923501608569798
+      Lich_Ember_Taunt_208x168_13f_8: -5369501796415037081
+      Lich_Ember_Taunt_208x168_13f_9: 7388583278344637734
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

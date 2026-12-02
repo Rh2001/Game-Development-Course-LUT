@@ -18,31 +18,31 @@ public abstract class Enemy : MonoBehaviour
     [SerializeField] private GameObject deathEffect;
     [SerializeField] private float deathEffectLifetime = 0.5f;
 
-    [Tooltip("Seconds the body stays after dying, so a death animation can play, before it vanishes in the death effect. 0 removes it at once.")]
+    [Tooltip("Seconds the body stays after dying.")]
     [SerializeField] private float corpseTime;
 
     [Header("Sounds")]
-    [Tooltip("Played once when the enemy first notices the hero. One is picked at random if there are several. Leave empty for silence.")]
+    [Tooltip("Played once when the enemy first notices the hero.")]
     [SerializeField] private AudioClip[] wakeUpSounds;
 
-    [Tooltip("Played when the enemy dies. One is picked at random if there are several. Leave empty for silence.")]
+    [Tooltip("Played when the enemy dies.")]
     [SerializeField] private AudioClip[] deathSounds;
 
     [Tooltip("Volume of the wake-up and death sounds.")]
     [SerializeField, Range(0f, 1f)] private float soundVolume = 1f;
 
     [Header("Drops")]
-    [Tooltip("Chance this kind of enemy drops anything when killed, in percent. If it does, the loot table picks what drops.")]
+    [Tooltip("Chance this kind of enemy drops anything when killed, in percent.")]
     [SerializeField, Range(0f, 100f)] private float dropChance = 30f;
 
-    [Tooltip("What this enemy can drop, and how likely each item is once a drop happens. Leave empty to use the shared EnemyLoot table in Assets/Resources.")]
+    [Tooltip("What this enemy can drop, and how likely each item is once a drop happens.")]
     [SerializeField] private LootTable lootTable;
 
     [Header("Saving")]
-    [Tooltip("Stays dead once killed: the kill goes into the save file, and the enemy doesn't appear when its scene loads again. Bosses always stay dead.")]
+    [Tooltip("Stays dead once killed: the kill goes into the save file, and the enemy doesn't appear when its scene loads again.")]
     [SerializeField] private bool staysDefeated;
 
-    [Tooltip("Name the kill is saved under. Must be unique across the game. Left empty, the enemy's scene and place in the hierarchy are used, so renaming or moving it would forget the kill.")]
+    [Tooltip("Name the kill is saved under.")]
     [SerializeField] private string saveId = "";
 
     protected Rigidbody2D rb;
@@ -64,11 +64,22 @@ public abstract class Enemy : MonoBehaviour
 
     protected virtual bool DealsContactDamage => true;
 
+    // Which way the art faces, for enemies that change shape mid-fight.
+    protected bool SpriteFacesRight
+    {
+        get => spriteFacesRight;
+        set => spriteFacesRight = value;
+    }
+
     // False while an enemy shouldn't be knocked back or interrupted by hits, e.g. mid-attack. It still takes damage.
     protected virtual bool Staggers => true;
 
     // How long the body stays after dying. Enemies with their own death sequence can ask for longer.
     protected virtual float CorpseTime => corpseTime;
+
+    // True while a death sequence of unknown length (e.g. a dying speech) is still going: the body stays past
+    // Corpse Time until it's false.
+    protected virtual bool HoldsCorpse => false;
 
     protected virtual bool StaysDefeated => staysDefeated;
     // The name this enemy's kill is saved under, e.g. for a door that opens once a boss is beaten.
@@ -77,6 +88,8 @@ public abstract class Enemy : MonoBehaviour
     private static readonly List<Enemy> active = new List<Enemy>();
 
     private Collider2D[] colliders;
+    private readonly Collider2D[] boxHits = new Collider2D[16];
+    private static readonly ContactFilter2D HeroBoxFilter = new ContactFilter2D { useTriggers = true };
     private int currentAnimation;
     private ContactFilter2D solidFilter;
     private readonly List<RaycastHit2D> hits = new List<RaycastHit2D>();
@@ -85,6 +98,9 @@ public abstract class Enemy : MonoBehaviour
     // Loading a save restores the world state before the scene loads, so this sees the saved kills.
     protected virtual void Awake()
     {
+        // Needed first: switching off below still runs OnDisable, which unsubscribes from it.
+        health = GetComponent<Health>();
+
         if (StaysDefeated && WorldState.IsSet(DefeatKey))
         {
             Removed = true;
@@ -96,7 +112,6 @@ public abstract class Enemy : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         sprite = GetComponentInChildren<SpriteRenderer>();
         animator = GetComponentInChildren<Animator>();
-        health = GetComponent<Health>();
         rb.freezeRotation = true;
 
         foreach (BoxCollider2D box in GetComponents<BoxCollider2D>())
@@ -130,16 +145,7 @@ public abstract class Enemy : MonoBehaviour
     // Plays from a short-lived object of its own, so the sound isn't cut off when the enemy is destroyed.
     private void PlaySound(AudioClip[] clips)
     {
-        if (clips == null || clips.Length == 0) return;
-
-        AudioClip clip = clips[Random.Range(0, clips.Length)];
-        if (clip == null) return;
-
-        var player = new GameObject($"{name} Sound").AddComponent<AudioSource>();
-        player.transform.position = transform.position;
-        player.outputAudioMixerGroup = VolumeSettings.SfxGroup;
-        player.PlayOneShot(clip, soundVolume);
-        Destroy(player.gameObject, clip.length);
+        Sfx.PlayDetached(clips, transform.position, soundVolume, $"{name} Sound");
     }
 
     private void IgnoreOtherEnemies()
@@ -208,6 +214,24 @@ public abstract class Enemy : MonoBehaviour
     protected float DistanceToHero()
     {
         return Vector2.Distance(hero.transform.position, transform.position);
+    }
+
+    // Damages the hero once if any part of them is inside the box, e.g. a sword swing. 'source' is where the blow
+    // comes from (for knockback); the hit spark goes where the box and the hero overlap. Returns whether it landed.
+    protected bool HitHeroInBox(Vector2 centre, Vector2 size, int damage, Vector2 source)
+    {
+        if (!HeroAlive()) return false;
+
+        int count = Physics2D.OverlapBox(centre, size, 0f, HeroBoxFilter, boxHits);
+        for (int i = 0; i < count; i++)
+        {
+            Rigidbody2D other = boxHits[i].attachedRigidbody;
+            if (other == null || other.gameObject != hero.gameObject) continue;
+
+            heroHealth.TakeDamage(damage, source, Health.OverlapCenter(new Bounds(centre, size), boxHits[i].bounds));
+            return true;
+        }
+        return false;
     }
 
     protected void FaceHero()
@@ -287,7 +311,14 @@ public abstract class Enemy : MonoBehaviour
         if (IsDead || !DealsContactDamage || !HeroAlive()) return;
         if (other.attachedRigidbody == null || other.attachedRigidbody.gameObject != hero.gameObject) return;
 
+        bool wasInvincible = heroHealth.IsInvincible;
         heroHealth.TakeDamage(contactDamage, transform.position, ContactPoint(other));
+        if (!wasInvincible && heroHealth.IsInvincible) OnHitHero();
+    }
+
+    // Called when touching the hero actually hurt them (not when the hit was blocked or they were invincible).
+    protected virtual void OnHitHero()
+    {
     }
 
     // Where touching the hero landed: the middle of where this enemy's hit area and the hero overlap.
@@ -348,6 +379,7 @@ public abstract class Enemy : MonoBehaviour
     private IEnumerator VanishAfterCorpseTime()
     {
         yield return new WaitForSeconds(CorpseTime);
+        while (HoldsCorpse) yield return null;
         Vanish();
     }
 

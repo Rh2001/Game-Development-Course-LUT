@@ -11,6 +11,9 @@ public class InteractionPrompt : MonoBehaviour
     private Collider2D area;
     private InputAction interact;
 
+    // Hero colliders inside the trigger; the hero can have more than one (e.g. a crouching box).
+    private int heroInside;
+
     private void Awake()
     {
         interact = InputSystem.actions.FindAction("Player/Interact", true);
@@ -28,6 +31,18 @@ public class InteractionPrompt : MonoBehaviour
     {
         if (!IsHero(other)) return;
 
+        heroInside++;
+        ShowPrompt();
+    }
+
+    // Brings the prompt back after something else used the bubble, e.g. a conversation, while the hero stayed.
+    public void ShowAgainIfHeroInside()
+    {
+        if (heroInside > 0 && isActiveAndEnabled) ShowPrompt();
+    }
+
+    private void ShowPrompt()
+    {
         bubble.Configure(BubbleOffset(), fontSize);
         bubble.Show(KeyLabel(), this);
     }
@@ -49,8 +64,10 @@ public class InteractionPrompt : MonoBehaviour
 
     private void OnTriggerExit2D(Collider2D other)
     {
-        if (IsHero(other))
-            bubble.Hide();
+        if (!IsHero(other)) return;
+
+        heroInside = Mathf.Max(0, heroInside - 1);
+        if (heroInside == 0) bubble.Hide();
     }
 
     private static bool IsHero(Collider2D other)

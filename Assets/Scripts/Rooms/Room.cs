@@ -4,17 +4,17 @@ using UnityEngine;
 
 public class Room : MonoBehaviour
 {
-    [Tooltip("Collider covering this room's area. The camera is kept inside it while the hero is in this room.")]
+    [Tooltip("Collider covering this room's area.")]
     [SerializeField] private Collider2D cameraBounds;
 
     [Tooltip("Reset this room's enemies when the hero leaves: killed enemies come back and living ones return to where they started.")]
     [SerializeField] private bool respawnEnemies = true;
 
     [Header("Music")]
-    [Tooltip("Music that replaces the level's music while the hero is in this room. The level's music fades out and this fades in; leaving fades back. Leave empty to keep the level's music.")]
+    [Tooltip("Music that replaces the level's music while the hero is in this room.")]
     [SerializeField] private AudioClip music;
 
-    [Tooltip("With no Music set: fade the level's music out to silence while the hero is in this room, e.g. a boss room. A Music Trigger inside can then start the boss music. Leaving the room brings the level's music back.")]
+    [Tooltip("With no Music set: fade the level's music out to silence while the hero is in this room.")]
     [SerializeField] private bool silenceMusic;
 
     [Tooltip("Volume of this room's music.")]
@@ -23,13 +23,13 @@ public class Room : MonoBehaviour
     [Tooltip("Seconds the music takes to fade from the level's to this room's, and back again when the hero leaves.")]
     [SerializeField] private float musicFadeTime = 1.5f;
 
-    [Tooltip("Off: the music loops the whole clip. On: it plays the intro once, then loops between Music Loop Start and Music Loop End.")]
+    [Tooltip("Plays the intro once, then loops between Music Loop Start and Music Loop End instead of the whole clip.")]
     [SerializeField] private bool useMusicLoopPoints;
 
-    [Tooltip("Sample where this room's music loop starts. The music plays from the very beginning once (the intro), then jumps back here every time it reaches Loop End. Only used when Use Music Loop Points is on.")]
+    [Tooltip("Sample where this room's music loop starts.")]
     [SerializeField, Min(0)] private int musicLoopStart;
 
-    [Tooltip("Sample where this room's music loop ends and jumps back to Loop Start. Anything after it (usually a fading tail) never plays. Only used when Use Music Loop Points is on.")]
+    [Tooltip("Sample where this room's music loop ends and jumps back to Loop Start.")]
     [SerializeField, Min(0)] private int musicLoopEnd;
 
     public static Room Current { get; private set; }

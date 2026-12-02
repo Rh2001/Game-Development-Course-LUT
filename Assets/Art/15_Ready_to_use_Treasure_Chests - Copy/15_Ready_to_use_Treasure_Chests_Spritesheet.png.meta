@@ -1,0 +1,7741 @@
+fileFormatVersion: 2
+guid: 60b1e924f0d7a7f44bcc9ea4d9ba807e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7118362333643755696
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_0
+  - first:
+      213: 8199589436160955414
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_1
+  - first:
+      213: -7263140132419363904
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_2
+  - first:
+      213: -4694591085603800979
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_3
+  - first:
+      213: -5109906018922203292
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_4
+  - first:
+      213: -3201819117048339128
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_5
+  - first:
+      213: -1047932079032429577
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_6
+  - first:
+      213: 8291223470443896462
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_7
+  - first:
+      213: -8209256888158903250
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_8
+  - first:
+      213: 3859982962429716265
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_9
+  - first:
+      213: -4643179058479596728
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_10
+  - first:
+      213: -7367544707664696619
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_11
+  - first:
+      213: -4618496640404596883
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_12
+  - first:
+      213: -9218964940996808114
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_13
+  - first:
+      213: 5538078434911321580
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_14
+  - first:
+      213: -4975233351130569379
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_15
+  - first:
+      213: -4351255770569934684
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_16
+  - first:
+      213: 5485641640155714163
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_17
+  - first:
+      213: 7872794747340381119
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_18
+  - first:
+      213: 695756977841916914
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_19
+  - first:
+      213: -7792956731337660944
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_20
+  - first:
+      213: 128884496623023822
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_21
+  - first:
+      213: -5626982342678136051
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_22
+  - first:
+      213: -8964083050623983937
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_23
+  - first:
+      213: 7596675294929271709
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_24
+  - first:
+      213: 5965636273839552276
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_25
+  - first:
+      213: 8877554083525959005
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_26
+  - first:
+      213: -3617016483268899908
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_27
+  - first:
+      213: 4697361187023842016
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_28
+  - first:
+      213: -2431275532468516099
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_29
+  - first:
+      213: 7276692917583971304
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_30
+  - first:
+      213: 6289130568139678161
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_31
+  - first:
+      213: 2960951065466653205
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_32
+  - first:
+      213: 2697448694380123614
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_33
+  - first:
+      213: 8656866236042865503
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_34
+  - first:
+      213: 1369638695381832758
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_35
+  - first:
+      213: -3089067932321526292
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_36
+  - first:
+      213: -1850746130327642615
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_37
+  - first:
+      213: 8757058322312704094
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_38
+  - first:
+      213: 8942184962852596556
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_39
+  - first:
+      213: -8214715484450488428
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_40
+  - first:
+      213: -5023510896247726123
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_41
+  - first:
+      213: 2393093304955519820
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_42
+  - first:
+      213: 5900295060269381428
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_43
+  - first:
+      213: 4361295876164954194
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_44
+  - first:
+      213: 1062617635422833293
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_45
+  - first:
+      213: -1726276077834100103
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_46
+  - first:
+      213: 8625793578033976156
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_47
+  - first:
+      213: -2989385357460834719
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_48
+  - first:
+      213: -7901168419659775073
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_49
+  - first:
+      213: 790849615447307927
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_50
+  - first:
+      213: -4857631962406297436
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_51
+  - first:
+      213: 7304842400889741264
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_52
+  - first:
+      213: 8198174838059396323
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_53
+  - first:
+      213: 8104171783686278155
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_54
+  - first:
+      213: -449648325456157187
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_55
+  - first:
+      213: 8020423565310643441
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_56
+  - first:
+      213: 3488370770403786653
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_57
+  - first:
+      213: 8795248947460271705
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_58
+  - first:
+      213: -2552991474834313296
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_59
+  - first:
+      213: 8359052888392379472
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_60
+  - first:
+      213: 2342541698489380187
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_61
+  - first:
+      213: -655488718079059800
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_62
+  - first:
+      213: 5796734678563106361
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_63
+  - first:
+      213: -6592013258564484747
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_64
+  - first:
+      213: -6256629713047150285
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_65
+  - first:
+      213: 9042762584796755958
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_66
+  - first:
+      213: -4994744906925248076
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_67
+  - first:
+      213: -5654033199178632117
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_68
+  - first:
+      213: -6807800082314735460
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_69
+  - first:
+      213: 2825678045625339145
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_70
+  - first:
+      213: 1738613385935824139
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_71
+  - first:
+      213: -3843284591746692167
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_72
+  - first:
+      213: -132782844759327720
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_73
+  - first:
+      213: -3295000252911520980
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_74
+  - first:
+      213: -4574701159657797966
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_75
+  - first:
+      213: 3591510110635445353
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_76
+  - first:
+      213: -1241731105258822183
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_77
+  - first:
+      213: 672605150948885511
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_78
+  - first:
+      213: -798269667316959401
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_79
+  - first:
+      213: -8747790914243356692
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_80
+  - first:
+      213: -242583838320361457
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_81
+  - first:
+      213: 6520632118920418962
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_82
+  - first:
+      213: -5134350089505094580
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_83
+  - first:
+      213: -2481172896520358523
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_84
+  - first:
+      213: 5000534862903654965
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_85
+  - first:
+      213: 146036766093308617
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_86
+  - first:
+      213: 5195461625700953302
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_87
+  - first:
+      213: 4502062217168965132
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_88
+  - first:
+      213: 1201270952663147954
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_89
+  - first:
+      213: -7041517570055664277
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_90
+  - first:
+      213: -3101503399299966454
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_91
+  - first:
+      213: 4199568324049291956
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_92
+  - first:
+      213: -4764926632656322034
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_93
+  - first:
+      213: 6237802304632851862
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_94
+  - first:
+      213: 3806836030833813642
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_95
+  - first:
+      213: -1723085551351211887
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_96
+  - first:
+      213: -3712052224730478361
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_97
+  - first:
+      213: 9166744035910403424
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_98
+  - first:
+      213: 8752363200502359725
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_99
+  - first:
+      213: -6913027072507714077
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_100
+  - first:
+      213: 5042583500988124499
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_101
+  - first:
+      213: 6377779593414660781
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_102
+  - first:
+      213: -6921183430064604604
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_103
+  - first:
+      213: 695292635699812036
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_104
+  - first:
+      213: -8119019979552420350
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_105
+  - first:
+      213: 2310583511273549761
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_106
+  - first:
+      213: -6033454964051322404
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_107
+  - first:
+      213: 1419295036663338278
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_108
+  - first:
+      213: -7379187203745221945
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_109
+  - first:
+      213: 6673405569111447801
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_110
+  - first:
+      213: 6526049471579330043
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_111
+  - first:
+      213: 4562066146612065393
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_112
+  - first:
+      213: 1590377169303566918
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_113
+  - first:
+      213: -3967646222593125113
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_114
+  - first:
+      213: -3256235825697271431
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_115
+  - first:
+      213: -7294314349914588876
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_116
+  - first:
+      213: 4123464785062236733
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_117
+  - first:
+      213: 45511626226551892
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_118
+  - first:
+      213: -4075343817755696541
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_119
+  - first:
+      213: 1610310904940506422
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_120
+  - first:
+      213: 2526871655429449448
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_121
+  - first:
+      213: -7421275605240667364
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_122
+  - first:
+      213: 6755279797472625571
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_123
+  - first:
+      213: 8922437034650480528
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_124
+  - first:
+      213: -8439656059687265825
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_125
+  - first:
+      213: -1556394414446550276
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_126
+  - first:
+      213: -7973079480086066252
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_127
+  - first:
+      213: -8115847623816887856
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_128
+  - first:
+      213: 8836082388449694794
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_129
+  - first:
+      213: 1683333748785630706
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_130
+  - first:
+      213: -2660010233578579046
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_131
+  - first:
+      213: 7054441235336600540
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_132
+  - first:
+      213: -7195333106734810586
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_133
+  - first:
+      213: -6235201233505563070
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_134
+  - first:
+      213: 7116554222353151244
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_135
+  - first:
+      213: 3870586199449076752
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_136
+  - first:
+      213: 2880325122513838375
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_137
+  - first:
+      213: -281348937746592566
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_138
+  - first:
+      213: -397181026244085691
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_139
+  - first:
+      213: -947407778733664541
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_140
+  - first:
+      213: -4427641229055116038
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_141
+  - first:
+      213: 7617776915933760932
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_142
+  - first:
+      213: -5472042877888689576
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_143
+  - first:
+      213: 4388688362534592321
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_144
+  - first:
+      213: -904868303734533450
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_145
+  - first:
+      213: -5304972116596730765
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_146
+  - first:
+      213: 6436575962271941501
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_147
+  - first:
+      213: -556336492124555960
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_148
+  - first:
+      213: -6928623717594414785
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_149
+  - first:
+      213: -2214917627396487751
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_150
+  - first:
+      213: 176386611704697945
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_151
+  - first:
+      213: 8412600409456667559
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_152
+  - first:
+      213: -2750660859080496415
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_153
+  - first:
+      213: -5785521742606041889
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_154
+  - first:
+      213: -6530179341244686262
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_155
+  - first:
+      213: 1505583779447245804
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_156
+  - first:
+      213: 577188578491960868
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_157
+  - first:
+      213: -6469209372205760419
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_158
+  - first:
+      213: -2984126094436719676
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_159
+  - first:
+      213: 387209994867417295
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_160
+  - first:
+      213: 623628416352907466
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_161
+  - first:
+      213: -2470952391077202323
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_162
+  - first:
+      213: -534467732129212701
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_163
+  - first:
+      213: 5652882856138954142
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_164
+  - first:
+      213: -4947392833825908855
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_165
+  - first:
+      213: -6970618099777042212
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_166
+  - first:
+      213: 386327346806276662
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_167
+  - first:
+      213: -8439306743910675206
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_168
+  - first:
+      213: 5906425687047773334
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_169
+  - first:
+      213: -5629266895206020121
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_170
+  - first:
+      213: 3957175634633360366
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_171
+  - first:
+      213: 5166031802652951761
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_172
+  - first:
+      213: 2768680266736146037
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_173
+  - first:
+      213: -1648488197595071168
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_174
+  - first:
+      213: 4761905706249294111
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_175
+  - first:
+      213: 6158497405732370044
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_176
+  - first:
+      213: -3466175080098938595
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_177
+  - first:
+      213: -4887587765540938940
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_178
+  - first:
+      213: -8777804616580156232
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_179
+  - first:
+      213: -7290951464526124648
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_180
+  - first:
+      213: -8939153169516497587
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_181
+  - first:
+      213: -4868451659766534373
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_182
+  - first:
+      213: -7096696967589346905
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_183
+  - first:
+      213: 4870092295189897452
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_184
+  - first:
+      213: -1681975095255548545
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_185
+  - first:
+      213: -626314595893498810
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_186
+  - first:
+      213: -4353087565202784395
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_187
+  - first:
+      213: 4085603405688181894
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_188
+  - first:
+      213: -1743523128611591182
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_189
+  - first:
+      213: -2956016333909096562
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_190
+  - first:
+      213: 8197989196770630649
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_191
+  - first:
+      213: -4112093373736249688
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_192
+  - first:
+      213: -6388416608169113253
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_193
+  - first:
+      213: -4877880994123938405
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_194
+  - first:
+      213: -8165596198907393296
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_195
+  - first:
+      213: 1893853998733701194
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_196
+  - first:
+      213: 1447628475380219582
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_197
+  - first:
+      213: -7888633948185441949
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_198
+  - first:
+      213: 6600237120156491582
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_199
+  - first:
+      213: 392469019910989224
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_200
+  - first:
+      213: -473630862273983474
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_201
+  - first:
+      213: 2861928865313222285
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_202
+  - first:
+      213: -5023620400040361661
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_203
+  - first:
+      213: -4782571872946849303
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_204
+  - first:
+      213: 6374565973484377818
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_205
+  - first:
+      213: -6885105336879212267
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_206
+  - first:
+      213: 7506313716527803620
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_207
+  - first:
+      213: -1591723556660429334
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_208
+  - first:
+      213: 5027165021905409519
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_209
+  - first:
+      213: 9065085990400876891
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_210
+  - first:
+      213: -2950632232091148837
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_211
+  - first:
+      213: -1843820739091104905
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_212
+  - first:
+      213: -5364124973512782317
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_213
+  - first:
+      213: 4771479075828923060
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_214
+  - first:
+      213: 6340429047599744015
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_215
+  - first:
+      213: 6167563697713432125
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_216
+  - first:
+      213: -7092522172125678979
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_217
+  - first:
+      213: 4700153064232621449
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_218
+  - first:
+      213: 6817439615556587043
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_219
+  - first:
+      213: -5215143307775996230
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_220
+  - first:
+      213: -8718053082369340947
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_221
+  - first:
+      213: -2787497036962244402
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_222
+  - first:
+      213: 442860574059106530
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_223
+  - first:
+      213: 7630215832395453122
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_224
+  - first:
+      213: -8635500433655440973
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_225
+  - first:
+      213: -7857367646094904954
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_226
+  - first:
+      213: 2068912431413547225
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_227
+  - first:
+      213: -3149198871154197726
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_228
+  - first:
+      213: -388954720994241199
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_229
+  - first:
+      213: -3309757763468664349
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_230
+  - first:
+      213: 7313120049154367
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_231
+  - first:
+      213: 5218436988196860556
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_232
+  - first:
+      213: 110975630735233950
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_233
+  - first:
+      213: -8704923402235954310
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_234
+  - first:
+      213: 7997789874070037926
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_235
+  - first:
+      213: 7277261974269749284
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_236
+  - first:
+      213: -4379679507062928221
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_237
+  - first:
+      213: -4286642404429365374
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_238
+  - first:
+      213: 5865488297987276243
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_239
+  - first:
+      213: -2709451262987611305
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_240
+  - first:
+      213: 8058743454380141340
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_241
+  - first:
+      213: -4382208732309190190
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_242
+  - first:
+      213: -7451188889185669917
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_243
+  - first:
+      213: -8614250464007930366
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_244
+  - first:
+      213: -8665141623452666224
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_245
+  - first:
+      213: 308957911582788156
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_246
+  - first:
+      213: -761622540041080608
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_247
+  - first:
+      213: 4484920943316613746
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_248
+  - first:
+      213: 7090584804936588942
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_249
+  - first:
+      213: 5082617059122069525
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_250
+  - first:
+      213: 1639886873499792274
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_251
+  - first:
+      213: 1205458457022697551
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_252
+  - first:
+      213: 4690308564051388718
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_253
+  - first:
+      213: 7319223137637064036
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_254
+  - first:
+      213: 8371904996251071847
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_255
+  - first:
+      213: -7222434134472704443
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_256
+  - first:
+      213: -7020325412682505249
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_257
+  - first:
+      213: 5402362957937615881
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_258
+  - first:
+      213: 2174197263199869874
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_259
+  - first:
+      213: -7433192840710424976
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_260
+  - first:
+      213: 8558702166775086452
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_261
+  - first:
+      213: -1224139463460946813
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_262
+  - first:
+      213: 1395991428088314548
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_263
+  - first:
+      213: 1241277303223060059
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_264
+  - first:
+      213: 4256923967312060915
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_265
+  - first:
+      213: -4748998361939962686
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_266
+  - first:
+      213: -5523424205641540946
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_267
+  - first:
+      213: -3862062052124545056
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_268
+  - first:
+      213: -906177486498810740
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_269
+  - first:
+      213: -7271300372817844961
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_270
+  - first:
+      213: 4733407423343440327
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_271
+  - first:
+      213: -4880875312138217823
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_272
+  - first:
+      213: 4994596646023620212
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_273
+  - first:
+      213: 1051580533167119769
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_274
+  - first:
+      213: -7073072871794645479
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_275
+  - first:
+      213: 5449760431638281958
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_276
+  - first:
+      213: -1842016568337906487
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_277
+  - first:
+      213: -1688720877465190009
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_278
+  - first:
+      213: 6736446152751757636
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_279
+  - first:
+      213: 8829453252428099082
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_280
+  - first:
+      213: -3312373424605972099
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_281
+  - first:
+      213: 3382622778385573153
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_282
+  - first:
+      213: 1649059799715928875
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_283
+  - first:
+      213: -572841603002435982
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_284
+  - first:
+      213: -8191081773685340355
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_285
+  - first:
+      213: 9003525744935265329
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_286
+  - first:
+      213: 2454897953863639260
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_287
+  - first:
+      213: 3101841510634618290
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_288
+  - first:
+      213: 677032763804975755
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_289
+  - first:
+      213: -954926846861487160
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_290
+  - first:
+      213: 973904855701206593
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_291
+  - first:
+      213: -4243053059929445432
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_292
+  - first:
+      213: -7444267491747185705
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_293
+  - first:
+      213: -1448575412136565955
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_294
+  - first:
+      213: -7374694714562662742
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_295
+  - first:
+      213: 3387274708724860565
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_296
+  - first:
+      213: -2120684427119284422
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_297
+  - first:
+      213: 471900156089583307
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_298
+  - first:
+      213: -377324331380178492
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_299
+  - first:
+      213: -819998044251822187
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_300
+  - first:
+      213: -7068379977582986189
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_301
+  - first:
+      213: -2422467647462513826
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_302
+  - first:
+      213: 1639217697276753270
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_303
+  - first:
+      213: -5894285614199709768
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_304
+  - first:
+      213: 4694741489242756469
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_305
+  - first:
+      213: -8639675325426566742
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_306
+  - first:
+      213: -3036882577680255411
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_307
+  - first:
+      213: 3093142352671582977
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_308
+  - first:
+      213: 6687283121500167339
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_309
+  - first:
+      213: 2919077843161694902
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_310
+  - first:
+      213: -4659723429513793352
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_311
+  - first:
+      213: -5357673875791783155
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_312
+  - first:
+      213: -3964395603768399543
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_313
+  - first:
+      213: 3461588908514397131
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_314
+  - first:
+      213: -551370052868918579
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_315
+  - first:
+      213: -3570983579265062812
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_316
+  - first:
+      213: -1812007663205448642
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_317
+  - first:
+      213: 8223124703122638300
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_318
+  - first:
+      213: 4295558225179928431
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_319
+  - first:
+      213: -2692053896948111273
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_320
+  - first:
+      213: 8890959460416319632
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_321
+  - first:
+      213: 8333750776243183523
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_322
+  - first:
+      213: 2964317750762001428
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_323
+  - first:
+      213: 4984823180244377296
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_324
+  - first:
+      213: -4113294311819181843
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_325
+  - first:
+      213: -2900198882860847939
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_326
+  - first:
+      213: 7361246183418587732
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_327
+  - first:
+      213: -5063744823454730394
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_328
+  - first:
+      213: 1960556637145980872
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_329
+  - first:
+      213: -1964419520387457658
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_330
+  - first:
+      213: 6236027605488400009
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_331
+  - first:
+      213: 7068726398423192563
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_332
+  - first:
+      213: 3628481659807931729
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_333
+  - first:
+      213: -1667628609098523517
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_334
+  - first:
+      213: 4831532736381967759
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_335
+  - first:
+      213: -9133604359876726159
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_336
+  - first:
+      213: -1610770966652808
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_337
+  - first:
+      213: 2978334932922954583
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_338
+  - first:
+      213: -8767576583958510633
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_339
+  - first:
+      213: 4054109805866167372
+    second: 15_Ready_to_use_Treasure_Chests_Spritesheet_340
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: chest_00_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c326d7ffbd6a6e341850b532e0b86c53
+      internalID: -235198740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_01
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d80a57b75309b645af0919a42d8afa7
+      internalID: 1918921803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_02
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92911c19643275d4bbe178a11ba1e9b1
+      internalID: -714924115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_03
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52b7e831da2ff3548bb12c593fd550a5
+      internalID: 1291788135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_04
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 667efcc6c36f895479682aec03e20f4f
+      internalID: 910555113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_05
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23ae8a65de051b448a52807387b4a148
+      internalID: -237198577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_06
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c50f48d6b206a1c47a7c74accc6d8da7
+      internalID: -1069498368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_07
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5e80abdb9afd4347929c4c58bacd78c
+      internalID: 742023316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30441522ca27ee9409f564e82f085448
+      internalID: -2141203871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_09
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aadcb35c792bc014ea4b44c5ce20854b
+      internalID: -1988547457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_10
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7699dd3c1875683469dcbfef7b85cb09
+      internalID: 2062118051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_11
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e70840410b5b77441a81c7c7457d37bc
+      internalID: -360630617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd522642c3737c64589bfcf71144b21b
+      internalID: -462671617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_13
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99f278cf8a8b469448b465e70ecb4815
+      internalID: -206676791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_14
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62557ed2a98caa24cab3aeb283d9058f
+      internalID: 906297744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_15
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5790f25a0902f24c931ffc28b0e4402
+      internalID: 1132046993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0275aff6b971d9643a1cf96f9dc02aac
+      internalID: -1222735627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_17
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b6373c541cc2a247b822b1cb8854bbd
+      internalID: 1837252617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_18
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dfff4b7f38d5e44694a7a54fa3130af
+      internalID: -533395696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_19
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58d307f99bf1def478f0ffc341f8893b
+      internalID: 2092225543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_00_20
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 528
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba57461fdc68e8146adbefae3ae5c225
+      internalID: -685121905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dcf87173c6c2d7489271ae6ac440401
+      internalID: -1895870041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_01
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0794c40b249a0e4e9c69724f848d22e
+      internalID: 1270131550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_02
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bc16e6ede0065c41afab026549fc597
+      internalID: -1201218921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_03
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99771df7af73b084ab1b17ef5ca22758
+      internalID: 173542576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_04
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e818752acba12824386ef62334bd2e89
+      internalID: 769182798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_05
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f5b22986d7665941bbd1329126db5e9
+      internalID: -2077554978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_06
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47b701865aa17194aa876398539f83bf
+      internalID: 2102696590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_07
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 513344dd263ea6749a20201f51dade1d
+      internalID: 1148470387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7316af922dda4194cbd177d0d3be8e60
+      internalID: -1216135144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_09
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94192248ac25e914ebd099842f2b554f
+      internalID: -1539482341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_10
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d0b99117255bca4cae67e97dcd370c3
+      internalID: -1051731486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_11
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67b44073db50e8c458f7361c7c3e691e
+      internalID: 1758145597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfb44780b2476154e88b76c2a3c15ff7
+      internalID: -1673897077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_13
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70914a6585351bc43b218de0c3c982d4
+      internalID: -1511171400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_14
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7998332d5d1f83f4882614301a079919
+      internalID: 122696503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_15
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a9ebe05bc44e59499823931d9caa03a
+      internalID: 953357000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7596b8fecedddf4790d2463e7f4c9fb
+      internalID: 537420232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_17
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97d96403bbe22b64bb9df8e3a6bd1c8d
+      internalID: -1745569549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_18
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ad0d1b2a46dc5144b98c1479fea4fad
+      internalID: 1827354649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_19
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a219511168c5c754299965e30543a92c
+      internalID: 1726067806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_01_20
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 488
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4296f0a77e3c9e44eb48ec41746a19ab
+      internalID: -6340014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fed4becd6467528419c40968b67d6520
+      internalID: 984721307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_01
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de1df5bb551108e4cbc78c2a61d77533
+      internalID: 150967366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_02
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa90adb2e40c9e9418ec1a5dd388237d
+      internalID: -1860959004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_03
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8749cf9267321af42b4520376312f1a9
+      internalID: 1743938530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_04
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09b35783324dbbd4685d443402b6327b
+      internalID: 885316157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_05
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52e5429181cb11947ac8c38093ddebb1
+      internalID: 642352163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_06
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baec5df2c1926784f9d73cf8483eb4e1
+      internalID: -90078868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_07
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63b6c31935e5dbf4aab23a6304642285
+      internalID: -1141759993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d852c1f739aaa304fbaed857a853c64e
+      internalID: -1443260701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_09
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfb1349e582c7e347a104c214c3f894d
+      internalID: -796077749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_10
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5676b6d3609f6ba4197ea9af6bcccb14
+      internalID: -1744069676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_11
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdef37c0b456f1d4cab4e5c0c0cd662d
+      internalID: 708051208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec3e862d61be4c2448d4b45de9a13131
+      internalID: 1354166666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_13
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b3c0a81c18f91047b4ff0df2c60e310
+      internalID: 1868055464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_14
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5247399a5fa26734c9958b7b473fceb0
+      internalID: -1988032180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_15
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07f0946a5f2923f45afe71aa9a99ce8e
+      internalID: -1480549891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1dc2a740330da14bbe66ad1db4b6c0b
+      internalID: 1215871510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_17
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67ee36982dd66a549b5507ad74d0d320
+      internalID: 2050961158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_18
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e25c72ab50ae9a43bf60baece17a8ff
+      internalID: -2036949203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_19
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cceca450cc7049438bf7882d95001ee
+      internalID: -2108531009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_02_20
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 448
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1245b59d50a45f41a1575c9fd5802ed
+      internalID: 1555738016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4cb9330d7a99e44dae09c3e65e3b045
+      internalID: -1083988179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_01
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95cf15389863501408ea631a2c807956
+      internalID: 404722734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_02
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c89c6d605cb98924787428f05711e9e3
+      internalID: -540254097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_03
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c649dca21a49774c888883fe45b7e5c
+      internalID: -1556584803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_04
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0582ebd0656d6eb469e6657cbebe0c6e
+      internalID: -1807526189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_05
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9a3f0b6052c56e488d19ee035863bf4
+      internalID: 36655018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_06
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1d583288e40adf4fb28e3fda7e5f8e0
+      internalID: -1736425216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_07
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5037bc38443bda340945e22edf476c12
+      internalID: 945397728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef0908cbd9d5c304992971eb1134be0c
+      internalID: -1021650433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_09
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99601d59e0a4aa9499205a4a0c6b7293
+      internalID: -1454877666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_10
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1d880a6278e6704c88ccc182c15dc62
+      internalID: -693303232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_11
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be388f3a61e5931449a79e016053d859
+      internalID: 30647547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca4b9392702bb794ca0a810b13eb6579
+      internalID: -1421379706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_13
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a19c15d7af4ccf409653f8a6073c069
+      internalID: 1272882279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_14
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce1e64e86b629fc4fa426645eb107b0a
+      internalID: 109935287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_15
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1160b723b69c1874e996ae824df69fe1
+      internalID: -1243780748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b320c5af5aec7a64b898d17a264bee57
+      internalID: -1073524441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_17
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73c0df6905bdb924ba058587d125a45d
+      internalID: -1158299399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_18
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df4589db50616c04aa2888641b4b00c2
+      internalID: -1099204609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_19
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9da0f988fc280864c930dbde8035c723
+      internalID: 1498598862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_03_20
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 408
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a650c33bb7730e0468c42b291112eca7
+      internalID: 1661399798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13c090eca3ae92248ac1b4202eef715a
+      internalID: -1206721803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_01
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9984fb02f671e146acd71a1b3837788
+      internalID: -1216818277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_02
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91f7c88772780b74aa41e5b8c977024a
+      internalID: 767001868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_03
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d71c18b56a9961c4f9f294198f4cebb9
+      internalID: -228547708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_04
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c428aeb387b395444a4199083443f38a
+      internalID: 1451591283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_05
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1a2223746460b9469059f49933ddc44
+      internalID: -143023974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_06
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa0308e3e265a6f46ab810fe66880e55
+      internalID: 70128741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_07
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a642e9d227426434d8a988ce117c3146
+      internalID: -553938648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21c97b077b628e847a6dfae5d95dc5e6
+      internalID: 1502163355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_09
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf8b9a20e32701e42918af2b0ec31e6b
+      internalID: 2043372568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_10
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f81386d98bc3ed4494e24af1a245040
+      internalID: -948460426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_11
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25fbb439c0a382a4ba1ad0252a59e178
+      internalID: 1415841699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c456b2e2dcdcd6f4db2e6921bf4b7d85
+      internalID: 2054934171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_13
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32ee7c1939ed41c4ca44b5dfac6b5304
+      internalID: 1485547906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_14
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de5885f63fdb9b346ab52427b7c4eff5
+      internalID: -1148996865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_15
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3539d9baf037694092f08a147d367e5
+      internalID: 1047426271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 642965ef0096e9940a826a4346b32e8c
+      internalID: -1525655302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_17
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d97ec4dfff7587498d6db99e27c7a95
+      internalID: -1600255740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_18
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0500d8fda64d3e8428f7ceacbd5fdef5
+      internalID: 1458042667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_19
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44c34a1996edad94f8bc22d9e257850b
+      internalID: 1269461968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_04_20
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 368
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67dc066fce1d47240bf84db041763f84
+      internalID: 1170994822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae2eb9cb24aa5f4438def8174eecb73a
+      internalID: 1432055075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_01
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b64bbfbf4b654142a9998c8830a0c70
+      internalID: -1753030856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_02
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cd001a1ac8278b42860c5a1d0f3290c
+      internalID: -1918056674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_03
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0086c2138880486438e43eb14f6463ea
+      internalID: -1834543333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_04
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c46246d424b621141a5888203e8eb122
+      internalID: 366875160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_05
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00e26cce0ee1f2743b5ac71487003c32
+      internalID: -317278897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_06
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c236c1ea360eaf4aab129b41dd3ba65
+      internalID: 1116729610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_07
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d556e78e438f7b498724336364a8801
+      internalID: -2075621914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f2d197677626ca48b1a6822f28f4b72
+      internalID: -1524499899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_09
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2019c516c68669540bae327b075eea89
+      internalID: 2007808390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_10
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a77df57a27d6f9a459898d44f15849be
+      internalID: -1205234866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_11
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a05344baefea7d74bbe2ea153e0e7245
+      internalID: -1656358936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46214fe95e6bdca4ca7ebacdaf9ce520
+      internalID: -1076969305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_13
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dba5f3af7a8978f479edf76f52e71faf
+      internalID: 1626851544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_14
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1e4a91d762943b49b7f2bfa94e4239e
+      internalID: -88572304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_15
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8930e9f9495dd64d9181255d427c1b9
+      internalID: 791009937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 431096a8b96b0f149aeb71d86a178bf3
+      internalID: -702525452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_17
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5f87cbd6d1a08d40abfab926e05af97
+      internalID: 1638704982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_18
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cb459e37685ef54b915a302746161d8
+      internalID: -2100923171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_19
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d74e63c4e5d14d498ce1c8aeeb38424
+      internalID: 1420081615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_05_20
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 328
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a217ed1089261b4ab0bd765fe919869
+      internalID: 688545602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6b4cca10228f0347af36bc4d9395b48
+      internalID: -86847465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_01
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 074fe8d719270584b875ac4dc8a9c153
+      internalID: -1756360478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_02
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4414364b2f2092b43ae5f4b67b94723f
+      internalID: 345521086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_03
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ed367d4c33990f4da4201acae78d371
+      internalID: -1956583142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_04
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e55c6d7544311c0439754bc6a62aa2fd
+      internalID: -1508231009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_05
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49f1ec2aaf9beee47adc8bc55eb7a380
+      internalID: 1551376296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_06
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd109b5538c08cd4cae763cf4afeb193
+      internalID: -347001816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_07
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0388a8da50fcc6649866cc744b94ce12
+      internalID: -735018708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f804db743efcfe488a1fa1d74e50c7d
+      internalID: 1622341508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_09
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13d2858f5c867244db83522733ad7755
+      internalID: -1208437614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_10
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7255856ee70e7c048bba1df2fd01750d
+      internalID: 56109690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_11
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd9cbe438c8986a4a85373dc40d9ae62
+      internalID: -1103720497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40229519afea60548aa35ee54008a3fd
+      internalID: -1572308158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_13
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f171fd396c883134fbb4c60d7b8a886e
+      internalID: 637508513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_14
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 120482a1580b99548aa5ab8b8181bff1
+      internalID: 1950889656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_15
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f547c8d39a8aa74a807c47e64059931
+      internalID: -2024580510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 608e5e749dd153b4bb78449b28223739
+      internalID: -412807470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_17
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdad26cbc82528349851575843c2181c
+      internalID: -347605210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_18
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4da66889c8a4cfd4da187140cde2f114
+      internalID: 1668469533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_19
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e974843a88ec4364a86ed6b63c12c503
+      internalID: 1648768591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_06_20
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 288
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23618816fbef7f54da13b789eff61625
+      internalID: 1470002194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61b272ebba264004cb232b1a4df94f6a
+      internalID: -1394863363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_01
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80eca4becb72baa468cf093361a54c15
+      internalID: -140120756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_02
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 628a4550a6b282448ba23b1efac87bcb
+      internalID: -1316901581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_03
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7400252a3759c84ea1c342d72c1de7b
+      internalID: 694228100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_04
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 762abcc890eaf454a98c1f1e40d12344
+      internalID: 1386534740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_05
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c257643f1639bc46bf47a56c291bf72
+      internalID: 1985209155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_06
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9939b4dba4c4d5b4f93d97e8c90885db
+      internalID: 656847280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_07
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43671142e60a0eb4d912e59a906ea8cf
+      internalID: -48690726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e732cca91260cd458bce87d73396aeb
+      internalID: 1362468752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_09
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d006a4819f38e844a70ec1c981d50b7
+      internalID: 1243770571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_10
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8c4e4c3e26689a46acadcd2c4cc9de9
+      internalID: -829983933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_11
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1df8abe080649642ad4b2e68390ff2e
+      internalID: 52035049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fe0ce9a170b2364d84407bb95a9fb18
+      internalID: -1759909073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_13
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 224966712b6adb847ba47a5cec2e4c40
+      internalID: -2083278051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_14
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df14c768e645c60488f85643e9b92d85
+      internalID: -1078547207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_15
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac5287cb1d2ea864587c1653f7ea1f00
+      internalID: 2036667061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1b7fad87f24b80468d9afe9c98b9106
+      internalID: 2019560874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_17
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5686baa28e6499c4b87ec174fc0c7737
+      internalID: -708525463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_18
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6285638836a70774f9e0c4a086793a28
+      internalID: 1632925910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_19
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e75fc7f46dc73694b8a89fa88a1bb628
+      internalID: 1590458647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_07_20
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 248
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a85b2f42c3c3bf443bddcdfa6db23d76
+      internalID: 785099463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c46feb3846b075748b43743f19cf02fc
+      internalID: -2069654287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_01
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e40a9757f7c2944099e0a5c983fcf5f
+      internalID: 1329676780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_02
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4740319a106857a4992b45f4f9a9fc7d
+      internalID: 789024199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_03
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c711289e3ef05d54d9d2726b807dfb11
+      internalID: 72784622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_04
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cefbea0930a17b4478dc1f01794b4596
+      internalID: 1752653555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_05
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7f59d687b09f8a4c92f471602def399
+      internalID: 599658393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_06
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1624086a2ec3ab140b0e1d1f4138d483
+      internalID: 761574467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_07
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fbc436d0af25d44eb703fa67a83d786
+      internalID: -1999235690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93ec031562fdb4147bdfad2039202f9d
+      internalID: 1104077699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_09
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a37f342f75e5cf64bb77010639e45694
+      internalID: -1799809279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_10
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0c2d7345f329654f849c4712ac5b0d5
+      internalID: 294575850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_11
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bbf102d6f1942c4ab420fa3a520a6b8
+      internalID: -713657165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3815065f81b4b04bbd3ed30d454567a
+      internalID: -2110498132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_13
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0f3bda93779a4945b6aa752e1598d61
+      internalID: -1013315681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_14
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ec719ea2ec2c214dbd1be789a376cc0
+      internalID: -1817817390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_15
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6248831a77ef7e46bc3f6429e2a1b95
+      internalID: -1818039534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b692c2e18a2d94f4a9469f3dc541008c
+      internalID: 2019550801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_17
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 374513d3659f07d4e95da01a72177716
+      internalID: -1014527152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_18
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fc0a658d58ef054692349fe4995db2a
+      internalID: 10110783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_19
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d72ff1de889e6524b8c4396f6d47260d
+      internalID: -877374008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_08_20
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 208
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6305b2d2d1a0e646b17e5ecb1d37e51
+      internalID: 1564007416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a84c6cf93d4ed2d48af852673f23e1da
+      internalID: 1861065538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_01
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 228683c95d3ddda4098daf10dd87abaf
+      internalID: 502200394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_02
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f19ea508c847664aaaa499f8210dc49
+      internalID: 1732257647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_03
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbd3addebf305d948854045d6f67dca1
+      internalID: -1068134534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_04
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f78efc50c1723a44ab73b5a1f4717408
+      internalID: -872754294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_05
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ec34a2f2432c2f43bd300a3fc161a07
+      internalID: -978428340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_06
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa268e3429acfda4694f3195dfb53cdd
+      internalID: 679065171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_07
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e5631f59fdb61c408e9b5880577538c
+      internalID: -1627359573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a10c8d81e4876c43949d2c5d3e00441
+      internalID: -460333151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_09
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d23a8ff0dfd5134790839842a3e6af2
+      internalID: -22772948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_10
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3683c1f18f77ab4e80e149a6fc5f82f
+      internalID: -931430771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_11
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45c89bd18e258f54cb61421184edb11e
+      internalID: -548704696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_12
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6eec53159b826c8419c123b1fddc6e55
+      internalID: 297360173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_13
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f875c6901dcb9f4496395f3c734efcb
+      internalID: -1552270376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_14
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 376116aeaff68a545b02735140b4af1e
+      internalID: -1429024056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_15
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81810647ae5c4e84da983146179b87dd
+      internalID: -2104666198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d639dfe5ec735fc41a471e9ec8b23fa5
+      internalID: -1736563842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_17
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26a223b4fa3b4264e9514ab76f6fcfe2
+      internalID: -1204241291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_18
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acbdfc7305fcc18479e4c9174a817161
+      internalID: 872329597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_19
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 974b7cda8137c0f4cb3289aa200a6072
+      internalID: 1371830755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_09_20
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 168
+        width: 48
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d99beff83c7af6349a9f2c17acdc2239
+      internalID: 208468053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_0_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d586b98c0154fc46a120fe7171abcc3
+      internalID: -966805333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_0_01
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 144
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38637ceffbae01f4d9efc005d569eab7
+      internalID: 1355334460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_0_02
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 144
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d376d0eded8bc684cb3927a4dc8a1a38
+      internalID: -1521925578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_0_03
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 144
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 658772143359ff147bd9999c706d4021
+      internalID: 196908193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_0_04
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 144
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4345e3371ebce9f4a96d01fa9284a50a
+      internalID: -332042122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_0_05
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 144
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ee5d0282f54d0843975b8608fe33228
+      internalID: 28060309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_0_06
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 144
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bf352ca63dca8440b51428269ac2472
+      internalID: 279782649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_0_07
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 144
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73b9b8f7a89aa434085015149997c20f
+      internalID: 616960880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_0_08
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 144
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0f4cf7f8f859c64bb455a2a422838e9
+      internalID: 303308103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_0_09
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 144
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a0337acad891a54a94f1c936a7f0ed0
+      internalID: -721536377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_0_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 144
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54362da72c65e0342b2aa8e904135237
+      internalID: 1082776337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_1_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3d8c958f0e22814ba617497dcf29ca8
+      internalID: 1411190407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_1_01
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 120
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6955e93b09e44b14a9444ef5eeb6bf5e
+      internalID: 328414162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_1_02
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 120
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f6382e543d191b4e88e8792ae3f2856
+      internalID: -1395343008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_1_03
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 120
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eae4784e8bde97c4c811714e31125ece
+      internalID: -1328323519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_1_04
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 120
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecfaa435ca8d2fe4aba813b042ccf0d4
+      internalID: 1479964332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_1_05
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 120
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0082a16231f3794459482d75fbe9eacb
+      internalID: -448281403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_1_06
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 120
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c68678733e21f24380d89e2f4f8003b
+      internalID: 1277832081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_1_07
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 120
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7688e9cd5f96d614eafd9b69deffcd50
+      internalID: -546907499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_1_08
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 120
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9dd6ad4b3975b549abbc22cbeea72e7
+      internalID: 753515163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_1_09
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 120
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f69ad926df048b0488047c8660939c94
+      internalID: -842491536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_1_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 120
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d689b599ddd437949ac98997ebc44851
+      internalID: 925019575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_2_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14c9db7760ba32e49b3f8f42a7aed443
+      internalID: 1637438084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_2_01
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4702f621827fc0488a58e316329e4a6
+      internalID: 1455521301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_2_02
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee8fca27c80eb064db398293f6d289ba
+      internalID: 1128403276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_2_03
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97416b9fe3500f047a40e57dea686a71
+      internalID: -1411045322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_2_04
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43e32e1295e83f546b430ea3f16502ab
+      internalID: -1844764484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_2_05
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20d5e3a457775214f9647ac4695713f6
+      internalID: -676116198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_2_06
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9db158a33c144fb42a91ac9f4b7739a6
+      internalID: -894675832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_2_07
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 96
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e057f6c414212140ae835da84366e11
+      internalID: 1049790690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_2_08
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 96
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1fd237b06f12404d800968727b4cf0a
+      internalID: 1093882677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_2_09
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 96
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f8ba996da1506f46a5a94b6347404ef
+      internalID: -1304694982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_2_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 96
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd3686b34cacc794ab00def6088b2340
+      internalID: -314596387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_3_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 72
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16942f9d0da25994fac3b476a1a3694b
+      internalID: 623725092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_3_01
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 72
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16b89eae2c924d6498eb450811a250ed
+      internalID: -2053582349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_3_02
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 72
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef1cb82b220302c4ab0f242cf81b38e0
+      internalID: -1617432455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_3_03
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 72
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c9087160dd68bc4792b3d0689809862
+      internalID: 843361243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_3_04
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 72
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c77e552de201ae4981310e5b383a472
+      internalID: -1015545910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_3_05
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 72
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2597ef3179914d84c846f09761447880
+      internalID: -1711555321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_3_06
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 72
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 317f7995030c97244ac419b8e4c7206b
+      internalID: 762717821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_3_07
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 72
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0f5d0b78a2b5ee47928769650a6e8e7
+      internalID: 601410425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_3_08
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 72
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d75aaa3bc6e63f44b49d1f1180005b2
+      internalID: -806925430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_3_09
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 72
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 076dc962c4e48404aafe7390868b6001
+      internalID: 1680531014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_3_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 72
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: add21f8aa21e9ee4ca13b7eb414ffe2f
+      internalID: 2025385200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_4_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e619f5b80de17384585ea0ef80f6b826
+      internalID: 352532999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_4_01
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 48
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e2a570bd5d1b564d8d25c3b00824d0d
+      internalID: -1944067111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_4_02
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 48
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b31ed841312d8b34aa3d17affec00e5c
+      internalID: -1552096975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_4_03
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 48
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05575db48ff8828488b1a5995b78fe15
+      internalID: 813765365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_4_04
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 48
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40efb68084be4f44b82d7ffec44f82b5
+      internalID: -2060804649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_4_05
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 48
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1f3e9bc5f5b56b42ad2381b26e3606e
+      internalID: 616532990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_4_06
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 48
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 251518f76df81e642b25c7b69968ed9c
+      internalID: -1525276417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_4_07
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 48
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c9b81c8a6f1c9646a6ab76390813820
+      internalID: -377953334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_4_08
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 48
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76a8a2d6ae42cc94ea1a884d10f4ec25
+      internalID: -315871978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_4_09
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 48
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 864b355884593144a9a9c32db1ef3ca3
+      internalID: 587730633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_4_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 48
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 008910fabf332df40bdf09381b505d2b
+      internalID: 806106994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_5_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 24
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8818e89758f12e340bd993a5287d101e
+      internalID: 1574917479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_5_01
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 24
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0298119192fd2b142834caf36c2eada9
+      internalID: 251958221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_5_02
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 24
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc306184ebe6c8844bae156583db66a3
+      internalID: 1468412011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_5_03
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 24
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d88cdd5cb8e72e4c8a083b6e3e83d88
+      internalID: 1215402649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_5_04
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 24
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7869908ea520554ca02af91b4d59ce1
+      internalID: 269284698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_5_05
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 24
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c555d9910a0471b45aa533352b3932ec
+      internalID: 1590810839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_5_06
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 24
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dfd6ce4560c00d4bbae1bee147fe384
+      internalID: 737321753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_5_07
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 24
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bf5fa00faf378d47a30561ee4725676
+      internalID: -1362185255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_5_08
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 24
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3f72ffcb5783db4cb9af2e931b1fe07
+      internalID: 1973151223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_5_09
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 24
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afba1c0b16d60b84fbd049efc4e9b4e8
+      internalID: 1517675428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_5_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 24
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 279c20b28f36e3d46ad9df4e45fe4bc1
+      internalID: -1818919576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_6_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72ed30e90353b2c4499dd8d7e93fab16
+      internalID: 248902145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_6_01
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 341faf4ba474ad048996594922569b6c
+      internalID: -294087873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_6_02
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77b5bf2bac85b834aa5ffc380a9853f4
+      internalID: -986595301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_6_03
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cb31eb7d5faa5e41a20d8b69346d6c0
+      internalID: 1415355628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_6_04
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29cbd43eea8e876418b86a9df4e3019b
+      internalID: -1050505922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_6_05
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba74bafff6add1940b13920957eae940
+      internalID: -236117435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_6_06
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f152de43e5822ea47934a6eccedef37d
+      internalID: -1195544310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_6_07
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e6b46ce4a29a534ca31077435509129
+      internalID: 1637757055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_6_08
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93df3c444dc95b842aecbeb0d945feae
+      internalID: -422068658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_6_09
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c816a58e3b822ee4eafd7efe1201b2a3
+      internalID: -736329784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chest_small_6_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 32
+        height: 24
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 919cfbf8d83258f4e927a9606cf05477
+      internalID: -1222718600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9d31d8f30e80c97409ef421906472c1d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      chest_00_00: -235198740
+      chest_00_01: 1918921803
+      chest_00_02: -714924115
+      chest_00_03: 1291788135
+      chest_00_04: 910555113
+      chest_00_05: -237198577
+      chest_00_06: -1069498368
+      chest_00_07: 742023316
+      chest_00_08: -2141203871
+      chest_00_09: -1988547457
+      chest_00_10: 2062118051
+      chest_00_11: -360630617
+      chest_00_12: -462671617
+      chest_00_13: -206676791
+      chest_00_14: 906297744
+      chest_00_15: 1132046993
+      chest_00_16: -1222735627
+      chest_00_17: 1837252617
+      chest_00_18: -533395696
+      chest_00_19: 2092225543
+      chest_00_20: -685121905
+      chest_01_00: -1895870041
+      chest_01_01: 1270131550
+      chest_01_02: -1201218921
+      chest_01_03: 173542576
+      chest_01_04: 769182798
+      chest_01_05: -2077554978
+      chest_01_06: 2102696590
+      chest_01_07: 1148470387
+      chest_01_08: -1216135144
+      chest_01_09: -1539482341
+      chest_01_10: -1051731486
+      chest_01_11: 1758145597
+      chest_01_12: -1673897077
+      chest_01_13: -1511171400
+      chest_01_14: 122696503
+      chest_01_15: 953357000
+      chest_01_16: 537420232
+      chest_01_17: -1745569549
+      chest_01_18: 1827354649
+      chest_01_19: 1726067806
+      chest_01_20: -6340014
+      chest_02_00: 984721307
+      chest_02_01: 150967366
+      chest_02_02: -1860959004
+      chest_02_03: 1743938530
+      chest_02_04: 885316157
+      chest_02_05: 642352163
+      chest_02_06: -90078868
+      chest_02_07: -1141759993
+      chest_02_08: -1443260701
+      chest_02_09: -796077749
+      chest_02_10: -1744069676
+      chest_02_11: 708051208
+      chest_02_12: 1354166666
+      chest_02_13: 1868055464
+      chest_02_14: -1988032180
+      chest_02_15: -1480549891
+      chest_02_16: 1215871510
+      chest_02_17: 2050961158
+      chest_02_18: -2036949203
+      chest_02_19: -2108531009
+      chest_02_20: 1555738016
+      chest_03_00: -1083988179
+      chest_03_01: 404722734
+      chest_03_02: -540254097
+      chest_03_03: -1556584803
+      chest_03_04: -1807526189
+      chest_03_05: 36655018
+      chest_03_06: -1736425216
+      chest_03_07: 945397728
+      chest_03_08: -1021650433
+      chest_03_09: -1454877666
+      chest_03_10: -693303232
+      chest_03_11: 30647547
+      chest_03_12: -1421379706
+      chest_03_13: 1272882279
+      chest_03_14: 109935287
+      chest_03_15: -1243780748
+      chest_03_16: -1073524441
+      chest_03_17: -1158299399
+      chest_03_18: -1099204609
+      chest_03_19: 1498598862
+      chest_03_20: 1661399798
+      chest_04_00: -1206721803
+      chest_04_01: -1216818277
+      chest_04_02: 767001868
+      chest_04_03: -228547708
+      chest_04_04: 1451591283
+      chest_04_05: -143023974
+      chest_04_06: 70128741
+      chest_04_07: -553938648
+      chest_04_08: 1502163355
+      chest_04_09: 2043372568
+      chest_04_10: -948460426
+      chest_04_11: 1415841699
+      chest_04_12: 2054934171
+      chest_04_13: 1485547906
+      chest_04_14: -1148996865
+      chest_04_15: 1047426271
+      chest_04_16: -1525655302
+      chest_04_17: -1600255740
+      chest_04_18: 1458042667
+      chest_04_19: 1269461968
+      chest_04_20: 1170994822
+      chest_05_00: 1432055075
+      chest_05_01: -1753030856
+      chest_05_02: -1918056674
+      chest_05_03: -1834543333
+      chest_05_04: 366875160
+      chest_05_05: -317278897
+      chest_05_06: 1116729610
+      chest_05_07: -2075621914
+      chest_05_08: -1524499899
+      chest_05_09: 2007808390
+      chest_05_10: -1205234866
+      chest_05_11: -1656358936
+      chest_05_12: -1076969305
+      chest_05_13: 1626851544
+      chest_05_14: -88572304
+      chest_05_15: 791009937
+      chest_05_16: -702525452
+      chest_05_17: 1638704982
+      chest_05_18: -2100923171
+      chest_05_19: 1420081615
+      chest_05_20: 688545602
+      chest_06_00: -86847465
+      chest_06_01: -1756360478
+      chest_06_02: 345521086
+      chest_06_03: -1956583142
+      chest_06_04: -1508231009
+      chest_06_05: 1551376296
+      chest_06_06: -347001816
+      chest_06_07: -735018708
+      chest_06_08: 1622341508
+      chest_06_09: -1208437614
+      chest_06_10: 56109690
+      chest_06_11: -1103720497
+      chest_06_12: -1572308158
+      chest_06_13: 637508513
+      chest_06_14: 1950889656
+      chest_06_15: -2024580510
+      chest_06_16: -412807470
+      chest_06_17: -347605210
+      chest_06_18: 1668469533
+      chest_06_19: 1648768591
+      chest_06_20: 1470002194
+      chest_07_00: -1394863363
+      chest_07_01: -140120756
+      chest_07_02: -1316901581
+      chest_07_03: 694228100
+      chest_07_04: 1386534740
+      chest_07_05: 1985209155
+      chest_07_06: 656847280
+      chest_07_07: -48690726
+      chest_07_08: 1362468752
+      chest_07_09: 1243770571
+      chest_07_10: -829983933
+      chest_07_11: 52035049
+      chest_07_12: -1759909073
+      chest_07_13: -2083278051
+      chest_07_14: -1078547207
+      chest_07_15: 2036667061
+      chest_07_16: 2019560874
+      chest_07_17: -708525463
+      chest_07_18: 1632925910
+      chest_07_19: 1590458647
+      chest_07_20: 785099463
+      chest_08_00: -2069654287
+      chest_08_01: 1329676780
+      chest_08_02: 789024199
+      chest_08_03: 72784622
+      chest_08_04: 1752653555
+      chest_08_05: 599658393
+      chest_08_06: 761574467
+      chest_08_07: -1999235690
+      chest_08_08: 1104077699
+      chest_08_09: -1799809279
+      chest_08_10: 294575850
+      chest_08_11: -713657165
+      chest_08_12: -2110498132
+      chest_08_13: -1013315681
+      chest_08_14: -1817817390
+      chest_08_15: -1818039534
+      chest_08_16: 2019550801
+      chest_08_17: -1014527152
+      chest_08_18: 10110783
+      chest_08_19: -877374008
+      chest_08_20: 1564007416
+      chest_09_00: 1861065538
+      chest_09_01: 502200394
+      chest_09_02: 1732257647
+      chest_09_03: -1068134534
+      chest_09_04: -872754294
+      chest_09_05: -978428340
+      chest_09_06: 679065171
+      chest_09_07: -1627359573
+      chest_09_08: -460333151
+      chest_09_09: -22772948
+      chest_09_10: -931430771
+      chest_09_11: -548704696
+      chest_09_12: 297360173
+      chest_09_13: -1552270376
+      chest_09_14: -1429024056
+      chest_09_15: -2104666198
+      chest_09_16: -1736563842
+      chest_09_17: -1204241291
+      chest_09_18: 872329597
+      chest_09_19: 1371830755
+      chest_09_20: 208468053
+      chest_small_0_00: -966805333
+      chest_small_0_01: 1355334460
+      chest_small_0_02: -1521925578
+      chest_small_0_03: 196908193
+      chest_small_0_04: -332042122
+      chest_small_0_05: 28060309
+      chest_small_0_06: 279782649
+      chest_small_0_07: 616960880
+      chest_small_0_08: 303308103
+      chest_small_0_09: -721536377
+      chest_small_0_10: 1082776337
+      chest_small_1_00: 1411190407
+      chest_small_1_01: 328414162
+      chest_small_1_02: -1395343008
+      chest_small_1_03: -1328323519
+      chest_small_1_04: 1479964332
+      chest_small_1_05: -448281403
+      chest_small_1_06: 1277832081
+      chest_small_1_07: -546907499
+      chest_small_1_08: 753515163
+      chest_small_1_09: -842491536
+      chest_small_1_10: 925019575
+      chest_small_2_00: 1637438084
+      chest_small_2_01: 1455521301
+      chest_small_2_02: 1128403276
+      chest_small_2_03: -1411045322
+      chest_small_2_04: -1844764484
+      chest_small_2_05: -676116198
+      chest_small_2_06: -894675832
+      chest_small_2_07: 1049790690
+      chest_small_2_08: 1093882677
+      chest_small_2_09: -1304694982
+      chest_small_2_10: -314596387
+      chest_small_3_00: 623725092
+      chest_small_3_01: -2053582349
+      chest_small_3_02: -1617432455
+      chest_small_3_03: 843361243
+      chest_small_3_04: -1015545910
+      chest_small_3_05: -1711555321
+      chest_small_3_06: 762717821
+      chest_small_3_07: 601410425
+      chest_small_3_08: -806925430
+      chest_small_3_09: 1680531014
+      chest_small_3_10: 2025385200
+      chest_small_4_00: 352532999
+      chest_small_4_01: -1944067111
+      chest_small_4_02: -1552096975
+      chest_small_4_03: 813765365
+      chest_small_4_04: -2060804649
+      chest_small_4_05: 616532990
+      chest_small_4_06: -1525276417
+      chest_small_4_07: -377953334
+      chest_small_4_08: -315871978
+      chest_small_4_09: 587730633
+      chest_small_4_10: 806106994
+      chest_small_5_00: 1574917479
+      chest_small_5_01: 251958221
+      chest_small_5_02: 1468412011
+      chest_small_5_03: 1215402649
+      chest_small_5_04: 269284698
+      chest_small_5_05: 1590810839
+      chest_small_5_06: 737321753
+      chest_small_5_07: -1362185255
+      chest_small_5_08: 1973151223
+      chest_small_5_09: 1517675428
+      chest_small_5_10: -1818919576
+      chest_small_6_00: 248902145
+      chest_small_6_01: -294087873
+      chest_small_6_02: -986595301
+      chest_small_6_03: 1415355628
+      chest_small_6_04: -1050505922
+      chest_small_6_05: -236117435
+      chest_small_6_06: -1195544310
+      chest_small_6_07: 1637757055
+      chest_small_6_08: -422068658
+      chest_small_6_09: -736329784
+      chest_small_6_10: -1222718600
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

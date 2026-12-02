@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: 8ce51f30ec778a84c989fa80324d0b22
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 353872394214522903
+    second: Lich_Soul_Idle_192x168_15f_0
+  - first:
+      213: -5492230920646015744
+    second: Lich_Soul_Idle_192x168_15f_1
+  - first:
+      213: -2063610506047505749
+    second: Lich_Soul_Idle_192x168_15f_2
+  - first:
+      213: 1681340111333733402
+    second: Lich_Soul_Idle_192x168_15f_3
+  - first:
+      213: -4941491304564318972
+    second: Lich_Soul_Idle_192x168_15f_4
+  - first:
+      213: -6480137723510789970
+    second: Lich_Soul_Idle_192x168_15f_5
+  - first:
+      213: -7856100449561149364
+    second: Lich_Soul_Idle_192x168_15f_6
+  - first:
+      213: 5317806661057829467
+    second: Lich_Soul_Idle_192x168_15f_7
+  - first:
+      213: -985840112108367559
+    second: Lich_Soul_Idle_192x168_15f_8
+  - first:
+      213: -9221190315173309478
+    second: Lich_Soul_Idle_192x168_15f_9
+  - first:
+      213: -8396017690963337901
+    second: Lich_Soul_Idle_192x168_15f_10
+  - first:
+      213: 3712394679177625813
+    second: Lich_Soul_Idle_192x168_15f_11
+  - first:
+      213: -3831923571366756008
+    second: Lich_Soul_Idle_192x168_15f_12
+  - first:
+      213: -6728494592419823356
+    second: Lich_Soul_Idle_192x168_15f_13
+  - first:
+      213: -1602251609299885987
+    second: Lich_Soul_Idle_192x168_15f_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Soul_Idle_192x168_15f_0
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 8
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71049f0511539e400800000000000000
+      internalID: 353872394214522903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_Idle_192x168_15f_1
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 8
+        width: 109
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0054a76a31da7c3b0800000000000000
+      internalID: -5492230920646015744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_Idle_192x168_15f_2
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 7
+        width: 111
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa3640ad259c53e0800000000000000
+      internalID: -2063610506047505749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_Idle_192x168_15f_3
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 7
+        width: 112
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14b9a25ce1555710800000000000000
+      internalID: 1681340111333733402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_Idle_192x168_15f_4
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 7
+        width: 114
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d13c2f6db4c6bb0800000000000000
+      internalID: -4941491304564318972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_Idle_192x168_15f_5
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 7
+        width: 115
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8e78ed21de116a0800000000000000
+      internalID: -6480137723510789970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_Idle_192x168_15f_6
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 7
+        width: 117
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c400f18b34689f290800000000000000
+      internalID: -7856100449561149364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_Idle_192x168_15f_7
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 7
+        width: 120
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ade88bbf4acc940800000000000000
+      internalID: 5317806661057829467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_Idle_192x168_15f_8
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 7
+        width: 120
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931137824a79152f0800000000000000
+      internalID: -985840112108367559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_Idle_192x168_15f_9
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 7
+        width: 119
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad392d9a340c70080800000000000000
+      internalID: -9221190315173309478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_Idle_192x168_15f_10
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 8
+        width: 118
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d1c32e46a5b7b80800000000000000
+      internalID: -8396017690963337901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_Idle_192x168_15f_11
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 7
+        width: 117
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0ce66aa43158330800000000000000
+      internalID: 3712394679177625813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_Idle_192x168_15f_12
+      rect:
+        serializedVersion: 2
+        x: 2344
+        y: 7
+        width: 116
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8510d3270d542dac0800000000000000
+      internalID: -3831923571366756008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_Idle_192x168_15f_13
+      rect:
+        serializedVersion: 2
+        x: 2538
+        y: 7
+        width: 114
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4010ea931d59f92a0800000000000000
+      internalID: -6728494592419823356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Soul_Idle_192x168_15f_14
+      rect:
+        serializedVersion: 2
+        x: 2732
+        y: 8
+        width: 111
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50e1e286a8a3c9e0800000000000000
+      internalID: -1602251609299885987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Soul_Idle_192x168_15f_0: 353872394214522903
+      Lich_Soul_Idle_192x168_15f_1: -5492230920646015744
+      Lich_Soul_Idle_192x168_15f_10: -8396017690963337901
+      Lich_Soul_Idle_192x168_15f_11: 3712394679177625813
+      Lich_Soul_Idle_192x168_15f_12: -3831923571366756008
+      Lich_Soul_Idle_192x168_15f_13: -6728494592419823356
+      Lich_Soul_Idle_192x168_15f_14: -1602251609299885987
+      Lich_Soul_Idle_192x168_15f_2: -2063610506047505749
+      Lich_Soul_Idle_192x168_15f_3: 1681340111333733402
+      Lich_Soul_Idle_192x168_15f_4: -4941491304564318972
+      Lich_Soul_Idle_192x168_15f_5: -6480137723510789970
+      Lich_Soul_Idle_192x168_15f_6: -7856100449561149364
+      Lich_Soul_Idle_192x168_15f_7: 5317806661057829467
+      Lich_Soul_Idle_192x168_15f_8: -985840112108367559
+      Lich_Soul_Idle_192x168_15f_9: -9221190315173309478
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

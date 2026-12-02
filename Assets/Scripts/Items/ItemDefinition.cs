@@ -3,7 +3,7 @@ using UnityEngine;
 [CreateAssetMenu(menuName = "Items/Item", fileName = "New Item")]
 public class ItemDefinition : ScriptableObject
 {
-    [Tooltip("Unique name the save file uses to remember this item. Don't change it once there are saves, or they lose the item.")]
+    [Tooltip("Unique name the save file uses to remember this item.")]
     [SerializeField] private string id;
 
     [Tooltip("Name shown to the player.")]

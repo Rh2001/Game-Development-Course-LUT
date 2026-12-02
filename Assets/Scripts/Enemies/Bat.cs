@@ -10,25 +10,25 @@ public class Bat : Enemy
     [SerializeField] private float wakeRange = 8f;
 
     [Header("Flight")]
-    [Tooltip("Horizontal flying speed, in units per second. The hero runs at 7.")]
+    [Tooltip("Horizontal flying speed, in units per second.")]
     [SerializeField] private float flySpeed = 4f;
 
-    [Tooltip("How far (in units) the bat bobs above and below its flight line.")]
+    [Tooltip("How far the bat bobs above and below its flight line, in units.")]
     [SerializeField] private float waveHeight = 0.6f;
 
     [Tooltip("Up-and-down bobs per second.")]
     [SerializeField] private float waveFrequency = 1.2f;
 
-    [Tooltip("At the start of its flight the bat drops or rises to the hero's height, so its path crosses the hero. Off makes it fly straight across at the height it was placed.")]
+    [Tooltip("At the start of its flight the bat drops or rises to the hero's height.")]
     [SerializeField] private bool swoopToHero = true;
 
-    [Tooltip("Height above the hero's feet that the bat aims its flight line at, in units. The hero is about 2.6 units tall.")]
+    [Tooltip("Height above the hero's feet that the bat aims its flight line at, in units.")]
     [SerializeField] private float targetHeight = 1.6f;
 
     [Tooltip("Seconds the swoop down or up to the hero's height takes.")]
     [SerializeField] private float swoopTime = 0.6f;
 
-    [Tooltip("The bat disappears once it is this far (in units) from the camera, so it is always well off-screen when it goes. The view is about 24 units wide. It comes back when the room resets.")]
+    [Tooltip("The bat disappears once it is this far from the camera, in units.")]
     [SerializeField, FormerlySerializedAs("maxFlightDistance")] private float despawnDistance = 30f;
 
     private static readonly int IdleAnim = Animator.StringToHash("Idle");

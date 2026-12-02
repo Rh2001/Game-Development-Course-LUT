@@ -27,23 +27,23 @@ public class HitEffects : ScriptableObject
     [Tooltip("Share of the victim's max health a hit has to take to count as heavy.")]
     [SerializeField, Range(0f, 1f)] private float heavyHitShare = 0.25f;
 
-    [Tooltip("Draw order of the effects. Characters use 5 to 20, so this keeps the effect on top of them.")]
+    [Tooltip("Draw order of the effects.")]
     [SerializeField] private int sortingOrder = 50;
 
     [Header("Sounds")]
-    [Tooltip("Played when a hero's attack lands on an enemy, e.g. a sword hit. One is picked at random if there are several.")]
+    [Tooltip("Played when a hero's attack lands on an enemy.")]
     [SerializeField] private AudioClip[] enemyHitSounds = new AudioClip[0];
 
-    [Tooltip("Played when an enemy's attack lands on a hero, on top of the hero's own hurt sound. One is picked at random if there are several.")]
+    [Tooltip("Played when an enemy's attack lands on a hero, on top of the hero's own hurt sound.")]
     [SerializeField] private AudioClip[] heroHitSounds = new AudioClip[0];
 
     [Tooltip("Volume of the hit sounds.")]
     [SerializeField, Range(0f, 1f)] private float soundVolume = 0.8f;
 
-    [Tooltip("How much the pitch varies from hit to hit, so repeated hits don't sound identical. 0.08 is 8% up or down.")]
+    [Tooltip("How much the pitch varies from hit to hit.")]
     [SerializeField, Range(0f, 0.5f)] private float pitchVariation = 0.08f;
 
-    [Tooltip("Heavy hits and killing blows play this much lower, so they sound weightier. 1 plays them like any other hit.")]
+    [Tooltip("Heavy hits and killing blows play this much lower.")]
     [SerializeField, Range(0.5f, 1f)] private float heavyPitch = 0.85f;
 
     private const int SoundVoices = 4;
@@ -66,12 +66,29 @@ public class HitEffects : ScriptableObject
 
     private static void OnHit(Health victim, Vector2 point)
     {
+        if (Load() != null) loaded.Play(victim, point);
+    }
+
+    private static HitEffects Load()
+    {
         if (!searched)
         {
             loaded = Resources.Load<HitEffects>(ResourcePath);
             searched = true;
         }
-        if (loaded != null) loaded.Play(victim, point);
+        return loaded;
+    }
+
+    // The spark a hero's blow makes on an enemy, at any point and without a sound, for things that have no
+    // Health but still get hit, e.g. breakable walls (which play their own hit sound).
+    public static void PlaySpark(Vector2 point, bool heavy)
+    {
+        HitEffects effects = Load();
+        if (effects == null) return;
+
+        Sprite[] frames = heavy ? effects.enemyHeavyHit : effects.enemyHit;
+        if (frames == null || frames.Length == 0) return;
+        SpriteBurst.Spawn(frames, effects.framesPerSecond, new Vector3(point.x, point.y, 0f), 1f, Random.value < 0.5f, "Default", effects.sortingOrder);
     }
 
     private void Play(Health victim, Vector2 point)
@@ -90,8 +107,7 @@ public class HitEffects : ScriptableObject
     // They're made in the current scene and go with it.
     private void PlaySound(AudioClip[] clips, bool heavy)
     {
-        if (clips == null || clips.Length == 0) return;
-        AudioClip clip = clips[Random.Range(0, clips.Length)];
+        AudioClip clip = Sfx.Pick(clips);
         if (clip == null) return;
 
         if (voices == null || voices[0] == null)

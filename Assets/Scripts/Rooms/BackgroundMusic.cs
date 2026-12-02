@@ -18,16 +18,16 @@ public class BackgroundMusic : MonoBehaviour
     [Tooltip("Volume of the music.")]
     [SerializeField, Range(0f, 1f)] private float volume = 0.5f;
 
-    [Tooltip("Mixer group the music plays through. Left empty, the master group is used.")]
+    [Tooltip("Mixer group the music plays through.")]
     [SerializeField] private AudioMixerGroup output;
 
-    [Tooltip("Seconds into the track where each loop starts again, e.g. 63.95 for the beat at 1:04. Put it exactly on a beat so the jump lands in time.")]
+    [Tooltip("Seconds into the track where each loop starts again.95 for the beat at 1:04.")]
     [SerializeField, Min(0f)] private float loopStart = 63.95f;
 
-    [Tooltip("Seconds into the track where it jumps back to Loop Start, e.g. 239.95, the last beat before Shadows Lurk Within cuts off. It should be a whole number of bars after Loop Start. 0 uses the very end of the track.")]
+    [Tooltip("Seconds into the track where it jumps back to Loop Start.95, the last beat before Shadows Lurk Within cuts off.")]
     [SerializeField, Min(0f)] private float loopEnd = 239.95f;
 
-    [Tooltip("Seconds the music takes to fade in when the scene starts. 0 starts it at full volume.")]
+    [Tooltip("Seconds the music takes to fade in when the scene starts.")]
     [SerializeField, Min(0f)] private float fadeIn;
 
     private const double ScheduleLead = 0.1;
@@ -35,10 +35,7 @@ public class BackgroundMusic : MonoBehaviour
     private AudioSource first;
     private AudioSource second;
     private AudioSource fader;
-    private AudioSource looping;
-    private double loopStartsAt;
-    private double loopLength;
-    private int loopStartSample;
+    private SeamlessLoop loop;
     private float fadeInTimer;
     private bool started;
 
@@ -80,35 +77,20 @@ public class BackgroundMusic : MonoBehaviour
             yield break;
         }
 
-        double rate = music.frequency;
         int endSample = loopEnd > 0f ? Mathf.Min(Mathf.RoundToInt(loopEnd * music.frequency), music.samples) : music.samples;
-        loopStartSample = Mathf.Clamp(Mathf.RoundToInt(loopStart * music.frequency), 0, music.samples - 1);
-        if (endSample <= loopStartSample)
+        int startSample = Mathf.Clamp(Mathf.RoundToInt(loopStart * music.frequency), 0, music.samples - 1);
+        if (endSample <= startSample)
         {
             Debug.LogWarning($"{name}: Loop End has to come after Loop Start, so the whole track loops instead.", this);
-            loopStartSample = 0;
+            startSample = 0;
             endSample = music.samples;
         }
-        loopLength = (endSample - loopStartSample) / rate;
 
-        double begin = AudioSettings.dspTime + ScheduleLead;
-        double firstLoop = begin + endSample / rate;
-        first.timeSamples = 0;
-        first.PlayScheduled(begin);
-        first.SetScheduledEndTime(firstLoop);
-        Schedule(second, firstLoop);
+        loop = new SeamlessLoop(first, second, startSample, endSample);
+        loop.Play(ScheduleLead);
 
         started = true;
         ApplyVolume();
-    }
-
-    private void Schedule(AudioSource player, double at)
-    {
-        player.timeSamples = loopStartSample;
-        player.PlayScheduled(at);
-        player.SetScheduledEndTime(at + loopLength);
-        looping = player;
-        loopStartsAt = at;
     }
 
     // Unscaled time, so the music keeps playing and fading while the game is paused.
@@ -119,9 +101,11 @@ public class BackgroundMusic : MonoBehaviour
         if (fadeInTimer < fadeIn) fadeInTimer += Time.unscaledDeltaTime;
         ApplyVolume();
 
-        // Once a scheduled loop has started, the other source is free: queue it for the pass after.
-        if (AudioSettings.dspTime >= loopStartsAt)
-            Schedule(looping == first ? second : first, loopStartsAt + loopLength);
+        // While the scene's music is faded right out, e.g. for a room with its own track, it waits where it is,
+        // so it carries on from the same spot when it comes back instead of having played on silently.
+        if (fader != null && fader.volume <= 0f) loop.Hold();
+        else loop.Release();
+        loop.Update();
     }
 
     private void ApplyVolume()
@@ -135,7 +119,11 @@ public class BackgroundMusic : MonoBehaviour
     private void OnDisable()
     {
         started = false;
-        if (first != null) first.Stop();
-        if (second != null) second.Stop();
+        if (loop != null) loop.Stop();
+        else
+        {
+            if (first != null) first.Stop();
+            if (second != null) second.Stop();
+        }
     }
 }

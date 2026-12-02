@@ -12,22 +12,22 @@ public class LevelUpPopup : MonoBehaviour
     [Tooltip("Show a smaller \"LV x\" line with the new level underneath the message.")]
     [SerializeField] private bool showLevelNumber = true;
 
-    [Tooltip("TextMeshPro font to use. Leave empty for the default TMP font.")]
+    [Tooltip("TextMeshPro font to use.")]
     [SerializeField] private TMP_FontAsset font;
 
-    [Tooltip("Size of the text. Higher numbers make bigger text.")]
+    [Tooltip("Size of the text.")]
     [SerializeField] private float fontSize = 6f;
 
-    [Tooltip("Use TextMeshPro's bold style. Fonts without a real bold version get a fake bold that also adds space between letters, so leave this off for fonts like FetteUNZ.")]
+    [Tooltip("Use TextMeshPro's bold style.")]
     [SerializeField] private bool bold;
 
-    [Tooltip("Extra space between letters. Negative values pull letters closer together, positive values push them apart. 0 uses the font's normal spacing.")]
+    [Tooltip("Extra space between letters.")]
     [SerializeField] private float characterSpacing;
 
-    [Tooltip("Where the text starts, relative to the hero's feet. Y is how high above the hero it appears.")]
+    [Tooltip("Where the text starts, relative to the hero's feet.")]
     [SerializeField] private Vector2 offset = new Vector2(0f, 3.6f);
 
-    [Tooltip("Colour at the top of each letter. Blends into Bottom Color.")]
+    [Tooltip("Colour at the top of each letter.")]
     [SerializeField] private Color topColor = new Color(0.92f, 0.82f, 1f);
 
     [Tooltip("Colour at the bottom of each letter.")]
@@ -39,14 +39,14 @@ public class LevelUpPopup : MonoBehaviour
     [Tooltip("Colour of the shine that sweeps across the letters.")]
     [SerializeField] private Color shineColor = new Color(1f, 0.9f, 1f);
 
-    [Tooltip("Thickness of the outline. 0 turns it off.")]
+    [Tooltip("Thickness of the outline.")]
     [SerializeField, Range(0f, 0.5f)] private float outlineWidth = 0.2f;
 
     [Tooltip("Draw order. Keep this higher than everything else so the text is always on top.")]
     [SerializeField] private int sortingOrder = 200;
 
     [Header("Animation")]
-    [Tooltip("Seconds between each letter starting to pop in. Lower makes the letters appear faster.")]
+    [Tooltip("Seconds between each letter starting to pop in.")]
     [SerializeField] private float letterDelay = 0.04f;
 
     [Tooltip("Seconds each letter takes to spring to full size.")]
@@ -58,27 +58,27 @@ public class LevelUpPopup : MonoBehaviour
     [Tooltip("Seconds the text takes to fade out at the end.")]
     [SerializeField] private float fadeTime = 0.4f;
 
-    [Tooltip("How far (in units) the text floats upwards over its whole lifetime.")]
+    [Tooltip("How far the text floats upwards over its whole lifetime, in units.")]
     [SerializeField] private float riseDistance = 0.6f;
 
-    [Tooltip("How high (in units) the letters bob up and down in the wave. 0 turns the wave off.")]
+    [Tooltip("How high the letters bob up and down in the wave, in units.")]
     [SerializeField] private float waveHeight = 0.12f;
 
     [Tooltip("How fast the wave moves through the letters.")]
     [SerializeField] private float waveSpeed = 6f;
 
-    [Tooltip("How often the white shine sweeps across the letters. Higher means more often.")]
+    [Tooltip("How often the white shine sweeps across the letters.")]
     [SerializeField] private float shineSpeed = 3f;
 
     [Header("Pause")]
-    [Tooltip("Freeze the game while the text pops up. The text and sound keep playing.")]
+    [Tooltip("Freeze the game while the text pops up.")]
     [SerializeField] private bool pauseGame = true;
 
-    [Tooltip("Real-time seconds the game stays frozen. The text keeps fading out after the game resumes.")]
+    [Tooltip("Real-time seconds the game stays frozen.")]
     [SerializeField] private float pauseDuration = 1f;
 
     [Header("Sound")]
-    [Tooltip("Sounds to play on level up. One is picked at random each time. Plays through the SFX volume slider.")]
+    [Tooltip("Sounds to play on level up.")]
     [SerializeField] private AudioClip[] levelUpSounds;
 
     [Tooltip("Volume of the level up sound, on top of the SFX volume setting.")]
@@ -94,13 +94,13 @@ public class LevelUpPopup : MonoBehaviour
     [Tooltip("Colour of the halo around the hero's outline.")]
     [SerializeField] private Color auraColor = new Color(0.6f, 0.3f, 1f);
 
-    [Tooltip("How strongly the flash lights up the hero at its brightest. 0 turns the flash off.")]
+    [Tooltip("How strongly the flash lights up the hero at its brightest.")]
     [SerializeField, Range(0f, 1f)] private float overlayStrength = 0.7f;
 
-    [Tooltip("How bright the halo around the hero is. 0 turns the halo off.")]
+    [Tooltip("How bright the halo around the hero is.")]
     [SerializeField, Range(0f, 1f)] private float auraStrength = 0.6f;
 
-    [Tooltip("How far (in units) the halo extends past the hero's outline. 0.0625 is one art pixel.")]
+    [Tooltip("How far the halo extends past the hero's outline, in units.")]
     [SerializeField] private float auraSize = 0.125f;
 
     [Tooltip("Real-time seconds the glow lasts, including fading in and out.")]
@@ -115,7 +115,7 @@ public class LevelUpPopup : MonoBehaviour
     [Tooltip("Glow pulses per second.")]
     [SerializeField] private float glowPulseSpeed = 4f;
 
-    [Tooltip("Material used for the glow. Leave empty to use the SpriteGlow material in Assets/Effects/Resources.")]
+    [Tooltip("Material used for the glow.")]
     [SerializeField] private Material glowMaterial;
 
     private const string GlowMaterialResource = "SpriteGlow";
@@ -185,20 +185,40 @@ public class LevelUpPopup : MonoBehaviour
 
     private void OnLeveledUp(int level)
     {
-        if (showRoutine != null) StopCoroutine(showRoutine);
-        showRoutine = StartCoroutine(Show(level));
+        Celebrate(LevelText(level));
+    }
+
+    // Shows any message exactly like a level up: the same text animation, hero glow, sound and freeze,
+    // e.g. "Max health increased" from an upgrade chest.
+    public void ShowMessage(string message)
+    {
+        if (!isActiveAndEnabled || string.IsNullOrEmpty(message)) return;
+        Celebrate(message);
+    }
+
+    private void Celebrate(string content)
+    {
+        Pop(content);
 
         if (pauseGame && pauseRoutine == null)
             pauseRoutine = StartCoroutine(PauseGame());
+
+        PlaySound();
+    }
+
+    private void Pop(string content)
+    {
+        if (showRoutine != null) StopCoroutine(showRoutine);
+        showRoutine = StartCoroutine(Show(content));
 
         if (glowRoot != null)
         {
             if (glowRoutine != null) StopCoroutine(glowRoutine);
             glowRoutine = StartCoroutine(Glow());
         }
-
-        PlaySound();
     }
+
+    private string LevelText(int level) => showLevelNumber ? $"{message}\n<size=55%>LV {level}</size>" : message;
 
     private void BuildGlow()
     {
@@ -313,7 +333,7 @@ public class LevelUpPopup : MonoBehaviour
     private IEnumerator Prewarm()
     {
         root.gameObject.SetActive(true);
-        SetText(stats.Level);
+        SetText(LevelText(stats.Level));
         Animate(0f, 0f);
 
         if (glowRoot != null)
@@ -328,10 +348,10 @@ public class LevelUpPopup : MonoBehaviour
         if (glowRoutine == null && glowRoot != null) glowRoot.gameObject.SetActive(false);
     }
 
-    private IEnumerator Show(int level)
+    private IEnumerator Show(string content)
     {
         root.gameObject.SetActive(true);
-        SetText(level);
+        SetText(content);
 
         float popEnd = Mathf.Max(0, text.textInfo.characterCount - 1) * letterDelay + letterPopTime;
         float total = popEnd + holdTime + fadeTime;
@@ -353,9 +373,9 @@ public class LevelUpPopup : MonoBehaviour
         showRoutine = null;
     }
 
-    private void SetText(int level)
+    private void SetText(string content)
     {
-        text.text = showLevelNumber ? $"{message}\n<size=55%>LV {level}</size>" : message;
+        text.text = content;
         text.ForceMeshUpdate();
         cachedMesh = text.textInfo.CopyMeshInfoVertexData();
     }
@@ -422,9 +442,9 @@ public class LevelUpPopup : MonoBehaviour
 
     private void PlaySound()
     {
-        if (levelUpSounds == null || levelUpSounds.Length == 0 || Time.frameCount == lastSoundFrame) return;
+        if (Time.frameCount == lastSoundFrame) return;
 
-        AudioClip clip = levelUpSounds[Random.Range(0, levelUpSounds.Length)];
+        AudioClip clip = Sfx.Pick(levelUpSounds);
         if (clip == null) return;
 
         lastSoundFrame = Time.frameCount;

@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEditor;
 using UnityEngine;
+using static SerializedArrays;
 
 public static class SaveObeliskSetup
 {
@@ -110,12 +111,5 @@ public static class SaveObeliskSetup
         renderer.sprite = sprite;
         renderer.sortingOrder = sortingOrder;
         return renderer;
-    }
-
-    private static void SetSprites(SerializedProperty list, Sprite[] sprites)
-    {
-        list.arraySize = sprites.Length;
-        for (int i = 0; i < sprites.Length; i++)
-            list.GetArrayElementAtIndex(i).objectReferenceValue = sprites[i];
     }
 }

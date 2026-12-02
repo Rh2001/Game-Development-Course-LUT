@@ -6,7 +6,7 @@ public class ItemDatabase : ScriptableObject
 {
     public const string ResourcePath = "ItemDatabase";
 
-    [Tooltip("Every item in the game. Saved inventories are matched back to these by Id, so an item missing from this list has no value or icon when loaded.")]
+    [Tooltip("Every item in the game.")]
     [SerializeField] private List<ItemDefinition> items = new List<ItemDefinition>();
 
     private static ItemDatabase instance;

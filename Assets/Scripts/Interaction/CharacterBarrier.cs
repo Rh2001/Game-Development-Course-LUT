@@ -3,20 +3,29 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Audio;
 
-// A wall only one character can open. Anyone else who interacts with it gets a hint in a speech bubble;
-// the right character makes it shake, sink into the ground and clear the way.
+// A wall only one character can open, or anyone carrying a given item (a key). Anyone else who interacts with it
+// gets a hint in a speech bubble, and further lines on interacting again; the right character makes it shake,
+// sink into the ground and clear the way.
 // When the object has no colliders of its own, they're fitted to the sprites under it.
 [DisallowMultipleComponent]
 public class CharacterBarrier : MonoBehaviour, IInteractable
 {
     [Header("Opening")]
-    [Tooltip("Character Id (from the HeroController) of the character who can open the barrier.")]
+    [Tooltip("Character Id of the character who can open the barrier.")]
     [SerializeField] private string opensFor = "water_priestess";
+
+    [Tooltip("Opens for anyone carrying this item instead of for one character.")]
+    [SerializeField] private ItemDefinition opensWithItem;
 
     [Tooltip("Said in a speech bubble by any other character who tries the barrier.")]
     [SerializeField, TextArea(2, 4)] private string hint = "Water never strikes a blow, yet no stone survives its memory";
 
-    [Tooltip("Name the barrier's open state is saved under. Must be unique across the game. Left empty, its scene and place in the hierarchy are used, so renaming or moving it would forget that it was opened.")]
+    [Tooltip("Said after the hint, one line each time the hero interacts again.")]
+    [SerializeField, TextArea(2, 4)] private string[] moreHints = new string[0];
+
+    private int hintPage;
+
+    [Tooltip("Name the barrier's open state is saved under.")]
     [SerializeField] private string saveId = "";
 
     [Tooltip("How far out from the barrier's sides the hero can stand and still interact with it, in units.")]
@@ -26,10 +35,10 @@ public class CharacterBarrier : MonoBehaviour, IInteractable
     [Tooltip("Colour of the glow around the barrier.")]
     [SerializeField] private Color glowColor = new Color(0.35f, 1f, 0.45f);
 
-    [Tooltip("How bright the halo around the barrier's outline is. 0 turns it off.")]
+    [Tooltip("How bright the halo around the barrier's outline is.")]
     [SerializeField, Range(0f, 1f)] private float haloStrength = 0.55f;
 
-    [Tooltip("How strongly the glow tints the barrier itself. 0 turns it off.")]
+    [Tooltip("How strongly the glow tints the barrier itself.")]
     [SerializeField, Range(0f, 1f)] private float tintStrength = 0.15f;
 
     [Tooltip("How far the halo reaches past the barrier's outline, in units.")]
@@ -38,24 +47,24 @@ public class CharacterBarrier : MonoBehaviour, IInteractable
     [Tooltip("Glow pulses per second.")]
     [SerializeField, Min(0f)] private float pulseSpeed = 0.6f;
 
-    [Tooltip("Material that draws a sprite as a solid glowing colour. Leave empty to use SpriteGlow from Resources.")]
+    [Tooltip("Material that draws a sprite as a solid glowing colour.")]
     [SerializeField] private Material glowMaterial;
 
     [Header("Shake And Sink")]
     [Tooltip("Seconds the barrier shakes before it starts to sink.")]
     [SerializeField, Min(0f)] private float shakeTime = 0.9f;
 
-    [Tooltip("How far the barrier jitters while shaking, in art pixels. X is left and right, Y is up and down.")]
+    [Tooltip("How far the barrier jitters while shaking, in art pixels.")]
     [SerializeField] private Vector2Int shakePixels = new Vector2Int(2, 1);
 
     [Tooltip("How many times per second the barrier jitters to a new spot.")]
     [SerializeField, Min(1f)] private float shakeRate = 30f;
 
-    [Tooltip("Seconds the barrier takes to sink all the way into the ground. The path opens halfway through.")]
+    [Tooltip("Seconds the barrier takes to sink all the way into the ground.")]
     [SerializeField, Min(0.05f)] private float sinkTime = 1.6f;
 
     [Header("Sound")]
-    [Tooltip("Mixer group the barrier's sounds play through, so the SFX volume setting controls them. Left empty, the SFX group is used.")]
+    [Tooltip("Mixer group the barrier's sounds play through.")]
     [SerializeField] private AudioMixerGroup output;
 
     [Tooltip("Looped while the barrier shakes and sinks.")]
@@ -157,7 +166,7 @@ public class CharacterBarrier : MonoBehaviour, IInteractable
         }
 
         var any = FindFirstObjectByType<HeroController>();
-        if (any != null) SpeechBubbleFor(any).Prewarm(hint);
+        if (any != null) SpeechBubbleFor(any).Prewarm(moreHints != null && moreHints.Length > 0 ? hint + "\n" + string.Join("\n", moreHints) : hint);
     }
 
     private string SaveKey => !string.IsNullOrEmpty(saveId) ? saveId : WorldState.SceneKey("barrier", this);
@@ -267,15 +276,22 @@ public class CharacterBarrier : MonoBehaviour, IInteractable
     {
         if (opening || hero == null) return;
 
-        if (hero.CharacterId == opensFor)
+        bool canOpen = opensWithItem != null
+            ? hero.Inventory != null && hero.Inventory.Count(opensWithItem) > 0
+            : hero.CharacterId == opensFor;
+        if (canOpen)
         {
             StartCoroutine(Open());
             return;
         }
 
+        // The hint, then each of the further lines in turn; the bubble closes after the last.
         bubble = SpeechBubbleFor(hero);
-        if (bubble.IsShowing && bubble.Owner == this) bubble.Hide();
-        else bubble.Show(hint, this);
+        bool reading = bubble.IsShowing && bubble.Owner == this;
+        hintPage = reading ? hintPage + 1 : 0;
+        int lines = 1 + (moreHints != null ? moreHints.Length : 0);
+        if (hintPage >= lines) bubble.Hide();
+        else bubble.Show(hintPage == 0 ? hint : moreHints[hintPage - 1], this);
     }
 
     private void OnTriggerExit2D(Collider2D other)

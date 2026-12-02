@@ -12,6 +12,8 @@ public class SettingsMenu : MonoBehaviour
 
     [Header("Display")]
     [SerializeField] private TMP_Dropdown resolutionDropdown;
+    [Tooltip("The heading above the resolution dropdown, hidden with it in web builds, where the browser sets the size.")]
+    [SerializeField] private RectTransform resolutionLabel;
     [SerializeField] private Toggle fullscreenToggle;
 
     [Header("Audio")]
@@ -22,6 +24,7 @@ public class SettingsMenu : MonoBehaviour
 
     private void Start()
     {
+        if (Application.platform == RuntimePlatform.WebGLPlayer) RemoveResolution();
         SetUpResolutions();
         SetUpFullscreen();
         SetUpVolume();
@@ -53,6 +56,43 @@ public class SettingsMenu : MonoBehaviour
     public void ResetControls()
     {
         InputBindingStorage.ResetAll();
+    }
+
+    // In a browser the page decides the game's size, so the resolution choice goes, and everything below it in the
+    // same column moves up into its place.
+    private void RemoveResolution()
+    {
+        if (resolutionDropdown == null) return;
+
+        var dropdown = (RectTransform)resolutionDropdown.transform;
+        RectTransform top = resolutionLabel != null ? resolutionLabel : dropdown;
+        float column = dropdown.anchoredPosition.x;
+        float below = dropdown.anchoredPosition.y;
+
+        RectTransform next = null;
+        foreach (RectTransform item in dropdown.parent)
+        {
+            if (!InColumnBelow(item, column, below)) continue;
+            if (next == null || item.anchoredPosition.y > next.anchoredPosition.y) next = item;
+        }
+
+        if (next != null)
+        {
+            float shift = top.anchoredPosition.y - next.anchoredPosition.y;
+            foreach (RectTransform item in dropdown.parent)
+            {
+                if (InColumnBelow(item, column, below)) item.anchoredPosition += new Vector2(0f, shift);
+            }
+        }
+
+        dropdown.gameObject.SetActive(false);
+        if (resolutionLabel != null) resolutionLabel.gameObject.SetActive(false);
+        resolutionDropdown = null;
+    }
+
+    private static bool InColumnBelow(RectTransform item, float column, float y)
+    {
+        return Mathf.Abs(item.anchoredPosition.x - column) < 1f && item.anchoredPosition.y < y - 1f;
     }
 
     private void SetUpResolutions()

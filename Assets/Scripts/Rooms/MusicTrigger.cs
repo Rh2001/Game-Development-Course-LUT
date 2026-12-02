@@ -6,32 +6,32 @@ using UnityEngine;
 [RequireComponent(typeof(BoxCollider2D))]
 public class MusicTrigger : MonoBehaviour
 {
-    [Tooltip("Fade whatever is playing out to silence instead of switching tracks, the same way a room's Silence Music does, e.g. an eerie quiet stretch before a second trigger starts the boss music. Music and the loop points are ignored while this is on.")]
+    [Tooltip("Fade whatever is playing out to silence instead of switching tracks, the same way a room's Silence Music does.")]
     [SerializeField] private bool silence;
 
-    [Tooltip("Music to switch to. Leave empty to fade back to the level's own music instead, e.g. once the boss is beaten.")]
+    [Tooltip("Music to switch to.")]
     [SerializeField] private AudioClip music;
 
     [Tooltip("Volume of this music.")]
     [SerializeField, Range(0f, 1f)] private float volume = 0.5f;
 
-    [Tooltip("Seconds the current music takes to fade out and this one to fade in (or, when silencing, just to fade out).")]
+    [Tooltip("Seconds the current music takes to fade out and this one to fade in.")]
     [SerializeField] private float fadeTime = 1.5f;
 
-    [Tooltip("Only switch once per visit to the room the trigger is in: passing through again does nothing until the hero leaves that room and comes back. Off switches on every pass.")]
+    [Tooltip("Only switch once per visit to the room the trigger is in: passing through again does nothing until the hero leaves that room and comes back.")]
     [SerializeField] private bool onlyOnce = true;
 
-    [Tooltip("Only switch while this object is in the level, e.g. the boss: if it never spawned (beaten in the save file) or has been destroyed since, the trigger does nothing. Leave empty to always switch.")]
+    [Tooltip("Only switch while this object is in the level: if it never spawned or has been destroyed since, the trigger does nothing.")]
     [SerializeField] private GameObject onlyWhilePresent;
 
     [Header("Loop Points")]
-    [Tooltip("Off: the music loops the whole clip. On: it plays the intro once, then loops between Loop Start and Loop End.")]
+    [Tooltip("Plays the intro once, then loops between Loop Start and Loop End instead of the whole clip.")]
     [SerializeField] private bool useLoopPoints;
 
-    [Tooltip("Sample where the loop starts. The music plays from the very beginning once (the intro), then jumps back here every time it reaches Loop End. Only used when Use Loop Points is on.")]
+    [Tooltip("Sample where the loop starts.")]
     [SerializeField, Min(0)] private int loopStartSample;
 
-    [Tooltip("Sample where the loop ends and jumps back to Loop Start. Anything after it (usually a fading tail) never plays. Only used when Use Loop Points is on.")]
+    [Tooltip("Sample where the loop ends and jumps back to Loop Start.")]
     [SerializeField, Min(0)] private int loopEndSample;
 
     private bool used;

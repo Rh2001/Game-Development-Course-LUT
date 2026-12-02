@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 59a387214d749a14a8a379e46d569473
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5748855111070752816
+    second: Lich_Frost_SummonCircle_128x80_12f_0
+  - first:
+      213: -9054112566397668367
+    second: Lich_Frost_SummonCircle_128x80_12f_1
+  - first:
+      213: -6062860561278549588
+    second: Lich_Frost_SummonCircle_128x80_12f_2
+  - first:
+      213: 7893511564924980530
+    second: Lich_Frost_SummonCircle_128x80_12f_3
+  - first:
+      213: -7213463696004985565
+    second: Lich_Frost_SummonCircle_128x80_12f_4
+  - first:
+      213: 907462492975053716
+    second: Lich_Frost_SummonCircle_128x80_12f_5
+  - first:
+      213: -3688292531397689527
+    second: Lich_Frost_SummonCircle_128x80_12f_6
+  - first:
+      213: -328244597876015905
+    second: Lich_Frost_SummonCircle_128x80_12f_7
+  - first:
+      213: 3576152151119509489
+    second: Lich_Frost_SummonCircle_128x80_12f_8
+  - first:
+      213: -7634174705548381282
+    second: Lich_Frost_SummonCircle_128x80_12f_9
+  - first:
+      213: 5528995642696960669
+    second: Lich_Frost_SummonCircle_128x80_12f_10
+  - first:
+      213: -8959131352344034389
+    second: Lich_Frost_SummonCircle_128x80_12f_11
+  - first:
+      213: -2746045298755084030
+    second: Lich_Frost_SummonCircle_128x80_12f_12
+  - first:
+      213: -5220981648868218028
+    second: Lich_Frost_SummonCircle_128x80_12f_13
+  - first:
+      213: -263184326299109837
+    second: Lich_Frost_SummonCircle_128x80_12f_14
+  - first:
+      213: 2842485742764781198
+    second: Lich_Frost_SummonCircle_128x80_12f_15
+  - first:
+      213: 8794904735016224232
+    second: Lich_Frost_SummonCircle_128x80_12f_16
+  - first:
+      213: -4941900810302181633
+    second: Lich_Frost_SummonCircle_128x80_12f_17
+  - first:
+      213: -7166847526045971674
+    second: Lich_Frost_SummonCircle_128x80_12f_18
+  - first:
+      213: -1231085116701733806
+    second: Lich_Frost_SummonCircle_128x80_12f_19
+  - first:
+      213: 2704628000008042023
+    second: Lich_Frost_SummonCircle_128x80_12f_20
+  - first:
+      213: -7304562630713471529
+    second: Lich_Frost_SummonCircle_128x80_12f_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_0
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 35
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df50773cb6f730b0800000000000000
+      internalID: -5748855111070752816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_1
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 35
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f377737794595280800000000000000
+      internalID: -9054112566397668367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_2
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 42
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1444221746cdba0800000000000000
+      internalID: -6062860561278549588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_3
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 55
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d8ac952f26b8d60800000000000000
+      internalID: 7893511564924980530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_4
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 62
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d427facf0a4eb90800000000000000
+      internalID: -7213463696004985565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_5
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 67
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49bb4c45454f79c00800000000000000
+      internalID: 907462492975053716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_6
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1
+        width: 67
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f705eeb7d80dcc0800000000000000
+      internalID: -3688292531397689527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_7
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 1
+        width: 66
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdcb8200747d17bf0800000000000000
+      internalID: -328244597876015905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_8
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 1
+        width: 68
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f73a362f6b01a130800000000000000
+      internalID: 3576152151119509489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_9
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 46
+        width: 22
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93348a8d86fd0690800000000000000
+      internalID: -7634174705548381282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_10
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 28
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a82af3e30fabc40800000000000000
+      internalID: 5528995642696960669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_11
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 5
+        width: 37
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba30877a085caa380800000000000000
+      internalID: -8959131352344034389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_12
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 2
+        width: 48
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2016296995614e9d0800000000000000
+      internalID: -2746045298755084030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_13
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 1
+        width: 60
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b60603ad85b87b0800000000000000
+      internalID: -5220981648868218028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_14
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 1
+        width: 60
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336bd78ef3bf85cf0800000000000000
+      internalID: -263184326299109837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_15
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 1
+        width: 66
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e6b9019b9827720800000000000000
+      internalID: 2842485742764781198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_16
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 1
+        width: 59
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e50b045247cd0a70800000000000000
+      internalID: 8794904735016224232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_17
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 1
+        width: 59
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe29b67567da6bb0800000000000000
+      internalID: -4941900810302181633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_18
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 4
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b84aa852e3a8c90800000000000000
+      internalID: -7166847526045971674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_19
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 3
+        width: 25
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c09b2eb9e4aeee0800000000000000
+      internalID: -1231085116701733806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_20
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 7
+        width: 22
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726fd0616d4c88520800000000000000
+      internalID: 2704628000008042023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_SummonCircle_128x80_12f_21
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 1
+        width: 30
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd0bb41dfaf0aa90800000000000000
+      internalID: -7304562630713471529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Frost_SummonCircle_128x80_12f_0: -5748855111070752816
+      Lich_Frost_SummonCircle_128x80_12f_1: -9054112566397668367
+      Lich_Frost_SummonCircle_128x80_12f_10: 5528995642696960669
+      Lich_Frost_SummonCircle_128x80_12f_11: -8959131352344034389
+      Lich_Frost_SummonCircle_128x80_12f_12: -2746045298755084030
+      Lich_Frost_SummonCircle_128x80_12f_13: -5220981648868218028
+      Lich_Frost_SummonCircle_128x80_12f_14: -263184326299109837
+      Lich_Frost_SummonCircle_128x80_12f_15: 2842485742764781198
+      Lich_Frost_SummonCircle_128x80_12f_16: 8794904735016224232
+      Lich_Frost_SummonCircle_128x80_12f_17: -4941900810302181633
+      Lich_Frost_SummonCircle_128x80_12f_18: -7166847526045971674
+      Lich_Frost_SummonCircle_128x80_12f_19: -1231085116701733806
+      Lich_Frost_SummonCircle_128x80_12f_2: -6062860561278549588
+      Lich_Frost_SummonCircle_128x80_12f_20: 2704628000008042023
+      Lich_Frost_SummonCircle_128x80_12f_21: -7304562630713471529
+      Lich_Frost_SummonCircle_128x80_12f_3: 7893511564924980530
+      Lich_Frost_SummonCircle_128x80_12f_4: -7213463696004985565
+      Lich_Frost_SummonCircle_128x80_12f_5: 907462492975053716
+      Lich_Frost_SummonCircle_128x80_12f_6: -3688292531397689527
+      Lich_Frost_SummonCircle_128x80_12f_7: -328244597876015905
+      Lich_Frost_SummonCircle_128x80_12f_8: 3576152151119509489
+      Lich_Frost_SummonCircle_128x80_12f_9: -7634174705548381282
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

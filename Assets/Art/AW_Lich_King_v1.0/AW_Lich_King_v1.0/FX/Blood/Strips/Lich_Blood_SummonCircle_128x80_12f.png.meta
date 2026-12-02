@@ -1,0 +1,469 @@
+fileFormatVersion: 2
+guid: 6a22765bae6f0524c9730a8aa59ec704
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6703540466948420335
+    second: Lich_Blood_SummonCircle_128x80_12f_0
+  - first:
+      213: 2046424388141739931
+    second: Lich_Blood_SummonCircle_128x80_12f_1
+  - first:
+      213: -1541719817272675302
+    second: Lich_Blood_SummonCircle_128x80_12f_2
+  - first:
+      213: 8370601956340079458
+    second: Lich_Blood_SummonCircle_128x80_12f_3
+  - first:
+      213: 6907902253260199784
+    second: Lich_Blood_SummonCircle_128x80_12f_4
+  - first:
+      213: 7632539948018871298
+    second: Lich_Blood_SummonCircle_128x80_12f_5
+  - first:
+      213: 2621075550146799596
+    second: Lich_Blood_SummonCircle_128x80_12f_6
+  - first:
+      213: -517105746319098835
+    second: Lich_Blood_SummonCircle_128x80_12f_7
+  - first:
+      213: 2922153890203682750
+    second: Lich_Blood_SummonCircle_128x80_12f_8
+  - first:
+      213: 774000192558482412
+    second: Lich_Blood_SummonCircle_128x80_12f_9
+  - first:
+      213: -3951220815175678495
+    second: Lich_Blood_SummonCircle_128x80_12f_10
+  - first:
+      213: -3876734884215798232
+    second: Lich_Blood_SummonCircle_128x80_12f_11
+  - first:
+      213: 7627399380886558277
+    second: Lich_Blood_SummonCircle_128x80_12f_12
+  - first:
+      213: 2843168515973203451
+    second: Lich_Blood_SummonCircle_128x80_12f_13
+  - first:
+      213: -6965423033828985500
+    second: Lich_Blood_SummonCircle_128x80_12f_14
+  - first:
+      213: 7211079268858859485
+    second: Lich_Blood_SummonCircle_128x80_12f_15
+  - first:
+      213: 5965547057555315214
+    second: Lich_Blood_SummonCircle_128x80_12f_16
+  - first:
+      213: -6185228121234662110
+    second: Lich_Blood_SummonCircle_128x80_12f_17
+  - first:
+      213: -6341575209351591447
+    second: Lich_Blood_SummonCircle_128x80_12f_18
+  - first:
+      213: 934844129989428356
+    second: Lich_Blood_SummonCircle_128x80_12f_19
+  - first:
+      213: 8650024750624404368
+    second: Lich_Blood_SummonCircle_128x80_12f_20
+  - first:
+      213: -3832910364411628166
+    second: Lich_Blood_SummonCircle_128x80_12f_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Blood_SummonCircle_128x80_12f_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d4512567d38f2a0800000000000000
+      internalID: -6703540466948420335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_SummonCircle_128x80_12f_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce726f7635eef5420800000000000000
+      internalID: 2621075550146799596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_SummonCircle_128x80_12f_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c365f301fd2d8f0800000000000000
+      internalID: -517105746319098835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_SummonCircle_128x80_12f_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7cd9c1b739d8820800000000000000
+      internalID: 2922153890203682750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_SummonCircle_128x80_12f_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce34885031dcdba00800000000000000
+      internalID: 774000192558482412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_SummonCircle_128x80_12f_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e503526a917a29c0800000000000000
+      internalID: -3951220815175678495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_SummonCircle_128x80_12f_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826c3f1a922133ac0800000000000000
+      internalID: -3876734884215798232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_SummonCircle_128x80_12f_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54617c14357f9d960800000000000000
+      internalID: 7627399380886558277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_SummonCircle_128x80_12f_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5482793b6f47720800000000000000
+      internalID: 2843168515973203451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_SummonCircle_128x80_12f_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465bc46b7a8d55f90800000000000000
+      internalID: -6965423033828985500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_SummonCircle_128x80_12f_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf048b9366e21460800000000000000
+      internalID: 7211079268858859485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_SummonCircle_128x80_12f_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a16782171e9c250800000000000000
+      internalID: 5965547057555315214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cf985042d99d7264fb945e42ed9a5bb8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Blood_SummonCircle_128x80_12f_0: -6703540466948420335
+      Lich_Blood_SummonCircle_128x80_12f_1: 2046424388141739931
+      Lich_Blood_SummonCircle_128x80_12f_10: -3951220815175678495
+      Lich_Blood_SummonCircle_128x80_12f_11: -3876734884215798232
+      Lich_Blood_SummonCircle_128x80_12f_12: 7627399380886558277
+      Lich_Blood_SummonCircle_128x80_12f_13: 2843168515973203451
+      Lich_Blood_SummonCircle_128x80_12f_14: -6965423033828985500
+      Lich_Blood_SummonCircle_128x80_12f_15: 7211079268858859485
+      Lich_Blood_SummonCircle_128x80_12f_16: 5965547057555315214
+      Lich_Blood_SummonCircle_128x80_12f_17: -6185228121234662110
+      Lich_Blood_SummonCircle_128x80_12f_18: -6341575209351591447
+      Lich_Blood_SummonCircle_128x80_12f_19: 934844129989428356
+      Lich_Blood_SummonCircle_128x80_12f_2: -1541719817272675302
+      Lich_Blood_SummonCircle_128x80_12f_20: 8650024750624404368
+      Lich_Blood_SummonCircle_128x80_12f_21: -3832910364411628166
+      Lich_Blood_SummonCircle_128x80_12f_3: 8370601956340079458
+      Lich_Blood_SummonCircle_128x80_12f_4: 6907902253260199784
+      Lich_Blood_SummonCircle_128x80_12f_5: 7632539948018871298
+      Lich_Blood_SummonCircle_128x80_12f_6: 2621075550146799596
+      Lich_Blood_SummonCircle_128x80_12f_7: -517105746319098835
+      Lich_Blood_SummonCircle_128x80_12f_8: 2922153890203682750
+      Lich_Blood_SummonCircle_128x80_12f_9: 774000192558482412
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

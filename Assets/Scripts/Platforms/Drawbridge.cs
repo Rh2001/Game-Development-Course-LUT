@@ -19,54 +19,54 @@ public class Drawbridge : MonoBehaviour
     }
 
     [Header("Parts")]
-    [Tooltip("Holds the post, deck and pulley. Flipped sideways when the bridge extends to the left.")]
+    [Tooltip("Holds the post, deck and pulley.")]
     [SerializeField] private Transform body;
 
     [Tooltip("The deck. It turns around its own pivot, which sits on the hinge.")]
     [SerializeField] private Transform deck;
 
-    [Tooltip("The deck's solid collider. It's only switched on while the bridge is fully up or fully down, and nothing is in the way.")]
+    [Tooltip("The deck's solid collider.")]
     [SerializeField] private BoxCollider2D deckCollider;
 
     [Tooltip("Point on the deck the chain is fixed to.")]
     [SerializeField] private Transform chainEnd;
 
-    [Tooltip("Shows the pulley wheel. The chain runs from the deck to the middle of it.")]
+    [Tooltip("Shows the pulley wheel.")]
     [SerializeField] private SpriteRenderer pulley;
 
-    [Tooltip("The pulley's frames, each turned a little further. They're stepped through as the chain moves.")]
+    [Tooltip("The pulley's frames, each turned a little further.")]
     [SerializeField] private Sprite[] pulleyFrames;
 
-    [Tooltip("One piece of chain. Copies of it are laid end to end from the deck up to the pulley.")]
+    [Tooltip("One piece of chain.")]
     [SerializeField] private Sprite chainLink;
 
     [Header("Placement")]
     [Tooltip("The bridge reaches out to the left of the post instead of the right.")]
     [SerializeField] private bool extendsLeft;
 
-    [Tooltip("The bridge starts down, ready to walk across. Otherwise it starts up.")]
+    [Tooltip("The bridge starts down, ready to walk across.")]
     [SerializeField] private bool startLowered;
 
     [Header("Motion")]
-    [Tooltip("Swing: the deck turns on its hinge, standing up when raised and coming down when lowered.\nDrop: the bridge never turns. It keeps its rotation with the deck laid flat, and moves straight down until the deck hits the floor, then back up when raised.")]
+    [Tooltip("Swing: the deck turns on its hinge, standing up when raised and coming down when lowered.\nDrop: the bridge never turns.")]
     [SerializeField] private Motion motion = Motion.Swing;
 
-    [Tooltip("Swing only: the deck's angle when raised, in degrees. 90 stands it straight up beside the post.")]
+    [Tooltip("Swing only: the deck's angle when raised, in degrees.")]
     [SerializeField, Range(-180f, 180f)] private float raisedAngle = 90f;
 
-    [Tooltip("Swing only: the deck's angle when lowered, in degrees. 0 lays it flat, reaching away from the post; 180 lays it flat the other way, back past the post.")]
+    [Tooltip("Swing only: the deck's angle when lowered, in degrees.")]
     [SerializeField, Range(-180f, 180f)] private float loweredAngle = 0f;
 
-    [Tooltip("Swing only: while it swings down, the deck also slides straight down until its top is level with the floor below it, so it can lie on ground lower than the hinge.")]
+    [Tooltip("Swing only: while it swings down, the deck also slides straight down until its top is level with the floor below it.")]
     [SerializeField] private bool slideToFloor;
 
-    [Tooltip("Swing only: how far past its lowered angle the deck can keep swinging down, in degrees, looking for ground to rest on. At 0 it always stops at its lowered angle.")]
+    [Tooltip("Swing only: how far past its lowered angle the deck can keep swinging down, in degrees, looking for ground to rest on.")]
     [SerializeField, Range(-80f, 0f)] private float lowestAngle = -60f;
 
-    [Tooltip("The furthest the bridge (Drop) or the deck (Slide To Floor) moves straight down looking for the floor, in units.")]
+    [Tooltip("The furthest the bridge or the deck moves straight down looking for the floor, in units.")]
     [SerializeField, Min(0f)] private float maxDrop = 20f;
 
-    [Tooltip("Seconds the bridge takes to come down. It speeds up as it falls.")]
+    [Tooltip("Seconds the bridge takes to come down.")]
     [SerializeField, Min(0.05f)] private float lowerTime = 1.3f;
 
     [Tooltip("Seconds the chain takes to winch the bridge back up.")]
@@ -81,8 +81,15 @@ public class Drawbridge : MonoBehaviour
     [Tooltip("How many pixels of chain pass over the pulley for it to turn one frame.")]
     [SerializeField, Min(0.5f)] private float pixelsPerPulleyFrame = 2f;
 
+    [Header("Saving")]
+    [Tooltip("Remember whether the bridge was left up or down, in the save file and between scenes.")]
+    [SerializeField] private bool rememberState = true;
+
+    [Tooltip("Name the bridge's state is saved under.")]
+    [SerializeField] private string saveId = "";
+
     [Header("Sound")]
-    [Tooltip("Mixer group the bridge's sounds play through, so the SFX volume setting controls them. Left empty, the SFX group is used.")]
+    [Tooltip("Mixer group the bridge's sounds play through.")]
     [SerializeField] private AudioMixerGroup output;
 
     [Tooltip("Looped while the deck moves.")]
@@ -164,8 +171,19 @@ public class Drawbridge : MonoBehaviour
     private float StartAngle => motion == Motion.Drop ? 0f : startLowered ? loweredAngle : raisedAngle;
     private Vector3 Hinge => Application.isPlaying ? hingeLocal : deck.localPosition;
 
+    private string SaveKey => !string.IsNullOrEmpty(saveId) ? saveId : WorldState.SceneKey("drawbridge", this);
+    private string LoweredKey => SaveKey + ":lowered";
+    private string RaisedKey => SaveKey + ":raised";
+
+    // The world state is restored before the scene loads, so the saved state is already known here.
     private void Awake()
     {
+        if (rememberState)
+        {
+            if (WorldState.IsSet(LoweredKey)) startLowered = true;
+            else if (WorldState.IsSet(RaisedKey)) startLowered = false;
+        }
+
         ApplyFacing();
         IsLowered = startLowered;
         angle = StartAngle;
@@ -229,6 +247,11 @@ public class Drawbridge : MonoBehaviour
         if (lowered == IsLowered) return;
 
         IsLowered = lowered;
+        if (rememberState)
+        {
+            WorldState.Unset(lowered ? RaisedKey : LoweredKey);
+            WorldState.Set(lowered ? LoweredKey : RaisedKey);
+        }
         phase = Phase.Moving;
         fromAngle = angle;
         fromDrop = drop;

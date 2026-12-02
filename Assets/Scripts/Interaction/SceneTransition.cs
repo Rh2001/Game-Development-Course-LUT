@@ -11,23 +11,23 @@ public class SceneTransition : MonoBehaviour, IInteractable
     [SerializeField] private string targetSpawnPoint = "Default";
     [SerializeField] private UnityEvent onTravel;
 
-    [Tooltip("Only works once this door is open and its boss is beaten. Until then the transition can't be used and shows no prompt. Leave empty to always work.")]
+    [Tooltip("Only works once this door is open and its boss is beaten.")]
     [SerializeField] private BossDoor requiredDoor;
 
     [Header("Interlude")]
-    [Tooltip("Show the interlude scene on the way, e.g. when entering a new area. The hero carries on to the target scene once it has finished.")]
+    [Tooltip("Show the interlude scene on the way.")]
     [SerializeField] private bool playInterlude;
 
-    [Tooltip("Name of the interlude scene. It's added to the build scene list automatically.")]
+    [Tooltip("Name of the interlude scene.")]
     [SerializeField] private string interludeScene = "Interlude";
 
-    [Tooltip("Which chapter of text the interlude shows: must match a Chapter Id on the interlude scene's Intro Sequence. Leave empty for its default paragraphs.")]
+    [Tooltip("Which chapter of text the interlude shows: must match a Chapter Id on the interlude scene's Intro Sequence.")]
     [SerializeField] private string interludeChapter = "";
 
-    [Tooltip("Only show the interlude the first time this transition is used in a playthrough; afterwards it goes straight to the target scene. Remembered in the save file.")]
+    [Tooltip("Only show the interlude the first time this transition is used in a playthrough; afterwards it goes straight to the target scene.")]
     [SerializeField] private bool interludeOnce = true;
 
-    [Tooltip("Name the interlude having been seen is saved under. Must be unique across the game. Left empty, the transition's scene and place in the hierarchy are used.")]
+    [Tooltip("Name the interlude having been seen is saved under.")]
     [SerializeField] private string interludeSaveId = "";
 
     private Collider2D area;

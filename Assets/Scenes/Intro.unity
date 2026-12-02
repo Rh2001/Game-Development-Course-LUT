@@ -311,10 +311,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.40658864
+    x: 0.39011702
     y: 0
-    width: 0.39917162
-    height: 0.44790316
+    width: 0.43153685
+    height: 0.50246745
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -622,14 +622,27 @@ MonoBehaviour:
   paragraphs:
   - "Over 400 years ago, a count by the name of Malakor Dr\u0103gul was ruling over
     the kingdom of Tarnonowice with the help of his advisor and best friend, Adrian
-    Muntean and his beloved Malicia Dr\u0103gul. "
-  - 'Although Malakor was a just leader for his people, he was also known for his
-    temper and ruthlessness. Villages and realms that did not bow before him were
-    ravaged and destroyed. His lust for conquest was unsatiable. '
+    Muntean and his queen Malicia Dr\u0103gul. "
+  - "Although Dr\u0103gul was a just leader for his people, he was also known for
+    his temper and ruthlessness. Villages and realms that did not bow before him
+    were ravaged and destroyed.  "
   - 'Tarnonowice enjoyed a long period of prosperity and growth. However, peace was
     not bound to last forever..... '
-  - "Dr\u0103gul had communed with dark forces, and claimed himself to be the lord
-    of darkness...."
+  - "One day, the kingdom of Vulturiil decided to contest Dr\u0103gul's grasp over
+    his realm. "
+  - "Although Dr\u0103gul's army fought with valor, they were proven to be no match
+    for the Vulturiilians.  "
+  - "Dr\u0103gul lost..... The Vulturiilian army stormed the gates of Tarnonowice,
+    breaking into Dr\u0103gul's castle. Being as stubborn as he always was, Dr\u0103gul
+    did not surrender... "
+  - "With Vulturillians almost at the heart of his castle, Dr\u0103gul summoned his
+    generals. The inner circle of Dr\u0103gul had already lost its morale, with those
+    suggesting a peaceful surrender slaughtered right before everyone's eyes. "
+  - "Those who survived decided to flee with their lives and abandoned Dr\u0103gul. "
+  - "As one final resort, Dr\u0103gul and his generals decided to peform a ritual,
+    unleashing the gates of hell upon Tarnonowice. "
+  - Amidst  the chaos, a hero rises.....
+  chapters: []
   nextScene: Hub
   startDelay: 0.5
   charactersPerSecond: 35

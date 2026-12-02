@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: c7aa458d78da32544bed4ceaafa96e25
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -800065487367946349
+    second: Lich_Blood_Idle_192x168_15f_0
+  - first:
+      213: -8775345180100736745
+    second: Lich_Blood_Idle_192x168_15f_1
+  - first:
+      213: 7897447494674357931
+    second: Lich_Blood_Idle_192x168_15f_2
+  - first:
+      213: 2708524295822704620
+    second: Lich_Blood_Idle_192x168_15f_3
+  - first:
+      213: -766915875714147959
+    second: Lich_Blood_Idle_192x168_15f_4
+  - first:
+      213: -6789241016174527851
+    second: Lich_Blood_Idle_192x168_15f_5
+  - first:
+      213: -6040506374470867383
+    second: Lich_Blood_Idle_192x168_15f_6
+  - first:
+      213: 7718386003036253366
+    second: Lich_Blood_Idle_192x168_15f_7
+  - first:
+      213: 1919959094372811406
+    second: Lich_Blood_Idle_192x168_15f_8
+  - first:
+      213: 2534758553992574298
+    second: Lich_Blood_Idle_192x168_15f_9
+  - first:
+      213: -7305144820663950359
+    second: Lich_Blood_Idle_192x168_15f_10
+  - first:
+      213: 8053759238410099690
+    second: Lich_Blood_Idle_192x168_15f_11
+  - first:
+      213: 1932120968173860803
+    second: Lich_Blood_Idle_192x168_15f_12
+  - first:
+      213: -6521008884222456209
+    second: Lich_Blood_Idle_192x168_15f_13
+  - first:
+      213: 2531829808534762259
+    second: Lich_Blood_Idle_192x168_15f_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Blood_Idle_192x168_15f_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f326c9da895e4f0800000000000000
+      internalID: -800065487367946349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Idle_192x168_15f_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719c8ae6d06b73680800000000000000
+      internalID: -8775345180100736745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Idle_192x168_15f_2
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae1d5867ae599d60800000000000000
+      internalID: 7897447494674357931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Idle_192x168_15f_3
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceff6062f7c969520800000000000000
+      internalID: 2708524295822704620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Idle_192x168_15f_4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9895377031e5b55f0800000000000000
+      internalID: -766915875714147959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Idle_192x168_15f_5
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ab7684445c7c1a0800000000000000
+      internalID: -6789241016174527851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Idle_192x168_15f_6
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9466e26d47fcb2ca0800000000000000
+      internalID: -6040506374470867383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Idle_192x168_15f_7
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bca25e0d273d1b60800000000000000
+      internalID: 7718386003036253366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Idle_192x168_15f_8
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e824f5bbf9015aa10800000000000000
+      internalID: 1919959094372811406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Idle_192x168_15f_9
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a553c12a9754d2320800000000000000
+      internalID: 2534758553992574298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Idle_192x168_15f_10
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e36a8b6d79ee9a90800000000000000
+      internalID: -7305144820663950359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Idle_192x168_15f_11
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb54ff4b53b4cf60800000000000000
+      internalID: 8053759238410099690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Idle_192x168_15f_12
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c73613a8c540da10800000000000000
+      internalID: 1932120968173860803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Idle_192x168_15f_13
+      rect:
+        serializedVersion: 2
+        x: 2496
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e01c638f8b085a0800000000000000
+      internalID: -6521008884222456209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Blood_Idle_192x168_15f_14
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 0
+        width: 192
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39880952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313b571fbcdd22320800000000000000
+      internalID: 2531829808534762259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4a9dcd4e9ae04034996124b07207fd7e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Blood_Idle_192x168_15f_0: -800065487367946349
+      Lich_Blood_Idle_192x168_15f_1: -8775345180100736745
+      Lich_Blood_Idle_192x168_15f_10: -7305144820663950359
+      Lich_Blood_Idle_192x168_15f_11: 8053759238410099690
+      Lich_Blood_Idle_192x168_15f_12: 1932120968173860803
+      Lich_Blood_Idle_192x168_15f_13: -6521008884222456209
+      Lich_Blood_Idle_192x168_15f_14: 2531829808534762259
+      Lich_Blood_Idle_192x168_15f_2: 7897447494674357931
+      Lich_Blood_Idle_192x168_15f_3: 2708524295822704620
+      Lich_Blood_Idle_192x168_15f_4: -766915875714147959
+      Lich_Blood_Idle_192x168_15f_5: -6789241016174527851
+      Lich_Blood_Idle_192x168_15f_6: -6040506374470867383
+      Lich_Blood_Idle_192x168_15f_7: 7718386003036253366
+      Lich_Blood_Idle_192x168_15f_8: 1919959094372811406
+      Lich_Blood_Idle_192x168_15f_9: 2534758553992574298
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

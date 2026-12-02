@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: 0f546f82e797c464ca91cbd039cb758c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2774993066750439437
+    second: Lich_Shadow_Taunt_208x168_13f_0
+  - first:
+      213: 6400894494180734875
+    second: Lich_Shadow_Taunt_208x168_13f_1
+  - first:
+      213: -2509399065576958383
+    second: Lich_Shadow_Taunt_208x168_13f_2
+  - first:
+      213: 4616564185187180483
+    second: Lich_Shadow_Taunt_208x168_13f_3
+  - first:
+      213: 2717928085337118632
+    second: Lich_Shadow_Taunt_208x168_13f_4
+  - first:
+      213: -7814215001641435757
+    second: Lich_Shadow_Taunt_208x168_13f_5
+  - first:
+      213: -2384850527472985693
+    second: Lich_Shadow_Taunt_208x168_13f_6
+  - first:
+      213: 6282346223115758150
+    second: Lich_Shadow_Taunt_208x168_13f_7
+  - first:
+      213: 6193128753985292380
+    second: Lich_Shadow_Taunt_208x168_13f_8
+  - first:
+      213: 1215021121739031809
+    second: Lich_Shadow_Taunt_208x168_13f_9
+  - first:
+      213: 2963866661849521383
+    second: Lich_Shadow_Taunt_208x168_13f_10
+  - first:
+      213: -5469506227433596848
+    second: Lich_Shadow_Taunt_208x168_13f_11
+  - first:
+      213: 6643181504653742242
+    second: Lich_Shadow_Taunt_208x168_13f_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Shadow_Taunt_208x168_13f_0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 63
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff0b22228e3d79d0800000000000000
+      internalID: -2774993066750439437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Taunt_208x168_13f_1
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 0
+        width: 59
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97756a01ab84d850800000000000000
+      internalID: 6400894494180734875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Taunt_208x168_13f_2
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 0
+        width: 56
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156969068d2dc2dd0800000000000000
+      internalID: -2509399065576958383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Taunt_208x168_13f_3
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 0
+        width: 55
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf5fd4baa4511040800000000000000
+      internalID: 4616564185187180483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Taunt_208x168_13f_4
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 0
+        width: 49
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a79393813508b520800000000000000
+      internalID: 2717928085337118632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Taunt_208x168_13f_5
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 0
+        width: 48
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d32a48bd45e8390800000000000000
+      internalID: -7814215001641435757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Taunt_208x168_13f_6
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 0
+        width: 49
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9d19ba41f47eed0800000000000000
+      internalID: -2384850527472985693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Taunt_208x168_13f_7
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 0
+        width: 48
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ae4d8ca906f2750800000000000000
+      internalID: 6282346223115758150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Taunt_208x168_13f_8
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 0
+        width: 49
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c580d850ac962f550800000000000000
+      internalID: 6193128753985292380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Taunt_208x168_13f_9
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 0
+        width: 53
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1050ad3d54f9cd010800000000000000
+      internalID: 1215021121739031809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Taunt_208x168_13f_10
+      rect:
+        serializedVersion: 2
+        x: 2147
+        y: 0
+        width: 56
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ecd9259605c12920800000000000000
+      internalID: 2963866661849521383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Taunt_208x168_13f_11
+      rect:
+        serializedVersion: 2
+        x: 2354
+        y: 0
+        width: 59
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058980990196814b0800000000000000
+      internalID: -5469506227433596848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Taunt_208x168_13f_12
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 63
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0d453a162513c50800000000000000
+      internalID: 6643181504653742242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Shadow_Taunt_208x168_13f_0: -2774993066750439437
+      Lich_Shadow_Taunt_208x168_13f_1: 6400894494180734875
+      Lich_Shadow_Taunt_208x168_13f_10: 2963866661849521383
+      Lich_Shadow_Taunt_208x168_13f_11: -5469506227433596848
+      Lich_Shadow_Taunt_208x168_13f_12: 6643181504653742242
+      Lich_Shadow_Taunt_208x168_13f_2: -2509399065576958383
+      Lich_Shadow_Taunt_208x168_13f_3: 4616564185187180483
+      Lich_Shadow_Taunt_208x168_13f_4: 2717928085337118632
+      Lich_Shadow_Taunt_208x168_13f_5: -7814215001641435757
+      Lich_Shadow_Taunt_208x168_13f_6: -2384850527472985693
+      Lich_Shadow_Taunt_208x168_13f_7: 6282346223115758150
+      Lich_Shadow_Taunt_208x168_13f_8: 6193128753985292380
+      Lich_Shadow_Taunt_208x168_13f_9: 1215021121739031809
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,481 @@
+fileFormatVersion: 2
+guid: 6013d32896a39254a92bce8ec4256765
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6206785267333264596
+    second: Lich_Shadow_Cast_272x168_14f_0
+  - first:
+      213: -3881922937559850034
+    second: Lich_Shadow_Cast_272x168_14f_1
+  - first:
+      213: 4411686626868191979
+    second: Lich_Shadow_Cast_272x168_14f_2
+  - first:
+      213: 4153769672118045750
+    second: Lich_Shadow_Cast_272x168_14f_3
+  - first:
+      213: 2142370160860780080
+    second: Lich_Shadow_Cast_272x168_14f_4
+  - first:
+      213: -966055020177593713
+    second: Lich_Shadow_Cast_272x168_14f_5
+  - first:
+      213: 7576253914673545206
+    second: Lich_Shadow_Cast_272x168_14f_6
+  - first:
+      213: -6215234353966691997
+    second: Lich_Shadow_Cast_272x168_14f_7
+  - first:
+      213: -9133454240679773577
+    second: Lich_Shadow_Cast_272x168_14f_8
+  - first:
+      213: -6769797175379915592
+    second: Lich_Shadow_Cast_272x168_14f_9
+  - first:
+      213: 8301240260296392468
+    second: Lich_Shadow_Cast_272x168_14f_10
+  - first:
+      213: -4840910030870669037
+    second: Lich_Shadow_Cast_272x168_14f_11
+  - first:
+      213: -5447451133640436145
+    second: Lich_Shadow_Cast_272x168_14f_12
+  - first:
+      213: 5452406837743822465
+    second: Lich_Shadow_Cast_272x168_14f_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Shadow_Cast_272x168_14f_0
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 0
+        width: 47
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b097f2fa11dd9a0800000000000000
+      internalID: -6206785267333264596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Cast_272x168_14f_1
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 0
+        width: 57
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3ed45d7a3a02ac0800000000000000
+      internalID: -3881922937559850034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Cast_272x168_14f_2
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 0
+        width: 55
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2e1deec95793d30800000000000000
+      internalID: 4411686626868191979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Cast_272x168_14f_3
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 0
+        width: 53
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c0369528725a930800000000000000
+      internalID: 4153769672118045750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Cast_272x168_14f_4
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 0
+        width: 53
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036d08f7f4a3bbd10800000000000000
+      internalID: 2142370160860780080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Cast_272x168_14f_5
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 0
+        width: 47
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ae4d8d312e792f0800000000000000
+      internalID: -966055020177593713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Cast_272x168_14f_6
+      rect:
+        serializedVersion: 2
+        x: 1696
+        y: 0
+        width: 46
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff77407bc2442960800000000000000
+      internalID: 7576253914673545206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Cast_272x168_14f_7
+      rect:
+        serializedVersion: 2
+        x: 1973
+        y: 0
+        width: 44
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369c208e84d0fb9a0800000000000000
+      internalID: -6215234353966691997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Cast_272x168_14f_8
+      rect:
+        serializedVersion: 2
+        x: 2269
+        y: 0
+        width: 55
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a3ffb52c37f3180800000000000000
+      internalID: -9133454240679773577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Cast_272x168_14f_9
+      rect:
+        serializedVersion: 2
+        x: 2538
+        y: 0
+        width: 57
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc89004659dc02a0800000000000000
+      internalID: -6769797175379915592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Cast_272x168_14f_10
+      rect:
+        serializedVersion: 2
+        x: 2779
+        y: 0
+        width: 51
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f332ee80ee33370800000000000000
+      internalID: 8301240260296392468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Cast_272x168_14f_11
+      rect:
+        serializedVersion: 2
+        x: 3056
+        y: 0
+        width: 48
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3191454a9f1a1dcb0800000000000000
+      internalID: -4840910030870669037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Cast_272x168_14f_12
+      rect:
+        serializedVersion: 2
+        x: 3331
+        y: 0
+        width: 53
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4610184e04c664b0800000000000000
+      internalID: -5447451133640436145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Shadow_Cast_272x168_14f_13
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 0
+        width: 63
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186a1ae7127daab40800000000000000
+      internalID: 5452406837743822465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Shadow_Cast_272x168_14f_0: -6206785267333264596
+      Lich_Shadow_Cast_272x168_14f_1: -3881922937559850034
+      Lich_Shadow_Cast_272x168_14f_10: 8301240260296392468
+      Lich_Shadow_Cast_272x168_14f_11: -4840910030870669037
+      Lich_Shadow_Cast_272x168_14f_12: -5447451133640436145
+      Lich_Shadow_Cast_272x168_14f_13: 5452406837743822465
+      Lich_Shadow_Cast_272x168_14f_2: 4411686626868191979
+      Lich_Shadow_Cast_272x168_14f_3: 4153769672118045750
+      Lich_Shadow_Cast_272x168_14f_4: 2142370160860780080
+      Lich_Shadow_Cast_272x168_14f_5: -966055020177593713
+      Lich_Shadow_Cast_272x168_14f_6: 7576253914673545206
+      Lich_Shadow_Cast_272x168_14f_7: -6215234353966691997
+      Lich_Shadow_Cast_272x168_14f_8: -9133454240679773577
+      Lich_Shadow_Cast_272x168_14f_9: -6769797175379915592
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

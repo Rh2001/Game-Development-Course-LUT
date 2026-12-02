@@ -27,6 +27,7 @@ public class WorldSaveData
 public class InventorySaveData
 {
     public List<ItemStack> items = new List<ItemStack>();
+    public int money;
 }
 
 [Serializable]
@@ -44,13 +45,17 @@ public class HeroSaveData
     public int health;
     public int mana;
     public int hearts;
+    public int bonusMaxHealth;
+    public int bonusMaxHearts;
     public List<string> abilities = new List<string>();
+    public List<string> subWeapons = new List<string>();
+    public string subWeapon = "";
 }
 
 [Serializable]
 public class SettingsData
 {
-    public float masterVolume = 1f;
+    public float masterVolume = 0.5f;
     public float sfxVolume = 1f;
     public int resolutionWidth;
     public int resolutionHeight;

@@ -9,7 +9,7 @@ public class PickupSparkle : MonoBehaviour
     [Tooltip("Longest wait between sparkles, in seconds.")]
     [SerializeField] private float maxDelay = 1.6f;
 
-    [Tooltip("How far each sparkle can land from this object's starting spot, in units (half width, half height).")]
+    [Tooltip("How far each sparkle can land from this object's starting spot, in units.")]
     [SerializeField] private Vector2 area = new Vector2(0.35f, 0.6f);
 
     private Animator animator;

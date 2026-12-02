@@ -7,21 +7,21 @@ public class HeavyKnight : Enemy
     private enum State { Idle, Chase, Attack, JumpWindup, Jump, Land, Dead }
 
     [Header("Detection")]
-    [Tooltip("How close (in units) the hero has to come before the knight notices them. Yellow circle when selected.")]
+    [Tooltip("How close the hero has to come before the knight notices them, in units.")]
     [SerializeField] private float detectRadius = 7f;
 
-    [Tooltip("How far (in units) the hero has to get before the knight gives up and goes back to standing still. Orange circle when selected.")]
+    [Tooltip("How far the hero has to get before the knight gives up and goes back to standing still, in units.")]
     [SerializeField] private float loseRadius = 12f;
 
     [Header("Walking")]
     [Tooltip("Walking speed while following the hero, in units per second.")]
     [SerializeField] private float walkSpeed = 1.6f;
 
-    [Tooltip("How fast the walk animation plays: 1 is its normal speed, 0.5 half as fast. About 0.5 keeps the feet from sliding at a Walk Speed of 1.6; raise it with Walk Speed.")]
+    [Tooltip("How fast the walk animation plays: 1 is its normal speed, 0.5 half as fast.")]
     [SerializeField, Min(0.05f)] private float walkAnimationSpeed = 0.5f;
 
     [Header("Attack")]
-    [Tooltip("Horizontal distance (in units) to the hero at which the knight starts a swing. Keep it within the sword's reach (the red box) or the swing misses.")]
+    [Tooltip("Horizontal distance to the hero at which the knight starts a swing, in units.")]
     [SerializeField] private float attackRange = 3.2f;
 
     [Tooltip("Damage the sword deals.")]
@@ -33,7 +33,7 @@ public class HeavyKnight : Enemy
     [Tooltip("Seconds into the swing when the blade starts and stops hurting.")]
     [SerializeField] private Vector2 attackHitWindow = new Vector2(0.25f, 0.42f);
 
-    [Tooltip("Centre of the sword's reach, in units from the knight's feet, for a knight facing right. Red box when selected.")]
+    [Tooltip("Centre of the sword's reach, in units from the knight's feet, for a knight facing right.")]
     [SerializeField] private Vector2 hitboxOffset = new Vector2(1.8f, 1.75f);
 
     [Tooltip("Size of the sword's reach, in units.")]
@@ -43,16 +43,16 @@ public class HeavyKnight : Enemy
     [SerializeField] private float attackCooldown = 1f;
 
     [Header("Jumping Over")]
-    [Tooltip("The knight only jumps over the hero when they're between these horizontal distances (in units).")]
+    [Tooltip("The knight only jumps over the hero when they're between these horizontal distances, in units.")]
     [SerializeField] private Vector2 jumpDistance = new Vector2(1.5f, 6f);
 
     [Tooltip("Random wait, in seconds, between jumps over the hero.")]
     [SerializeField] private Vector2 jumpInterval = new Vector2(4f, 8f);
 
-    [Tooltip("How far past the hero (in units) the knight lands.")]
+    [Tooltip("How far past the hero the knight lands, in units.")]
     [SerializeField] private float landBeyondHero = 2.5f;
 
-    [Tooltip("How high (in units) the jump arcs above the higher of its start and landing spot.")]
+    [Tooltip("How high the jump arcs above the higher of its start and landing spot, in units.")]
     [SerializeField] private float jumpHeight = 3f;
 
     [Tooltip("Fastest the knight moves sideways during a jump, in units per second.")]
@@ -85,7 +85,6 @@ public class HeavyKnight : Enemy
     private Vector2 jumpTarget;
     private ContactFilter2D groundFilter;
     private readonly RaycastHit2D[] groundHits = new RaycastHit2D[8];
-    private readonly Collider2D[] swingHits = new Collider2D[8];
 
     // Too heavy to be knocked back or interrupted: hits only make it flash.
     protected override bool Staggers => false;
@@ -277,20 +276,8 @@ public class HeavyKnight : Enemy
 
     private bool SwingHitsHero()
     {
-        if (!HeroAlive()) return false;
-
         Vector2 center = (Vector2)transform.position + new Vector2(hitboxOffset.x * facing, hitboxOffset.y);
-        var filter = new ContactFilter2D { useTriggers = true };
-        int count = Physics2D.OverlapBox(center, hitboxSize, 0f, filter, swingHits);
-        for (int i = 0; i < count; i++)
-        {
-            Rigidbody2D body = swingHits[i].attachedRigidbody;
-            if (body == null || body.gameObject != hero.gameObject) continue;
-
-            heroHealth.TakeDamage(attackDamage, transform.position, Health.OverlapCenter(new Bounds(center, hitboxSize), swingHits[i].bounds));
-            return true;
-        }
-        return false;
+        return HitHeroInBox(center, hitboxSize, attackDamage, transform.position);
     }
 
     private void OnDrawGizmosSelected()

@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: 321aa43750d9e8f4daed26bd36df3911
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4142367201670829053
+    second: Lich_Frost_TeleportIn_192x168_9f_0
+  - first:
+      213: -6984662476941937365
+    second: Lich_Frost_TeleportIn_192x168_9f_1
+  - first:
+      213: 5580217249107647779
+    second: Lich_Frost_TeleportIn_192x168_9f_2
+  - first:
+      213: 2657772754845113993
+    second: Lich_Frost_TeleportIn_192x168_9f_3
+  - first:
+      213: 1326110784015728581
+    second: Lich_Frost_TeleportIn_192x168_9f_4
+  - first:
+      213: -8353884189193119591
+    second: Lich_Frost_TeleportIn_192x168_9f_5
+  - first:
+      213: -2147076803865771474
+    second: Lich_Frost_TeleportIn_192x168_9f_6
+  - first:
+      213: 5050741766962952621
+    second: Lich_Frost_TeleportIn_192x168_9f_7
+  - first:
+      213: -6332385417327264382
+    second: Lich_Frost_TeleportIn_192x168_9f_8
+  - first:
+      213: -5650155041964912277
+    second: Lich_Frost_TeleportIn_192x168_9f_9
+  - first:
+      213: -7548360966994558471
+    second: Lich_Frost_TeleportIn_192x168_9f_10
+  - first:
+      213: 2365846262854006723
+    second: Lich_Frost_TeleportIn_192x168_9f_11
+  - first:
+      213: 3407319852433786546
+    second: Lich_Frost_TeleportIn_192x168_9f_12
+  - first:
+      213: 7267588694552425540
+    second: Lich_Frost_TeleportIn_192x168_9f_13
+  - first:
+      213: -4030966083972746448
+    second: Lich_Frost_TeleportIn_192x168_9f_14
+  - first:
+      213: 4089422842417577902
+    second: Lich_Frost_TeleportIn_192x168_9f_15
+  - first:
+      213: 2606610401265386877
+    second: Lich_Frost_TeleportIn_192x168_9f_16
+  - first:
+      213: 7307826648080084916
+    second: Lich_Frost_TeleportIn_192x168_9f_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lich_Frost_TeleportIn_192x168_9f_0
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 29
+        width: 41
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df391d0d505ac7930800000000000000
+      internalID: 4142367201670829053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_TeleportIn_192x168_9f_1
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 8
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2530e9cb7e711f90800000000000000
+      internalID: -6984662476941937365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_TeleportIn_192x168_9f_2
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 45
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d9196d50ae07d40800000000000000
+      internalID: 5580217249107647779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_TeleportIn_192x168_9f_3
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 8
+        width: 75
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e11423d3e42e420800000000000000
+      internalID: 2657772754845113993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_TeleportIn_192x168_9f_4
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 13
+        width: 11
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf72166bba476210800000000000000
+      internalID: 1326110784015728581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_TeleportIn_192x168_9f_5
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 8
+        width: 82
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9985468379a011c80800000000000000
+      internalID: -8353884189193119591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_TeleportIn_192x168_9f_6
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 13
+        width: 11
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e228918c50d0432e0800000000000000
+      internalID: -2147076803865771474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_TeleportIn_192x168_9f_7
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 8
+        width: 95
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da93e0880e6d71640800000000000000
+      internalID: 5050741766962952621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_TeleportIn_192x168_9f_8
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 8
+        width: 104
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d385b6309de18a0800000000000000
+      internalID: -6332385417327264382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_TeleportIn_192x168_9f_9
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 8
+        width: 109
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b619cc5dced9691b0800000000000000
+      internalID: -5650155041964912277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_TeleportIn_192x168_9f_10
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 8
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f18dd581b5de3790800000000000000
+      internalID: -7548360966994558471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_TeleportIn_192x168_9f_11
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 8
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7399a24ac25d020800000000000000
+      internalID: 2365846262854006723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_TeleportIn_192x168_9f_12
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 30
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6c3706a5b394f20800000000000000
+      internalID: 3407319852433786546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_TeleportIn_192x168_9f_13
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 24
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44431709969abd460800000000000000
+      internalID: 7267588694552425540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_TeleportIn_192x168_9f_14
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 13
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033382f14b12f08c0800000000000000
+      internalID: -4030966083972746448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_TeleportIn_192x168_9f_15
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 9
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaffaa2986c80c830800000000000000
+      internalID: 4089422842417577902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_TeleportIn_192x168_9f_16
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 8
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75034b795a8c2420800000000000000
+      internalID: 2606610401265386877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lich_Frost_TeleportIn_192x168_9f_17
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 13
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf62fe2e9d9a6560800000000000000
+      internalID: 7307826648080084916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lich_Frost_TeleportIn_192x168_9f_0: 4142367201670829053
+      Lich_Frost_TeleportIn_192x168_9f_1: -6984662476941937365
+      Lich_Frost_TeleportIn_192x168_9f_10: -7548360966994558471
+      Lich_Frost_TeleportIn_192x168_9f_11: 2365846262854006723
+      Lich_Frost_TeleportIn_192x168_9f_12: 3407319852433786546
+      Lich_Frost_TeleportIn_192x168_9f_13: 7267588694552425540
+      Lich_Frost_TeleportIn_192x168_9f_14: -4030966083972746448
+      Lich_Frost_TeleportIn_192x168_9f_15: 4089422842417577902
+      Lich_Frost_TeleportIn_192x168_9f_16: 2606610401265386877
+      Lich_Frost_TeleportIn_192x168_9f_17: 7307826648080084916
+      Lich_Frost_TeleportIn_192x168_9f_2: 5580217249107647779
+      Lich_Frost_TeleportIn_192x168_9f_3: 2657772754845113993
+      Lich_Frost_TeleportIn_192x168_9f_4: 1326110784015728581
+      Lich_Frost_TeleportIn_192x168_9f_5: -8353884189193119591
+      Lich_Frost_TeleportIn_192x168_9f_6: -2147076803865771474
+      Lich_Frost_TeleportIn_192x168_9f_7: 5050741766962952621
+      Lich_Frost_TeleportIn_192x168_9f_8: -6332385417327264382
+      Lich_Frost_TeleportIn_192x168_9f_9: -5650155041964912277
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

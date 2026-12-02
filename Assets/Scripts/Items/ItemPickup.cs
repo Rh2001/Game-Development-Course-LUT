@@ -14,7 +14,7 @@ public class ItemPickup : MonoBehaviour
     [Tooltip("Upward speed a dropped pickup pops out with, in units per second.")]
     [SerializeField] private float popSpeed = 8f;
 
-    [Tooltip("Fastest sideways speed a dropped pickup pops out with. Each drop picks a random speed up to this, so several drops spread out.")]
+    [Tooltip("Fastest sideways speed a dropped pickup pops out with.")]
     [SerializeField] private float popSpread = 2.5f;
 
     [Tooltip("How strongly a dropped pickup is pulled down, in units per second squared.")]
@@ -23,11 +23,15 @@ public class ItemPickup : MonoBehaviour
     [Tooltip("Fastest a dropped pickup can fall, in units per second.")]
     [SerializeField] private float maxFallSpeed = 20f;
 
-    [Tooltip("Seconds after dropping before the hero can collect it, so the pop is seen even if the hero is standing right there.")]
+    [Tooltip("Seconds after dropping before the hero can collect it.")]
     [SerializeField] private float pickupDelay = 0.25f;
 
+    [Header("Collecting")]
+    [Tooltip("Shown like a level up when this is collected, instead of the item's name in the corner.")]
+    [SerializeField] private string celebration = "";
+
     [Header("Sound")]
-    [Tooltip("Played when the hero collects this. One is picked at random. Leave empty for no sound.")]
+    [Tooltip("Played when the hero collects this.")]
     [SerializeField] private AudioClip[] pickupSounds;
 
     private const float Skin = 0.01f;
@@ -43,6 +47,9 @@ public class ItemPickup : MonoBehaviour
     private readonly List<RaycastHit2D> hits = new List<RaycastHit2D>();
 
     public static event System.Action<HeroController, ItemDefinition, int> Collected;
+
+    // True while a pickup that announces itself like a level up is being collected, so the item name popup leaves it out.
+    public static bool Celebrating { get; private set; }
 
     public ItemDefinition Item => item;
 
@@ -142,21 +149,18 @@ public class ItemPickup : MonoBehaviour
 
         collected = true;
         hero.Inventory.Add(item, amount);
-        Collected?.Invoke(hero, item, amount);
+        LevelUpPopup celebrate = null;
+        bool celebrates = !string.IsNullOrEmpty(celebration) && hero.TryGetComponent(out celebrate);
+        Celebrating = celebrates;
+        try { Collected?.Invoke(hero, item, amount); }
+        finally { Celebrating = false; }
+        if (celebrates) celebrate.ShowMessage(celebration);
         PlayPickupSound();
         Destroy(gameObject);
     }
 
     private void PlayPickupSound()
     {
-        if (pickupSounds == null || pickupSounds.Length == 0) return;
-
-        AudioClip clip = pickupSounds[Random.Range(0, pickupSounds.Length)];
-        if (clip == null) return;
-
-        var player = new GameObject("Pickup Sound").AddComponent<AudioSource>();
-        player.outputAudioMixerGroup = VolumeSettings.SfxGroup;
-        player.PlayOneShot(clip);
-        Destroy(player.gameObject, clip.length);
+        Sfx.PlayDetached(pickupSounds, Vector3.zero, 1f, "Pickup Sound");
     }
 }

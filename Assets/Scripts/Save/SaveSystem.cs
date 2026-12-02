@@ -92,6 +92,27 @@ public static class SaveSystem
         JsonFile.Delete(SlotPath(slot));
     }
 
+    // The saved spot, unless the room has since been moved and it no longer lies inside it: then the room's save
+    // point, or failing that its nearest spawn point, so the hero isn't dropped into empty space.
+    private static Vector2 SafePosition(Room room, Vector2 saved)
+    {
+        if (room == null || room.CameraBounds == null) return saved;
+        Bounds area = room.CameraBounds.bounds;
+        if (saved.x >= area.min.x && saved.x <= area.max.x && saved.y >= area.min.y && saved.y <= area.max.y) return saved;
+
+        var obelisk = room.GetComponentInChildren<SaveObelisk>(true);
+        if (obelisk != null) return obelisk.transform.position;
+
+        Vector2 best = saved;
+        float bestDistance = float.MaxValue;
+        foreach (SpawnPoint spawn in room.GetComponentsInChildren<SpawnPoint>(true))
+        {
+            float distance = ((Vector2)spawn.transform.position - saved).sqrMagnitude;
+            if (distance < bestDistance) { bestDistance = distance; best = spawn.transform.position; }
+        }
+        return best;
+    }
+
     private static void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
         if (pendingLoad == null) return;
@@ -113,10 +134,10 @@ public static class SaveSystem
         hero = CharacterRoster.Ensure(hero, data.character);
         hero.Stats.RestoreState(data.hero);
         hero.Inventory.RestoreState(data.inventory);
-        hero.PlaceAt(data.position, data.facing);
+        Room room = Room.Find(data.room);
+        hero.PlaceAt(SafePosition(room, data.position), data.facing);
 
         // Runs before the rooms' Start, so the saved room wins over any other room the hero happens to overlap.
-        Room room = Room.Find(data.room);
         if (room != null)
             room.Enter();
         else if (!string.IsNullOrEmpty(data.room))

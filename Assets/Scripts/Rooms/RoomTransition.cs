@@ -6,25 +6,25 @@ public class RoomTransition : MonoBehaviour
 {
     public enum ExitDirection { Auto, Any, Left, Right, Up, Down }
 
-    [Tooltip("Where the hero appears in the next room. With Keep Momentum off, they also face the spawn point's direction.")]
+    [Tooltip("Where the hero appears in the next room.")]
     [SerializeField] private SpawnPoint destination;
 
-    [Tooltip("The room the hero is moving into. Its camera bounds become active.")]
+    [Tooltip("The room the hero is moving into.")]
     [SerializeField] private Room destinationRoom;
 
-    [Tooltip("Which way the hero must be moving for this exit to fire. Auto picks the side of the room this exit sits on. Any fires regardless of direction.")]
+    [Tooltip("Which way the hero must be moving for this exit to fire.")]
     [SerializeField] private ExitDirection direction = ExitDirection.Auto;
 
-    [Tooltip("How fast (units per second) the hero must be moving in the exit's direction for it to fire.")]
+    [Tooltip("How fast the hero must be moving in the exit's direction for it to fire.")]
     [SerializeField] private float minExitSpeed = 0.1f;
 
-    [Tooltip("Seconds for each half of the fade (out, then in).")]
+    [Tooltip("Seconds for each half of the fade.")]
     [SerializeField] private float fadeDuration = 0.3f;
 
-    [Tooltip("Keep the hero moving through the transition so running or falling carries into the next room. Off makes the hero arrive standing still, facing the spawn point's direction, with control returning after the fade.")]
+    [Tooltip("Keep the hero moving through the transition so running or falling carries into the next room.")]
     [SerializeField] private bool keepMomentum = true;
 
-    [Tooltip("Called when the hero goes through this exit, e.g. for a door sound.")]
+    [Tooltip("Called when the hero goes through this exit.")]
     [SerializeField] private UnityEvent onTransition;
 
     private static readonly System.Collections.Generic.List<Collider2D> arrivalOverlaps = new System.Collections.Generic.List<Collider2D>();

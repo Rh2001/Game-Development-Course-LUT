@@ -9,7 +9,7 @@ public class Wizard : Enemy
     private enum State { Idle, Casting }
 
     [Header("Sight")]
-    [Tooltip("How close the hero has to be for the wizard to start casting, in units. Yellow circle when selected.")]
+    [Tooltip("How close the hero has to be for the wizard to start casting, in units.")]
     [SerializeField, Min(0f)] private float sightRange = 12f;
 
     [Tooltip("Only cast when no wall or floor is between the wizard and the hero.")]
@@ -28,17 +28,17 @@ public class Wizard : Enemy
     [Tooltip("Seconds between the end of one cast and the start of the next.")]
     [SerializeField, Min(0f)] private float castInterval = 1.6f;
 
-    [Tooltip("Speed of the fireball, in units per second. The hero runs at about 9.")]
+    [Tooltip("Speed of the fireball, in units per second.")]
     [SerializeField, Min(0.1f)] private float fireballSpeed = 7f;
 
-    [Tooltip("Where the fireball appears, relative to the wizard's feet, in units. X is in front of it, Y is up. Orange dot when selected.")]
+    [Tooltip("Where the fireball appears, relative to the wizard's feet, in units.")]
     [SerializeField] private Vector2 handOffset = new Vector2(1.1f, 2f);
 
-    [Tooltip("Height above the hero's feet the fireball is aimed at, in units. The hero is about 2.6 units tall.")]
+    [Tooltip("Height above the hero's feet the fireball is aimed at, in units.")]
     [SerializeField] private float aimHeight = 1.2f;
 
     [Header("Cast Sound")]
-    [Tooltip("Played when the wizard starts a cast. It's cut short if a hit interrupts the cast before the fireball is thrown.")]
+    [Tooltip("Played when the wizard starts a cast.")]
     [SerializeField] private AudioClip castSound;
 
     [Tooltip("Volume of the cast sound.")]
