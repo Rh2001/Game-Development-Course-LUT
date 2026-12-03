@@ -7,14 +7,14 @@ public class MainMenu : MonoBehaviour
     [SerializeField] private string creditsScene = "Credits";
     [SerializeField] private Button continueButton;
     [SerializeField] private int slot;
-    [Tooltip("Hidden in web builds, where there's nothing to quit to.")]
+    [Tooltip("In web builds, where there's nothing to quit to, the notice it shows copies this button for its OK button.")]
     [SerializeField] private GameObject quitButton;
+
+    private const string WebQuitNotice =
+        "Due to a limitation with Unity, the quit button only works on the Windows builds of the game and not WebGL.";
 
     private void Start()
     {
-        if (quitButton != null && Application.platform == RuntimePlatform.WebGLPlayer)
-            quitButton.SetActive(false);
-
         if (continueButton != null)
             continueButton.interactable = SaveSystem.HasSave(slot);
     }
@@ -41,7 +41,9 @@ public class MainMenu : MonoBehaviour
 
     public void Quit()
     {
-#if UNITY_EDITOR
+#if UNITY_WEBGL && !UNITY_EDITOR
+        NoticePopup.Show(WebQuitNotice, quitButton);
+#elif UNITY_EDITOR
         UnityEditor.EditorApplication.isPlaying = false;
 #else
         Application.Quit();
